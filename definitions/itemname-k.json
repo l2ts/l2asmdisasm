@@ -1,0 +1,1507 @@
+[
+  {
+    "clients": [
+      "CT2.3-L2KR"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "utf16"
+          },
+          {
+            "name": "additionalname",
+            "type": "utf16"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          },
+          {
+            "name": "popup",
+            "type": "i32"
+          },
+          {
+            "name": "supercnt0",
+            "type": "u32"
+          },
+          {
+            "name": "cnt0",
+            "type": "u32"
+          },
+          {
+            "count": "cnt0",
+            "name": "setid_1",
+            "type": "utf16",
+            "format": "id-list"
+          },
+          {
+            "name": "effect_1",
+            "type": "string"
+          },
+          {
+            "name": "supercnt1",
+            "type": "u32"
+          },
+          {
+            "name": "cnt1",
+            "type": "u32"
+          },
+          {
+            "count": "cnt1",
+            "name": "setid_2",
+            "type": "utf16",
+            "format": "id-list"
+          },
+          {
+            "name": "effect_2",
+            "type": "string"
+          },
+          {
+            "count": 9,
+            "name": "unknown_1",
+            "type": "u8"
+          },
+          {
+            "name": "set_enchant_count",
+            "type": "u32"
+          },
+          {
+            "name": "set_enchant_effect",
+            "type": "string"
+          },
+          {
+            "name": "unknown_2",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "GD1-L2KR",
+      "GD1-L2KR-P389"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "utf16"
+          },
+          {
+            "name": "additionalname",
+            "type": "utf16"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          },
+          {
+            "name": "popup",
+            "type": "i32"
+          },
+          {
+            "name": "cnt1",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_1",
+            "type": "u32"
+          },
+          {
+            "count": "count_1",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_list_1",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_2",
+            "type": "u32"
+          },
+          {
+            "count": "count_2",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_list_2",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_3",
+            "type": "u32"
+          },
+          {
+            "count": "count_3",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_list_3",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_4",
+            "type": "u32"
+          },
+          {
+            "count": "count_4",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_list_4",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_5",
+            "type": "u32"
+          },
+          {
+            "count": "count_5",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_list_5",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_6",
+            "type": "u32"
+          },
+          {
+            "count": "count_6",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_list_6",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 7
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_7",
+            "type": "u32"
+          },
+          {
+            "count": "count_7",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 7
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_list_7",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_8",
+            "type": "u32"
+          },
+          {
+            "count": "count_8",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_list_8",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 9
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -6,
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "count_9",
+            "type": "u32"
+          },
+          {
+            "count": "count_9",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 9
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -6,
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "item_list_9",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -6,
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "count_10",
+            "type": "u32"
+          },
+          {
+            "count": "count_10",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -6,
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "item_list_10",
+            "type": "u32"
+          },
+          {
+            "name": "cnt2",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt2",
+                  "value": 0
+                }
+              ]
+            ],
+            "name": "cnt2_empty",
+            "type": "u8"
+          },
+          {
+            "count": "cnt2",
+            "name": "set_bonus_description",
+            "type": "string"
+          },
+          {
+            "name": "cnt3",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt3",
+                  "value": 1
+                }
+              ]
+            ],
+            "name": "extra_count",
+            "type": "u32"
+          },
+          {
+            "count": "extra_count",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt3",
+                  "value": 1
+                }
+              ]
+            ],
+            "name": "extra_item_list",
+            "type": "u32"
+          },
+          {
+            "name": "cnt4",
+            "type": "u32"
+          },
+          {
+            "name": "extra_set_description",
+            "type": "string"
+          },
+          {
+            "name": "unknown_1",
+            "size": 6,
+            "type": "padding"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt2",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_2",
+            "type": "u8"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt4",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt3",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt3",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt3",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_3",
+            "type": "u8"
+          },
+          {
+            "name": "set_enchant_count",
+            "type": "u32"
+          },
+          {
+            "name": "set_enchant_effect",
+            "type": "string"
+          },
+          {
+            "name": "unknown_4",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "GD2.5-L2KR-P516"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "utf16"
+          },
+          {
+            "name": "additionalname",
+            "type": "utf16"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          },
+          {
+            "name": "popup",
+            "type": "i32"
+          },
+          {
+            "name": "cnt1",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_1",
+            "type": "u32"
+          },
+          {
+            "count": "count_1",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_list_1",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_2",
+            "type": "u32"
+          },
+          {
+            "count": "count_2",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_list_2",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_3",
+            "type": "u32"
+          },
+          {
+            "count": "count_3",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_list_3",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_4",
+            "type": "u32"
+          },
+          {
+            "count": "count_4",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_list_4",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_5",
+            "type": "u32"
+          },
+          {
+            "count": "count_5",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_list_5",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_6",
+            "type": "u32"
+          },
+          {
+            "count": "count_6",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_list_6",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 7
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_7",
+            "type": "u32"
+          },
+          {
+            "count": "count_7",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 7
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_list_7",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_8",
+            "type": "u32"
+          },
+          {
+            "count": "count_8",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_list_8",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 9
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -6,
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "count_9",
+            "type": "u32"
+          },
+          {
+            "count": "count_9",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "value": 9
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -6,
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "item_list_9",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -6,
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "count_10",
+            "type": "u32"
+          },
+          {
+            "count": "count_10",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -6,
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "item_list_10",
+            "type": "u32"
+          },
+          {
+            "name": "cnt2",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt2",
+                  "value": 0
+                }
+              ]
+            ],
+            "name": "cnt2_empty",
+            "type": "u8"
+          },
+          {
+            "count": "cnt2",
+            "name": "set_bonus_description",
+            "type": "string"
+          },
+          {
+            "name": "cnt3",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt3",
+                  "value": 1
+                }
+              ]
+            ],
+            "name": "extra_count",
+            "type": "u32"
+          },
+          {
+            "count": "extra_count",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt3",
+                  "value": 1
+                }
+              ]
+            ],
+            "name": "extra_item_list",
+            "type": "u32"
+          },
+          {
+            "name": "cnt4",
+            "type": "u32"
+          },
+          {
+            "name": "extra_set_description",
+            "type": "string"
+          },
+          {
+            "name": "unknown_1",
+            "size": 6,
+            "type": "padding"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt2",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt1",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_2",
+            "type": "u8"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt4",
+                  "value": 1
+                }
+              ]
+            ],
+            "name": "unknown_3",
+            "type": "u8"
+          },
+          {
+            "name": "set_enchant_count",
+            "type": "u32"
+          },
+          {
+            "name": "set_enchant_effect",
+            "type": "string"
+          },
+          {
+            "name": "unknown_4",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP2.5-L2KR-P43"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "utf16"
+          },
+          {
+            "name": "additionalname",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          },
+          {
+            "name": "popup",
+            "type": "i32"
+          },
+          {
+            "name": "unknown_1",
+            "type": "i32"
+          },
+          {
+            "name": "unknown_2",
+            "type": "i32"
+          },
+          {
+            "name": "Card",
+            "type": "utf16"
+          },
+          {
+            "name": "is_trade",
+            "type": "u32"
+          },
+          {
+            "name": "is_drop",
+            "type": "u32"
+          },
+          {
+            "name": "is_destruct",
+            "type": "u32"
+          },
+          {
+            "name": "is_private_store",
+            "type": "u32"
+          },
+          {
+            "name": "keep_type",
+            "type": "u32"
+          },
+          {
+            "name": "is_npc_trade",
+            "type": "u32"
+          },
+          {
+            "name": "is_commission_store",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP5.5-L2KR-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "additionalname",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          },
+          {
+            "name": "popup",
+            "type": "i16"
+          },
+          {
+            "name": "default_action",
+            "type": "string"
+          },
+          {
+            "name": "use_order",
+            "type": "i32"
+          },
+          {
+            "name": "set_id",
+            "type": "i16"
+          },
+          {
+            "name": "name_class",
+            "type": "i8"
+          },
+          {
+            "name": "Tooltip_Texture",
+            "type": "i32",
+            "format": "name-ref"
+          },
+          {
+            "name": "is_trade",
+            "type": "i8"
+          },
+          {
+            "name": "is_drop",
+            "type": "i8"
+          },
+          {
+            "name": "is_destruct",
+            "type": "i8"
+          },
+          {
+            "name": "is_private_store",
+            "type": "i8"
+          },
+          {
+            "name": "keep_type",
+            "type": "i8"
+          },
+          {
+            "name": "Is_NpcTrade",
+            "type": "i8"
+          },
+          {
+            "name": "Auction_ItemType",
+            "type": "i8"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "clients": [
+      "EP1-L2RU-P606",
+      "EP2-L2RU-P24",
+      "EP2.5-L2RU-P28",
+      "EP3-L2RU-P64",
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "Type",
+            "type": "i32"
+          },
+          {
+            "name": "SkillID",
+            "type": "i32"
+          },
+          {
+            "name": "unknown_1",
+            "type": "i32"
+          },
+          {
+            "name": "unknown_2",
+            "type": "i32"
+          },
+          {
+            "name": "Level",
+            "type": "i32"
+          },
+          {
+            "name": "MinCharLevel",
+            "type": "i32"
+          },
+          {
+            "name": "ReqSkillID",
+            "type": "i32"
+          },
+          {
+            "name": "unknown_3",
+            "type": "i32"
+          },
+          {
+            "name": "unknown_4",
+            "type": "i32"
+          },
+          {
+            "name": "Name",
+            "type": "string"
+          },
+          {
+            "name": "Icon1",
+            "type": "string"
+          },
+          {
+            "name": "Icon2",
+            "type": "string"
+          },
+          {
+            "name": "cnt",
+            "type": "u8"
+          },
+          {
+            "count": "cnt",
+            "name": "EffectDesc",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

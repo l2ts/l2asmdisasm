@@ -1,0 +1,58 @@
+[
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "skill_id",
+            "type": "u32"
+          },
+          {
+            "name": "spelleffect_sound_1_source",
+            "type": "u32"
+          },
+          {
+            "name": "spelleffect_sound_2_source",
+            "type": "u32"
+          },
+          {
+            "name": "spelleffect_sound_3_source",
+            "type": "u32"
+          },
+          {
+            "name": "shoteffect_sound_1_source",
+            "type": "u32"
+          },
+          {
+            "name": "shoteffect_sound_2_source",
+            "type": "u32"
+          },
+          {
+            "name": "shoteffect_sound_3_source",
+            "type": "u32"
+          },
+          {
+            "name": "expeffect_sound_1_source",
+            "type": "u32"
+          },
+          {
+            "name": "expeffect_sound_2_source",
+            "type": "u32"
+          },
+          {
+            "name": "expeffect_sound_3_source",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

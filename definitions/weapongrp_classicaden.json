@@ -1,0 +1,387 @@
+[
+  {
+    "clients": [
+      "EP5.5-L2NA-P196"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "tag",
+            "type": "i8"
+          },
+          {
+            "name": "object_id",
+            "type": "u32"
+          },
+          {
+            "name": "drop_type",
+            "type": "i8"
+          },
+          {
+            "name": "drop_anim_type",
+            "type": "i8"
+          },
+          {
+            "name": "drop_radius",
+            "type": "i8"
+          },
+          {
+            "name": "drop_height",
+            "type": "i8"
+          },
+          {
+            "name": "drop_texture",
+            "type": "i8"
+          },
+          {
+            "count": "drop_texture",
+            "fields": [
+              {
+                "name": "drop_mesh",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "drop_texture2",
+                "type": "i8"
+              },
+              {
+                "count": "drop_texture2",
+                "name": "drop_tex1",
+                "type": "u32",
+                "format": "name-ref"
+              }
+            ],
+            "name": "drop_texture",
+            "type": "group"
+          },
+          {
+            "name": "icon1",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "icon2",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "icon3",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "icon4",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "icon5",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "durability",
+            "type": "i16"
+          },
+          {
+            "name": "weight",
+            "type": "i16"
+          },
+          {
+            "name": "material_type",
+            "type": "i8"
+          },
+          {
+            "name": "crystallizable",
+            "type": "i8"
+          },
+          {
+            "name": "related_quest_id",
+            "type": "i8"
+          },
+          {
+            "count": "related_quest_id",
+            "name": "quest_id",
+            "type": "i16"
+          },
+          {
+            "name": "color",
+            "type": "i8"
+          },
+          {
+            "name": "is_attribution",
+            "type": "i8"
+          },
+          {
+            "name": "property_params",
+            "type": "i16"
+          },
+          {
+            "name": "icon_panel",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "complete_item_dropsound_type",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "inventory_type",
+            "type": "i8"
+          },
+          {
+            "name": "body_part",
+            "type": "i8"
+          },
+          {
+            "name": "handness",
+            "type": "i8"
+          },
+          {
+            "name": "mesh",
+            "type": "i8"
+          },
+          {
+            "count": "mesh",
+            "name": "mesh0",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "count": "mesh",
+            "name": "mesh1",
+            "type": "i8"
+          },
+          {
+            "name": "texture",
+            "type": "i8"
+          },
+          {
+            "count": "texture",
+            "name": "texture0",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "item_sound",
+            "type": "i8"
+          },
+          {
+            "count": "item_sound",
+            "name": "item_sound0",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "drop_sound",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "equip_sound",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "effect",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "random_damage",
+            "type": "i8"
+          },
+          {
+            "name": "weapon_type",
+            "type": "i8"
+          },
+          {
+            "name": "crystal_type",
+            "type": "i8"
+          },
+          {
+            "name": "mp_consume",
+            "type": "i8"
+          },
+          {
+            "name": "soulshot_count",
+            "type": "i8"
+          },
+          {
+            "name": "spiritshot_count",
+            "type": "i8"
+          },
+          {
+            "name": "curvature",
+            "type": "i16"
+          },
+          {
+            "name": "add_bone",
+            "type": "i8"
+          },
+          {
+            "name": "can_equip_hero",
+            "type": "i8"
+          },
+          {
+            "name": "is_magic_weapon",
+            "type": "i8"
+          },
+          {
+            "name": "ertheia_fist_scale",
+            "type": "f32"
+          },
+          {
+            "name": "unknown",
+            "type": "i16"
+          },
+          {
+            "name": "Enchanted",
+            "type": "i8"
+          },
+          {
+            "count": "Enchanted",
+            "fields": [
+              {
+                "name": "EnchantedEffect",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "EnchantedEffectOffset1",
+                "type": "f32"
+              },
+              {
+                "name": "EnchantedEffectOffset2",
+                "type": "f32"
+              },
+              {
+                "name": "EnchantedEffectOffset3",
+                "type": "f32"
+              },
+              {
+                "name": "EnchantedMeshOffset1",
+                "type": "f32"
+              },
+              {
+                "name": "EnchantedMeshOffset2",
+                "type": "f32"
+              },
+              {
+                "name": "EnchantedMeshOffset3",
+                "type": "f32"
+              },
+              {
+                "name": "EnchantedMeshScale1",
+                "type": "f32"
+              },
+              {
+                "name": "EnchantedMeshScale2",
+                "type": "f32"
+              },
+              {
+                "name": "EnchantedMeshScale3",
+                "type": "f32"
+              },
+              {
+                "name": "EnchantedEffectVelocity",
+                "type": "f32"
+              },
+              {
+                "name": "EnchantedParticleScale",
+                "type": "f32"
+              },
+              {
+                "name": "EnchantedEffectScale",
+                "type": "f32"
+              },
+              {
+                "name": "param_EnchantedParticleOffset1",
+                "type": "f32"
+              },
+              {
+                "name": "param_EnchantedParticleOffset2",
+                "type": "f32"
+              },
+              {
+                "name": "param_EnchantedParticleOffset3",
+                "type": "f32"
+              },
+              {
+                "name": "param_EnchantedRingOffset1",
+                "type": "f32"
+              },
+              {
+                "name": "param_EnchantedRingOffset2",
+                "type": "f32"
+              },
+              {
+                "name": "param_EnchantedRingOffset3",
+                "type": "f32"
+              },
+              {
+                "name": "param_EnchantedRingScale1",
+                "type": "f32"
+              },
+              {
+                "name": "param_EnchantedRingScale2",
+                "type": "f32"
+              },
+              {
+                "name": "param_EnchantedRingScale3",
+                "type": "f32"
+              }
+            ],
+            "name": "Enchanted",
+            "type": "group"
+          },
+          {
+            "name": "param_variation_effect_type1",
+            "type": "i8"
+          },
+          {
+            "name": "param_variation_effect_type2",
+            "type": "i8"
+          },
+          {
+            "name": "param_variation_effect_type3",
+            "type": "i8"
+          },
+          {
+            "name": "param_variation_effect_type4",
+            "type": "i8"
+          },
+          {
+            "name": "param_variation_effect_type5",
+            "type": "i8"
+          },
+          {
+            "name": "param_variation_effect_type6",
+            "type": "i8"
+          },
+          {
+            "name": "variation_icon",
+            "type": "i8"
+          },
+          {
+            "count": "variation_icon",
+            "name": "param_variation_icon",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "normal_ensoul_count",
+            "type": "i8"
+          },
+          {
+            "name": "special_ensoul_count",
+            "type": "i8"
+          }
+        ]
+      }
+    ]
+  }
+]

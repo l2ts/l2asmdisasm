@@ -1,0 +1,113 @@
+[
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "skill_id",
+            "type": "u32"
+          },
+          {
+            "name": "level",
+            "type": "i8"
+          },
+          {
+            "name": "sub_level",
+            "type": "i16"
+          },
+          {
+            "name": "equiptype",
+            "type": "i8"
+          },
+          {
+            "name": "attackitemtype",
+            "type": "i8"
+          },
+          {
+            "count": "attackitemtype",
+            "name": "param_attackitemtype",
+            "type": "i8"
+          },
+          {
+            "name": "stattype",
+            "type": "i8"
+          },
+          {
+            "name": "statpercentage",
+            "type": "i8"
+          },
+          {
+            "name": "up",
+            "type": "i8"
+          },
+          {
+            "name": "hpconsume",
+            "type": "i16"
+          },
+          {
+            "name": "mpconsume1",
+            "type": "i16"
+          },
+          {
+            "name": "mpconsume2",
+            "type": "i16"
+          },
+          {
+            "name": "itemid",
+            "type": "u32"
+          },
+          {
+            "name": "itemnum",
+            "type": "i16"
+          },
+          {
+            "name": "casterpriorskilllist",
+            "type": "compact"
+          },
+          {
+            "count": "casterpriorskilllist",
+            "fields": [
+              {
+                "name": "param_casterpriorskilllist1",
+                "type": "u32"
+              },
+              {
+                "name": "param_casterpriorskilllist2",
+                "type": "u32"
+              }
+            ],
+            "name": "casterpriorskilllist",
+            "type": "group"
+          },
+          {
+            "name": "targetpriorskilllist",
+            "type": "compact"
+          },
+          {
+            "count": "targetpriorskilllist",
+            "fields": [
+              {
+                "name": "param_targetpriorskilllist1",
+                "type": "u32"
+              },
+              {
+                "name": "param_targetpriorskilllist2",
+                "type": "u32"
+              }
+            ],
+            "name": "targetpriorskilllist",
+            "type": "group"
+          }
+        ]
+      }
+    ]
+  }
+]

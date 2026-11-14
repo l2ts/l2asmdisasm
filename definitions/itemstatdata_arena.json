@@ -1,0 +1,82 @@
+[
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "object_id",
+            "type": "u32"
+          },
+          {
+            "name": "pDefense",
+            "type": "i16"
+          },
+          {
+            "name": "mDefense",
+            "type": "i16"
+          },
+          {
+            "name": "pAttack",
+            "type": "i16"
+          },
+          {
+            "name": "mAttack",
+            "type": "i16"
+          },
+          {
+            "name": "pAttackSpeed",
+            "type": "i16"
+          },
+          {
+            "name": "pHit",
+            "type": "f32"
+          },
+          {
+            "name": "mHit",
+            "type": "f32"
+          },
+          {
+            "name": "pCritical",
+            "type": "f32"
+          },
+          {
+            "name": "mCritical",
+            "type": "f32"
+          },
+          {
+            "name": "speed",
+            "type": "i8"
+          },
+          {
+            "name": "ShieldDefense",
+            "type": "i16"
+          },
+          {
+            "name": "ShieldDefenseRate",
+            "type": "i8"
+          },
+          {
+            "name": "pavoid",
+            "type": "f32"
+          },
+          {
+            "name": "mavoid",
+            "type": "f32"
+          },
+          {
+            "name": "property_params",
+            "type": "u16"
+          }
+        ]
+      }
+    ]
+  }
+]

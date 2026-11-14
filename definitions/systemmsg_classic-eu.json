@@ -1,0 +1,80 @@
+[
+  {
+    "clients": [
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "is_loaded",
+            "type": "u32"
+          },
+          {
+            "name": "message",
+            "type": "string"
+          },
+          {
+            "name": "group",
+            "type": "u32"
+          },
+          {
+            "count": 4,
+            "name": "rgba",
+            "type": "u8"
+          },
+          {
+            "name": "sound_sid",
+            "type": "i32",
+            "format": "name-ref"
+          },
+          {
+            "name": "msg_id_sid",
+            "type": "i32",
+            "format": "name-ref"
+          },
+          {
+            "name": "win",
+            "type": "u32"
+          },
+          {
+            "name": "font",
+            "type": "u32"
+          },
+          {
+            "name": "lftime",
+            "type": "u32"
+          },
+          {
+            "name": "bkg",
+            "type": "u32"
+          },
+          {
+            "name": "anim",
+            "type": "u32"
+          },
+          {
+            "name": "sub_msg",
+            "type": "string"
+          },
+          {
+            "name": "gfxscrnmsg",
+            "type": "string"
+          },
+          {
+            "name": "gfxscrnparam",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

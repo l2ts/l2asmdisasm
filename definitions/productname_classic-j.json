@@ -1,0 +1,40 @@
+[
+  {
+    "clients": [
+      "EP4-L2RU-P109"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "outer_name",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          },
+          {
+            "name": "icon",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "icon_panel",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "mainsubject",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "clients": [
+      "GD2-L2JP-P447"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "int1",
+            "type": "u32"
+          },
+          {
+            "name": "int2",
+            "type": "u32"
+          },
+          {
+            "name": "enable_?",
+            "type": "u32"
+          },
+          {
+            "name": "tip1",
+            "type": "string"
+          },
+          {
+            "name": "tip2",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP4-L2RU-P109"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "priority",
+            "type": "u32"
+          },
+          {
+            "name": "target_lv",
+            "type": "u32"
+          },
+          {
+            "name": "validity",
+            "type": "u32"
+          },
+          {
+            "name": "tip_msg",
+            "type": "string"
+          },
+          {
+            "name": "tip_img",
+            "type": "u32",
+            "format": "name-ref"
+          }
+        ]
+      }
+    ]
+  }
+]

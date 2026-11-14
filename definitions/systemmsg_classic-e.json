@@ -1,0 +1,239 @@
+[
+  {
+    "clients": [
+      "EP1-L2NA-P603",
+      "EP2-L2KR",
+      "EP2-L2NA-P24",
+      "EP2-L2RU-P24",
+      "EP2.5-L2JP-P28",
+      "EP2.5-L2NA-P28",
+      "EP2.5-L2RU-P28"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "is_loaded",
+            "type": "u32"
+          },
+          {
+            "name": "message",
+            "type": "string"
+          },
+          {
+            "name": "group",
+            "type": "u32"
+          },
+          {
+            "count": 4,
+            "name": "rgba",
+            "type": "u8"
+          },
+          {
+            "name": "item_sound",
+            "type": "string"
+          },
+          {
+            "name": "sys_msg_ref",
+            "type": "string"
+          },
+          {
+            "name": "win",
+            "type": "u32"
+          },
+          {
+            "name": "font",
+            "type": "u32"
+          },
+          {
+            "name": "lftime",
+            "type": "u32"
+          },
+          {
+            "name": "bkg",
+            "type": "u32"
+          },
+          {
+            "name": "anim",
+            "type": "u32"
+          },
+          {
+            "name": "sub_msg",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP4-L2NA-P109",
+      "EP4-L2NA-P110",
+      "EP5-L2NA-P140",
+      "EP5-L2NA-P152"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "is_loaded",
+            "type": "u32"
+          },
+          {
+            "name": "message",
+            "type": "string"
+          },
+          {
+            "name": "group",
+            "type": "u32"
+          },
+          {
+            "count": 4,
+            "name": "rgba",
+            "type": "u8"
+          },
+          {
+            "name": "sound_sid",
+            "type": "i32",
+            "format": "name-ref"
+          },
+          {
+            "name": "msg_id_sid",
+            "type": "i32",
+            "format": "name-ref"
+          },
+          {
+            "name": "win",
+            "type": "u32"
+          },
+          {
+            "name": "font",
+            "type": "u32"
+          },
+          {
+            "name": "lftime",
+            "type": "u32"
+          },
+          {
+            "name": "bkg",
+            "type": "u32"
+          },
+          {
+            "name": "anim",
+            "type": "u32"
+          },
+          {
+            "name": "sub_msg",
+            "type": "string"
+          },
+          {
+            "name": "gfxscrnmsg",
+            "type": "string"
+          },
+          {
+            "name": "gfxscrnparam",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP5.5-L2NA-P196"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "is_loaded",
+            "type": "u32"
+          },
+          {
+            "name": "message",
+            "type": "string"
+          },
+          {
+            "name": "group",
+            "type": "u32"
+          },
+          {
+            "name": "color",
+            "type": "u32"
+          },
+          {
+            "name": "sound",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "voice",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "win",
+            "type": "u32"
+          },
+          {
+            "name": "font",
+            "type": "u32"
+          },
+          {
+            "name": "lftime",
+            "type": "u32"
+          },
+          {
+            "name": "bkg",
+            "type": "u32"
+          },
+          {
+            "name": "anim",
+            "type": "u32"
+          },
+          {
+            "name": "scrnmsg",
+            "type": "string"
+          },
+          {
+            "name": "scrcrnparam",
+            "type": "string"
+          },
+          {
+            "name": "gfxscrnmsg",
+            "type": "string"
+          },
+          {
+            "name": "gfxscrnparam",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "clients": [
+      "GD1-L2CN-TX2.4"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "npc_id",
+            "type": "u32"
+          },
+          {
+            "name": "npc_level",
+            "type": "u32"
+          },
+          {
+            "name": "affiliated_area_id",
+            "type": "u32"
+          },
+          {
+            "name": "affiliated_area_id2",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

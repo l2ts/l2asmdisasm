@@ -1,0 +1,116 @@
+[
+  {
+    "clients": [
+      "CT2.3-L2KR",
+      "GD1-L2KR",
+      "GD1-L2KR-P389",
+      "GD2.5-L2KR-P516",
+      "EP2.5-L2KR-P43"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "nbr",
+            "type": "u32"
+          },
+          {
+            "name": "tag",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "castle_name",
+            "type": "string"
+          },
+          {
+            "name": "location",
+            "type": "string"
+          },
+          {
+            "name": "desc",
+            "type": "string"
+          },
+          {
+            "name": "extra1",
+            "type": "string"
+          },
+          {
+            "name": "extra2",
+            "type": "string"
+          },
+          {
+            "name": "extra3",
+            "type": "string"
+          },
+          {
+            "name": "extra4",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP5-L2RU-P140",
+      "EP5.5-L2KR-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "namber",
+            "type": "u32"
+          },
+          {
+            "name": "tag",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "loc",
+            "type": "string"
+          },
+          {
+            "name": "desc",
+            "type": "string"
+          },
+          {
+            "name": "mark",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "markgray",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "flagicon",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "mercname",
+            "type": "string"
+          },
+          {
+            "name": "regionid",
+            "type": "u16"
+          }
+        ]
+      }
+    ]
+  }
+]

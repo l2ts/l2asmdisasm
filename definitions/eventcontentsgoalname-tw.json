@@ -1,0 +1,55 @@
+[
+  {
+    "clients": [
+      "GD2.5-L2TW-P479",
+      "GD2.5-L2TW-P488",
+      "GD3-L2TW-P528",
+      "GD3-L2TW-P569",
+      "GD3.5-L2TW-P575",
+      "EP2.5-L2TW"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "Dest",
+            "type": "string"
+          },
+          {
+            "name": "unknown_1",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "name": "unknown_2",
+            "type": "string"
+          },
+          {
+            "name": "unknown_3",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_4",
+            "type": "u32"
+          },
+          {
+            "name": "Text",
+            "type": "string"
+          },
+          {
+            "name": "unknown_5",
+            "type": "i32"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,257 @@
+[
+  {
+    "clients": [
+      "EP1-L2NA-P603",
+      "EP2.5-L2JP-P28",
+      "EP2.5-L2NA-P28",
+      "EP2.5-L2RU-P28"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id1",
+            "type": "u16"
+          },
+          {
+            "name": "id2",
+            "type": "u16"
+          },
+          {
+            "name": "level1",
+            "type": "i16"
+          },
+          {
+            "name": "level2",
+            "type": "i16"
+          },
+          {
+            "name": "id3",
+            "type": "u16"
+          },
+          {
+            "name": "id4",
+            "type": "u16"
+          },
+          {
+            "name": "level3",
+            "type": "i16"
+          },
+          {
+            "name": "level4",
+            "type": "i16"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          },
+          {
+            "name": "desc_val",
+            "type": "string"
+          },
+          {
+            "name": "desc_add1",
+            "type": "string"
+          },
+          {
+            "name": "desc_val1",
+            "type": "string"
+          },
+          {
+            "name": "desc_add2",
+            "type": "string"
+          },
+          {
+            "name": "desc_val2",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP2-L2KR",
+      "EP2-L2NA-P24",
+      "EP2-L2RU-P24"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "level",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          },
+          {
+            "name": "desc_add1",
+            "type": "string"
+          },
+          {
+            "name": "desc_add2",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP4-L2NA-P109",
+      "EP4-L2NA-P110",
+      "EP5-L2NA-P140"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "text",
+            "type": "string"
+          },
+          {
+            "name": "index",
+            "type": "u32"
+          }
+        ],
+        "recordCount": "compact"
+      },
+      {
+        "fields": [
+          {
+            "name": "skill_id",
+            "type": "u32"
+          },
+          {
+            "name": "level",
+            "type": "i16"
+          },
+          {
+            "name": "sub_level",
+            "type": "i16"
+          },
+          {
+            "name": "prev_skill_id",
+            "type": "u32"
+          },
+          {
+            "name": "prev_level",
+            "type": "i16"
+          },
+          {
+            "name": "prev_sub_level",
+            "type": "i16"
+          },
+          {
+            "name": "name",
+            "type": "u32"
+          },
+          {
+            "name": "desc",
+            "type": "u32"
+          },
+          {
+            "name": "desc_param",
+            "type": "u32"
+          },
+          {
+            "name": "enchant_name",
+            "type": "u32"
+          },
+          {
+            "name": "enchant_name_param",
+            "type": "u32"
+          },
+          {
+            "name": "enchant_desc",
+            "type": "u32"
+          },
+          {
+            "name": "enchant_desc_param",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP5-L2NA-P152",
+      "EP5.5-L2NA-P196"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "text",
+            "type": "string"
+          },
+          {
+            "name": "index",
+            "type": "u32"
+          }
+        ],
+        "recordCount": "compact"
+      },
+      {
+        "fields": [
+          {
+            "name": "skill_id",
+            "type": "u16"
+          },
+          {
+            "name": "level",
+            "type": "i8"
+          },
+          {
+            "name": "sub_level",
+            "type": "u16"
+          },
+          {
+            "name": "name",
+            "type": "u32"
+          },
+          {
+            "name": "desc",
+            "type": "u32"
+          },
+          {
+            "name": "desc_param",
+            "type": "u32"
+          },
+          {
+            "name": "enchant_name",
+            "type": "u32"
+          },
+          {
+            "name": "enchant_name_param",
+            "type": "u32"
+          },
+          {
+            "name": "enchant_desc",
+            "type": "u32"
+          },
+          {
+            "name": "enchant_desc_param",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

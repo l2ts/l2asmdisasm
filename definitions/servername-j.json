@@ -1,0 +1,55 @@
+[
+  {
+    "clients": [
+      "GD2-L2JP-P447"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "server_id",
+            "type": "u32"
+          },
+          {
+            "name": "is_loaded",
+            "type": "u32"
+          },
+          {
+            "name": "server_name",
+            "type": "string"
+          },
+          {
+            "name": "server_desc",
+            "type": "string"
+          }
+        ],
+        "recordCount": {
+          "nonzero": "is_loaded"
+        }
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP4-L2RU-P109"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "server_id",
+            "type": "u32"
+          },
+          {
+            "name": "tag",
+            "type": "u32"
+          },
+          {
+            "name": "server_name",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

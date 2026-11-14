@@ -1,0 +1,23 @@
+[
+  {
+    "clients": [
+      "CT0-L2NA-P737",
+      "CT0-L2NA-P746",
+      "CT1-L2NA-P828"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "i32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

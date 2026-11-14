@@ -1,0 +1,135 @@
+[
+  {
+    "clients": [
+      "CT2.1-L2RU-P19",
+      "CT2.2-L2RU-P20",
+      "CT2.3-L2RU-P83",
+      "CT2.4-L2NA-P152",
+      "CT2.4-L2RU-P146",
+      "CT2.4-L2RU-P148",
+      "CT2.5-L2RU-P216",
+      "CT2.6-L2RU-P253",
+      "CT2.6-L2RU-P268",
+      "GD1-L2RU-P404",
+      "GD1.5-L2RU-P410",
+      "GD3-L2RU-P531",
+      "GD3-L2RU-P558",
+      "EP1-L2RU-P606",
+      "EP2-L2RU-P24",
+      "EP2.5-L2RU-P28"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "int1",
+            "type": "u32"
+          },
+          {
+            "name": "int2",
+            "type": "u32"
+          },
+          {
+            "name": "int3",
+            "type": "u32"
+          },
+          {
+            "name": "int4",
+            "type": "u32"
+          },
+          {
+            "name": "int5",
+            "type": "u32"
+          },
+          {
+            "name": "effect",
+            "type": "utf16"
+          },
+          {
+            "name": "attribute",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP3-L2RU-P64"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "quality1",
+            "type": "u32"
+          },
+          {
+            "name": "quality2",
+            "type": "u32"
+          },
+          {
+            "name": "enchant_min",
+            "type": "u32"
+          },
+          {
+            "name": "enchant_max",
+            "type": "u32"
+          },
+          {
+            "name": "effect_type",
+            "type": "u32"
+          },
+          {
+            "name": "effect_name",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "item_prefix",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5-L2RU-P152",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "quality1",
+            "type": "u32"
+          },
+          {
+            "name": "quality2",
+            "type": "u32"
+          },
+          {
+            "name": "enchant_min",
+            "type": "u32"
+          },
+          {
+            "name": "enchant_max",
+            "type": "u32"
+          },
+          {
+            "name": "effect_type",
+            "type": "u32"
+          },
+          {
+            "name": "effect_name",
+            "type": "u32",
+            "format": "name-ref"
+          }
+        ]
+      }
+    ]
+  }
+]

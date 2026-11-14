@@ -1,0 +1,57 @@
+[
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "group_name",
+            "type": "u32"
+          },
+          {
+            "name": "group",
+            "type": "u32"
+          },
+          {
+            "count": "group",
+            "fields": [
+              {
+                "name": "start_enchanted_value",
+                "type": "u32"
+              },
+              {
+                "name": "right_main_flow_effect",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "left_main_flow_effect",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "right_variation_flow_effect",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "left_variation_flow_effect",
+                "type": "u32",
+                "format": "name-ref"
+              }
+            ],
+            "name": "group",
+            "type": "group"
+          }
+        ]
+      }
+    ]
+  }
+]

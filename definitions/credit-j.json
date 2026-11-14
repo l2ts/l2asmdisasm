@@ -1,0 +1,19 @@
+[
+  {
+    "clients": [
+      "GD2-L2JP-P447",
+      "EP4-L2RU-P109"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "html",
+            "type": "string"
+          }
+        ],
+        "recordCount": 1
+      }
+    ]
+  }
+]

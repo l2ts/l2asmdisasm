@@ -1,0 +1,465 @@
+[
+  {
+    "clients": [
+      "EP1-L2NA-P603",
+      "EP2-L2KR",
+      "EP2-L2NA-P24",
+      "EP2-L2RU-P24",
+      "EP2.5-L2JP-P28",
+      "EP2.5-L2KR-P43",
+      "EP2.5-L2NA-P28",
+      "EP2.5-L2RU-P28",
+      "EP2.5-L2TW"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "tag",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "drop_type",
+            "type": "u32"
+          },
+          {
+            "name": "drop_anim_type",
+            "type": "u32"
+          },
+          {
+            "name": "drop_radius",
+            "type": "u32"
+          },
+          {
+            "name": "drop_height",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_1",
+            "type": "u32"
+          },
+          {
+            "name": "drop_mesh1",
+            "type": "utf16"
+          },
+          {
+            "name": "drop_mesh2",
+            "type": "utf16"
+          },
+          {
+            "name": "drop_mesh3",
+            "type": "utf16"
+          },
+          {
+            "name": "drop_tex1",
+            "type": "utf16"
+          },
+          {
+            "name": "drop_tex2",
+            "type": "utf16"
+          },
+          {
+            "name": "drop_tex3",
+            "type": "utf16"
+          },
+          {
+            "name": "drop_tex4",
+            "type": "utf16"
+          },
+          {
+            "name": "drop_tex5",
+            "type": "utf16"
+          },
+          {
+            "name": "drop_tex6",
+            "type": "utf16"
+          },
+          {
+            "name": "drop_tex7",
+            "type": "utf16"
+          },
+          {
+            "name": "drop_tex8",
+            "type": "utf16"
+          },
+          {
+            "name": "drop_tex9",
+            "type": "utf16"
+          },
+          {
+            "name": "unknown_2",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_3",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_4",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "name": "icon",
+            "type": "utf16"
+          },
+          {
+            "name": "durability",
+            "type": "i32"
+          },
+          {
+            "name": "weight",
+            "type": "u32"
+          },
+          {
+            "name": "material",
+            "type": "u32"
+          },
+          {
+            "name": "crystallizable",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_5",
+            "type": "u32"
+          },
+          {
+            "name": "related_quest_count",
+            "type": "u32"
+          },
+          {
+            "count": "related_quest_count",
+            "name": "related_quest_id",
+            "type": "u32"
+          },
+          {
+            "name": "color",
+            "type": "u32"
+          },
+          {
+            "name": "is_attribution",
+            "type": "u32"
+          },
+          {
+            "name": "property_params",
+            "type": "u32"
+          },
+          {
+            "name": "icon_panel",
+            "type": "utf16"
+          },
+          {
+            "name": "complete_item_dropsound_type",
+            "type": "string"
+          },
+          {
+            "name": "inventory_type",
+            "type": "u32"
+          },
+          {
+            "name": "mesh_tex_pair",
+            "type": "group",
+            "fields": [
+              {
+                "name": "meshCount",
+                "type": "i32"
+              },
+              {
+                "name": "meshes",
+                "type": "utf16",
+                "count": "meshCount"
+              },
+              {
+                "name": "textureCount",
+                "type": "i32"
+              },
+              {
+                "name": "textures",
+                "type": "utf16",
+                "count": "textureCount"
+              }
+            ]
+          },
+          {
+            "name": "item_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "equip_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "stackable",
+            "type": "u32"
+          },
+          {
+            "name": "family",
+            "type": "u32"
+          },
+          {
+            "name": "grade",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2NA-P109",
+      "EP4-L2NA-P110",
+      "EP4-L2RU-P109",
+      "EP5-L2NA-P140",
+      "EP5-L2NA-P152",
+      "EP5-L2RU-P140",
+      "EP5-L2RU-P152",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2NA-P196",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "tag",
+            "type": "i8"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "drop_type",
+            "type": "i8"
+          },
+          {
+            "name": "drop_anim_type",
+            "type": "i8"
+          },
+          {
+            "name": "drop_radius",
+            "type": "i8"
+          },
+          {
+            "name": "drop_height",
+            "type": "i8"
+          },
+          {
+            "name": "mesh_a_cnt",
+            "type": "i8"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mesh_a_cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "mesh_a_cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ]
+            ],
+            "name": "mesh_a_1_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mesh_a_cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "mesh_a_cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ]
+            ],
+            "name": "tex_a_1_cnt",
+            "type": "compact"
+          },
+          {
+            "count": "tex_a_1_cnt",
+            "enabledBy": [
+              [
+                {
+                  "field": "mesh_a_cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "mesh_a_cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ]
+            ],
+            "name": "tex_a_1_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mesh_a_cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ]
+            ],
+            "name": "mesh_a_2_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mesh_a_cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ]
+            ],
+            "name": "tex_a_2_cnt",
+            "type": "compact"
+          },
+          {
+            "count": "tex_a_2_cnt",
+            "enabledBy": [
+              [
+                {
+                  "field": "mesh_a_cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ]
+            ],
+            "name": "tex_a_2_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "count": 5,
+            "name": "icon_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "durability",
+            "type": "i16"
+          },
+          {
+            "name": "weight",
+            "type": "i16"
+          },
+          {
+            "name": "material",
+            "type": "i8"
+          },
+          {
+            "name": "crystallizable",
+            "type": "i8"
+          },
+          {
+            "name": "quest_cnt",
+            "type": "compact"
+          },
+          {
+            "count": "quest_cnt",
+            "name": "quest",
+            "type": "u16"
+          },
+          {
+            "name": "color",
+            "type": "i8"
+          },
+          {
+            "name": "is_attribution",
+            "type": "i8"
+          },
+          {
+            "name": "property_params",
+            "type": "i16"
+          },
+          {
+            "name": "icon_ext_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "dropsound_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "inventory_type",
+            "type": "i8"
+          },
+          {
+            "name": "mesh_b_cnt",
+            "type": "compact"
+          },
+          {
+            "count": "mesh_b_cnt",
+            "name": "mesh_b_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "tex_b_cnt",
+            "type": "compact"
+          },
+          {
+            "count": "tex_b_cnt",
+            "name": "tex_b_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "item_sound_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "equip_sound_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "stackable",
+            "type": "i8"
+          },
+          {
+            "name": "family",
+            "type": "i32"
+          },
+          {
+            "name": "grade",
+            "type": "i8"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "clients": [
+      "EP5-L2RU-P140"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "transform_id",
+            "type": "u32"
+          },
+          {
+            "name": "gender",
+            "type": "u32"
+          },
+          {
+            "name": "npc_id",
+            "type": "u32"
+          },
+          {
+            "name": "weapon_id",
+            "type": "u32"
+          },
+          {
+            "name": "transform_effect_name",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "return_effect_name",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "count": 5,
+            "name": "unknown_2",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

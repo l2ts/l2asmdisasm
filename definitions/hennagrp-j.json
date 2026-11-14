@@ -1,0 +1,73 @@
+[
+  {
+    "clients": [
+      "GD2-L2JP-P447"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "dye_id",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "icon",
+            "type": "string"
+          },
+          {
+            "name": "symbol_description",
+            "type": "string"
+          },
+          {
+            "name": "symbol_add_name",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP4-L2RU-P109"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "symbol_id",
+            "type": "u32"
+          },
+          {
+            "name": "dye_item_id",
+            "type": "u32"
+          },
+          {
+            "name": "symbol_name",
+            "type": "string"
+          },
+          {
+            "name": "symbol_icon",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "symbol_add_name",
+            "type": "string"
+          },
+          {
+            "name": "symbol_description",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "clients": [
+      "EP3-L2RU-P64",
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5-L2RU-P152",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "option_type",
+            "type": "u32"
+          },
+          {
+            "name": "step",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "desc",
+            "type": "string"
+          },
+          {
+            "name": "extraction_itemid",
+            "type": "u32"
+          },
+          {
+            "name": "icon",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "icon_panel",
+            "type": "u32",
+            "format": "name-ref"
+          }
+        ]
+      }
+    ]
+  }
+]

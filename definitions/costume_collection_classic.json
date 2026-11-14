@@ -1,0 +1,44 @@
+[
+  {
+    "clients": [
+      "EP5.5-L2NA-P196",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "costume_collection_id",
+            "type": "u32"
+          },
+          {
+            "name": "costume_list",
+            "type": "compact"
+          },
+          {
+            "count": "costume_list",
+            "name": "param_costume",
+            "type": "u32"
+          },
+          {
+            "name": "skill_id",
+            "type": "u32"
+          },
+          {
+            "name": "skill_level",
+            "type": "u32"
+          },
+          {
+            "name": "applycountry",
+            "type": "compact"
+          },
+          {
+            "count": "applycountry",
+            "name": "param_applycountry",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

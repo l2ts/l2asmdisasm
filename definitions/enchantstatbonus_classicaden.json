@@ -1,0 +1,42 @@
+[
+  {
+    "clients": [
+      "EP5.5-L2NA-P196"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "weapon_grade",
+            "type": "u32"
+          },
+          {
+            "name": "magic_weapon",
+            "type": "u32"
+          },
+          {
+            "name": "unknown",
+            "type": "u32"
+          },
+          {
+            "name": "weapon_type",
+            "type": "compact"
+          },
+          {
+            "count": "weapon_type",
+            "name": "type",
+            "type": "u32"
+          },
+          {
+            "name": "soulshotpower",
+            "type": "f32"
+          },
+          {
+            "name": "spiritshotpower",
+            "type": "f32"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "clients": [
+      "EP2.5-L2KR-P43"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "count": 9,
+            "name": "Race",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP5.5-L2KR-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "class",
+            "type": "u32"
+          },
+          {
+            "name": "classrole",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "classrole_name",
+            "type": "i8"
+          },
+          {
+            "name": "classtransfer_degree",
+            "type": "i8"
+          },
+          {
+            "name": "str",
+            "type": "u32"
+          },
+          {
+            "name": "dex",
+            "type": "u32"
+          },
+          {
+            "name": "con",
+            "type": "u32"
+          },
+          {
+            "name": "int",
+            "type": "u32"
+          },
+          {
+            "name": "wit",
+            "type": "u32"
+          },
+          {
+            "name": "men",
+            "type": "u32"
+          },
+          {
+            "name": "luc",
+            "type": "u32"
+          },
+          {
+            "name": "cha",
+            "type": "u32"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

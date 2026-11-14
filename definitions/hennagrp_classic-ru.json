@@ -1,0 +1,78 @@
+[
+  {
+    "clients": [
+      "EP2-L2RU-P24",
+      "EP2.5-L2RU-P28"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "symbol_id",
+            "type": "u32"
+          },
+          {
+            "name": "dye_item_id",
+            "type": "u32"
+          },
+          {
+            "name": "symbol_name",
+            "type": "string"
+          },
+          {
+            "name": "symbol_icon",
+            "type": "string"
+          },
+          {
+            "name": "symbol_add_name",
+            "type": "string"
+          },
+          {
+            "name": "symbol_description",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP3-L2RU-P64",
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5-L2RU-P152",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "symbol_id",
+            "type": "u32"
+          },
+          {
+            "name": "dye_item_id",
+            "type": "u32"
+          },
+          {
+            "name": "symbol_name",
+            "type": "string"
+          },
+          {
+            "name": "symbol_icon",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "symbol_add_name",
+            "type": "string"
+          },
+          {
+            "name": "symbol_description",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

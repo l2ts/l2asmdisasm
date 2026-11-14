@@ -1,0 +1,36 @@
+[
+  {
+    "clients": [
+      "EP5-L2NA-P140",
+      "EP5-L2NA-P152",
+      "EP5.5-L2NA-P196"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "level",
+            "type": "u16"
+          },
+          {
+            "name": "num_general",
+            "type": "u16"
+          },
+          {
+            "name": "num_elite",
+            "type": "u16"
+          },
+          {
+            "name": "level_desc",
+            "type": "compact"
+          },
+          {
+            "count": "level_desc",
+            "name": "param_level_desc",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

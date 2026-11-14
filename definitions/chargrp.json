@@ -1,0 +1,7383 @@
+[
+  {
+    "clients": [
+      "C3-L2NA-P530",
+      "C4-L2NA-P656",
+      "C5-L2NA-P693",
+      "CT0-L2NA-P737",
+      "CT0-L2NA-P746"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "face_icon",
+            "type": "utf16"
+          },
+          {
+            "name": "hair_mesh_count",
+            "type": "i32"
+          },
+          {
+            "name": "hair_texture_count",
+            "type": "i32"
+          },
+          {
+            "name": "face_mesh_count",
+            "type": "i32"
+          },
+          {
+            "name": "face_texture_count",
+            "type": "i32"
+          },
+          {
+            "count": "hair_mesh_count",
+            "name": "hair_mesh",
+            "type": "utf16"
+          },
+          {
+            "count": "hair_texture_count",
+            "name": "hair_texture",
+            "type": "utf16"
+          },
+          {
+            "count": "face_mesh_count",
+            "name": "face_mesh",
+            "type": "utf16"
+          },
+          {
+            "count": "face_texture_count",
+            "name": "face_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "attack_effect",
+            "type": "utf16"
+          },
+          {
+            "name": "walkanimframe",
+            "type": "i32"
+          },
+          {
+            "name": "attack_sound_count",
+            "type": "i32"
+          },
+          {
+            "name": "defense_sound_count",
+            "type": "i32"
+          },
+          {
+            "name": "damage_sound_count",
+            "type": "i32"
+          },
+          {
+            "count": "attack_sound_count",
+            "name": "attack_sound",
+            "type": "utf16"
+          },
+          {
+            "count": "defense_sound_count",
+            "name": "defense_sound",
+            "type": "utf16"
+          },
+          {
+            "count": "damage_sound_count",
+            "name": "damage_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_hand_count",
+            "type": "i32"
+          },
+          {
+            "count": "voice_sound_hand_count",
+            "name": "voice_sound_hand",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_1hs_count",
+            "type": "i32"
+          },
+          {
+            "count": "voice_sound_1hs_count",
+            "name": "voice_sound_1hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_2hs_count",
+            "type": "i32"
+          },
+          {
+            "count": "voice_sound_2hs_count",
+            "name": "voice_sound_2hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_dual_count",
+            "type": "i32"
+          },
+          {
+            "count": "voice_sound_dual_count",
+            "name": "voice_sound_dual",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_pole_count",
+            "type": "i32"
+          },
+          {
+            "count": "voice_sound_pole_count",
+            "name": "voice_sound_pole",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_bow_count",
+            "type": "i32"
+          },
+          {
+            "count": "voice_sound_bow_count",
+            "name": "voice_sound_bow",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_6_count",
+            "type": "i32"
+          },
+          {
+            "count": "voice_sound_6_count",
+            "name": "voice_sound_6",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_fist_count",
+            "type": "i32"
+          },
+          {
+            "count": "voice_sound_fist_count",
+            "name": "voice_sound_fist",
+            "type": "utf16"
+          }
+        ],
+        "recordCount": 15
+      }
+    ]
+  },
+  {
+    "clients": [
+      "CT1-L2NA-P828",
+      "CT1.5-L2NA-P831"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "count": 240,
+            "name": "hair_tab",
+            "type": "utf16"
+          },
+          {
+            "name": "face_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_mesh_count",
+            "name": "face_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "face_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_texture_count",
+            "name": "face_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "unknown_1",
+            "size": 162,
+            "type": "padding"
+          },
+          {
+            "name": "gloves_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_count",
+            "name": "gloves_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_count",
+            "name": "gloves_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_add_count",
+            "name": "gloves_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_add_count",
+            "name": "gloves_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_byte_count",
+            "name": "gloves_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "gloves_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_dword_count",
+            "name": "gloves_tab_dword",
+            "type": "u32"
+          },
+          {
+            "name": "chest_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_count",
+            "name": "chest_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_count",
+            "name": "chest_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_add_count",
+            "name": "chest_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_add_count",
+            "name": "chest_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_byte_count",
+            "name": "chest_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "chest_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_dword_count",
+            "name": "chest_tab_dword",
+            "type": "u32"
+          },
+          {
+            "name": "legs_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_count",
+            "name": "legs_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_count",
+            "name": "legs_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_add_count",
+            "name": "legs_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_add_count",
+            "name": "legs_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_byte_count",
+            "name": "legs_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "legs_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_dword_count",
+            "name": "legs_tab_dword",
+            "type": "u32"
+          },
+          {
+            "name": "feet_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_count",
+            "name": "feet_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_count",
+            "name": "feet_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_add_count",
+            "name": "feet_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_add_count",
+            "name": "feet_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_byte_count",
+            "name": "feet_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "feet_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_dword_count",
+            "name": "feet_tab_dword",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_2",
+            "size": 270,
+            "type": "padding"
+          },
+          {
+            "name": "attack_effect",
+            "type": "utf16"
+          },
+          {
+            "name": "walkanimframe",
+            "type": "u32"
+          },
+          {
+            "name": "attack_sound_count",
+            "type": "u32"
+          },
+          {
+            "name": "defense_sound_count",
+            "type": "u32"
+          },
+          {
+            "name": "damage_sound_count",
+            "type": "u32"
+          },
+          {
+            "count": "attack_sound_count",
+            "name": "attack_sound",
+            "type": "utf16"
+          },
+          {
+            "count": "defense_sound_count",
+            "name": "defense_sound",
+            "type": "utf16"
+          },
+          {
+            "count": "damage_sound_count",
+            "name": "damage_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_hand_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_hand_count",
+            "name": "voice_sound_hand",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_1hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_1hs_count",
+            "name": "voice_sound_1hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_2hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_2hs_count",
+            "name": "voice_sound_2hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_dual_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_dual_count",
+            "name": "voice_sound_dual",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_pole_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_pole_count",
+            "name": "voice_sound_pole",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_bow_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_bow_count",
+            "name": "voice_sound_bow",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_6_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_6_count",
+            "name": "voice_sound_6",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_fist_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_fist_count",
+            "name": "voice_sound_fist",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_8_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_8_count",
+            "name": "voice_sound_8",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_9_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_9_count",
+            "name": "voice_sound_9",
+            "type": "utf16"
+          },
+          {
+            "name": "final",
+            "type": "u32"
+          }
+        ],
+        "recordCount": 17
+      }
+    ]
+  },
+  {
+    "clients": [
+      "CT2.1-L2NA-P851",
+      "CT2.1-L2RU-P19",
+      "CT2.2-L2NA-P12",
+      "CT2.2-L2RU-P20"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "count": 240,
+            "name": "hair_tab",
+            "type": "utf16"
+          },
+          {
+            "name": "face_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_mesh_count",
+            "name": "face_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "face_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_texture_count",
+            "name": "face_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "unknown_1",
+            "size": 162,
+            "type": "padding"
+          },
+          {
+            "name": "gloves_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_count",
+            "name": "gloves_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_count",
+            "name": "gloves_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_add_count",
+            "name": "gloves_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_add_count",
+            "name": "gloves_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_byte_count",
+            "name": "gloves_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "gloves_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_dword_count",
+            "name": "gloves_tab_dword",
+            "type": "u32"
+          },
+          {
+            "name": "chest_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_count",
+            "name": "chest_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_count",
+            "name": "chest_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_add_count",
+            "name": "chest_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_add_count",
+            "name": "chest_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_byte_count",
+            "name": "chest_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "chest_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_dword_count",
+            "name": "chest_tab_dword",
+            "type": "u32"
+          },
+          {
+            "name": "legs_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_count",
+            "name": "legs_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_count",
+            "name": "legs_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_add_count",
+            "name": "legs_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_add_count",
+            "name": "legs_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_byte_count",
+            "name": "legs_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "legs_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_dword_count",
+            "name": "legs_tab_dword",
+            "type": "u32"
+          },
+          {
+            "name": "feet_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_count",
+            "name": "feet_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_count",
+            "name": "feet_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_add_count",
+            "name": "feet_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_add_count",
+            "name": "feet_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_byte_count",
+            "name": "feet_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "feet_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_dword_count",
+            "name": "feet_tab_dword",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_2",
+            "size": 270,
+            "type": "padding"
+          },
+          {
+            "name": "attack_effect",
+            "type": "utf16"
+          },
+          {
+            "name": "walkanimframe",
+            "type": "u32"
+          },
+          {
+            "name": "attack_sound_count",
+            "type": "u32"
+          },
+          {
+            "name": "defense_sound_count",
+            "type": "u32"
+          },
+          {
+            "name": "damage_sound_count",
+            "type": "u32"
+          },
+          {
+            "count": "attack_sound_count",
+            "name": "attack_sound",
+            "type": "utf16"
+          },
+          {
+            "count": "defense_sound_count",
+            "name": "defense_sound",
+            "type": "utf16"
+          },
+          {
+            "count": "damage_sound_count",
+            "name": "damage_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_hand_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_hand_count",
+            "name": "voice_sound_hand",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_1hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_1hs_count",
+            "name": "voice_sound_1hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_2hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_2hs_count",
+            "name": "voice_sound_2hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_dual_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_dual_count",
+            "name": "voice_sound_dual",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_pole_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_pole_count",
+            "name": "voice_sound_pole",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_bow_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_bow_count",
+            "name": "voice_sound_bow",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_6_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_6_count",
+            "name": "voice_sound_6",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_fist_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_fist_count",
+            "name": "voice_sound_fist",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_8_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_8_count",
+            "name": "voice_sound_8",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_9_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_9_count",
+            "name": "voice_sound_9",
+            "type": "utf16"
+          },
+          {
+            "name": "final",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "count": 3,
+            "name": "unknown_3",
+            "type": "i32"
+          }
+        ],
+        "recordCount": 17
+      }
+    ]
+  },
+  {
+    "clients": [
+      "CT2.3-L2KR",
+      "CT2.3-L2NA-P83",
+      "CT2.3-L2RU-P83"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "count": 240,
+            "name": "hair_tab",
+            "type": "utf16"
+          },
+          {
+            "name": "face_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_mesh_count",
+            "name": "face_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "face_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_texture_count",
+            "name": "face_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "unknown_1",
+            "size": 360,
+            "type": "padding"
+          },
+          {
+            "name": "gloves_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_count",
+            "name": "gloves_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_count",
+            "name": "gloves_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_add_count",
+            "name": "gloves_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_add_count",
+            "name": "gloves_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_byte_count",
+            "name": "gloves_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "gloves_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_dword_count",
+            "name": "glove_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "chest_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_count",
+            "name": "chest_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_count",
+            "name": "chest_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_add_count",
+            "name": "chest_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_add_count",
+            "name": "chest_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_byte_count",
+            "name": "chest_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "chest_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_dword_count",
+            "name": "upper_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "legs_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_count",
+            "name": "legs_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_count",
+            "name": "legs_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_add_count",
+            "name": "legs_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_add_count",
+            "name": "legs_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_byte_count",
+            "name": "legs_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "legs_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_dword_count",
+            "name": "lower_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "feet_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_count",
+            "name": "feet_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_count",
+            "name": "feet_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_add_count",
+            "name": "feet_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_add_count",
+            "name": "feet_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_byte_count",
+            "name": "feet_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "feet_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_dword_count",
+            "name": "boot_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "unknown_2",
+            "size": 90,
+            "type": "padding"
+          },
+          {
+            "name": "attack_effect",
+            "type": "utf16"
+          },
+          {
+            "name": "walkanimframe",
+            "type": "u32"
+          },
+          {
+            "name": "attack_sound_count",
+            "type": "u32"
+          },
+          {
+            "name": "defense_sound_count",
+            "type": "u32"
+          },
+          {
+            "name": "damage_sound_count",
+            "type": "u32"
+          },
+          {
+            "count": "attack_sound_count",
+            "name": "attack_sound",
+            "type": "utf16"
+          },
+          {
+            "count": "defense_sound_count",
+            "name": "defense_sound",
+            "type": "utf16"
+          },
+          {
+            "count": "damage_sound_count",
+            "name": "damage_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_hand_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_hand_count",
+            "name": "voice_sound_hand",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_1hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_1hs_count",
+            "name": "voice_sound_1hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_2hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_2hs_count",
+            "name": "voice_sound_2hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_dual_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_dual_count",
+            "name": "voice_sound_dual",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_pole_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_pole_count",
+            "name": "voice_sound_pole",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_bow_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_bow_count",
+            "name": "voice_sound_bow",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_6_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_6_count",
+            "name": "voice_sound_6",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_fist_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_fist_count",
+            "name": "voice_sound_fist",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_8_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_8_count",
+            "name": "voice_sound_8",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_9_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_9_count",
+            "name": "voice_sound_9",
+            "type": "utf16"
+          },
+          {
+            "count": 2,
+            "name": "final",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "count": 3,
+            "name": "unknown_3",
+            "type": "i32"
+          },
+          {
+            "name": "cntp1",
+            "type": "u32"
+          },
+          {
+            "count": "cntp1",
+            "name": "p1",
+            "type": "utf16"
+          },
+          {
+            "name": "cntp2",
+            "type": "u32"
+          },
+          {
+            "count": "cntp2",
+            "name": "p2",
+            "type": "utf16"
+          }
+        ],
+        "recordCount": 17
+      }
+    ]
+  },
+  {
+    "clients": [
+      "CT2.4-L2NA-P148",
+      "CT2.4-L2NA-P152",
+      "CT2.4-L2RU-P146",
+      "CT2.4-L2RU-P148",
+      "CT2.5-L2NA-P216",
+      "CT2.5-L2RU-P216",
+      "CT2.6-L2NA-P267",
+      "CT2.6-L2RU-P253",
+      "CT2.6-L2RU-P268"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "count": 300,
+            "name": "hair_tab",
+            "type": "utf16"
+          },
+          {
+            "name": "face_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_mesh_count",
+            "name": "face_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "face_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_texture_count",
+            "name": "face_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "unknown_1",
+            "size": 360,
+            "type": "padding"
+          },
+          {
+            "name": "gloves_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_count",
+            "name": "gloves_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_count",
+            "name": "gloves_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_add_count",
+            "name": "gloves_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_add_count",
+            "name": "gloves_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_byte_count",
+            "name": "gloves_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "gloves_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_dword_count",
+            "name": "glove_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "chest_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_count",
+            "name": "chest_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_count",
+            "name": "chest_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_add_count",
+            "name": "chest_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_add_count",
+            "name": "chest_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_byte_count",
+            "name": "chest_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "chest_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_dword_count",
+            "name": "upper_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "legs_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_count",
+            "name": "legs_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_count",
+            "name": "legs_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_add_count",
+            "name": "legs_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_add_count",
+            "name": "legs_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_byte_count",
+            "name": "legs_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "legs_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_dword_count",
+            "name": "lower_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "feet_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_count",
+            "name": "feet_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_count",
+            "name": "feet_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_add_count",
+            "name": "feet_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_add_count",
+            "name": "feet_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_byte_count",
+            "name": "feet_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "feet_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_dword_count",
+            "name": "boot_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "unknown_2",
+            "size": 90,
+            "type": "padding"
+          },
+          {
+            "name": "attack_effect",
+            "type": "utf16"
+          },
+          {
+            "name": "walkanimframe",
+            "type": "u32"
+          },
+          {
+            "name": "attack_sound_count",
+            "type": "u32"
+          },
+          {
+            "name": "defense_sound_count",
+            "type": "u32"
+          },
+          {
+            "name": "damage_sound_count",
+            "type": "u32"
+          },
+          {
+            "count": "attack_sound_count",
+            "name": "attack_sound",
+            "type": "utf16"
+          },
+          {
+            "count": "defense_sound_count",
+            "name": "defense_sound",
+            "type": "utf16"
+          },
+          {
+            "count": "damage_sound_count",
+            "name": "damage_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_hand_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_hand_count",
+            "name": "voice_sound_hand",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_1hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_1hs_count",
+            "name": "voice_sound_1hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_2hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_2hs_count",
+            "name": "voice_sound_2hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_dual_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_dual_count",
+            "name": "voice_sound_dual",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_pole_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_pole_count",
+            "name": "voice_sound_pole",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_bow_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_bow_count",
+            "name": "voice_sound_bow",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_6_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_6_count",
+            "name": "voice_sound_6",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_fist_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_fist_count",
+            "name": "voice_sound_fist",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_8_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_8_count",
+            "name": "voice_sound_8",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_9_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_9_count",
+            "name": "voice_sound_9",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_10_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_10_count",
+            "name": "voice_sound_10",
+            "type": "utf16"
+          },
+          {
+            "name": "final",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "count": 3,
+            "name": "unknown_3",
+            "type": "i32"
+          },
+          {
+            "name": "cntp1",
+            "type": "u32"
+          },
+          {
+            "count": "cntp1",
+            "name": "p1",
+            "type": "utf16"
+          },
+          {
+            "name": "cntp2",
+            "type": "u32"
+          },
+          {
+            "count": "cntp2",
+            "name": "p2",
+            "type": "utf16"
+          }
+        ],
+        "recordCount": 17
+      }
+    ]
+  },
+  {
+    "clients": [
+      "GD1-L2CN",
+      "GD1-L2KR",
+      "GD1-L2KR-P389",
+      "GD1-L2NA-P414",
+      "GD1-L2RU-P404",
+      "GD1.5-L2NA-P410",
+      "GD1.5-L2NA-P411",
+      "GD1.5-L2RU-P410",
+      "GD1.5-L2TW-P410",
+      "GD1.5-L2TW-P411",
+      "GD2-L2JP-P447",
+      "GD2-L2TW-P447",
+      "GD2-L2TW-P448",
+      "GD2-L2TW-P449",
+      "GD2.5-L2KR-P516",
+      "GD2.5-L2TW-P479",
+      "GD2.5-L2TW-P488",
+      "GD3-L2TW-P528",
+      "GD3-L2TW-P569",
+      "GD3.5-L2TW-P575"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "count": 360,
+            "name": "hair_tab",
+            "type": "utf16"
+          },
+          {
+            "name": "face_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_mesh_count",
+            "name": "face_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "face_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_texture_count",
+            "name": "face_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "unknown_1",
+            "size": 360,
+            "type": "padding"
+          },
+          {
+            "name": "gloves_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_count",
+            "name": "gloves_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_count",
+            "name": "gloves_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_add_count",
+            "name": "gloves_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_add_count",
+            "name": "gloves_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_byte_count",
+            "name": "gloves_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "gloves_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_dword_count",
+            "name": "glove_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "chest_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_count",
+            "name": "chest_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_count",
+            "name": "chest_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_add_count",
+            "name": "chest_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_add_count",
+            "name": "chest_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_byte_count",
+            "name": "chest_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "chest_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_dword_count",
+            "name": "upper_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "legs_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_count",
+            "name": "legs_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_count",
+            "name": "legs_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_add_count",
+            "name": "legs_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_add_count",
+            "name": "legs_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_byte_count",
+            "name": "legs_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "legs_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_dword_count",
+            "name": "lower_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "feet_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_count",
+            "name": "feet_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_count",
+            "name": "feet_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_add_count",
+            "name": "feet_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_add_count",
+            "name": "feet_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_byte_count",
+            "name": "feet_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "feet_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_dword_count",
+            "name": "boot_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "unknown_2",
+            "size": 90,
+            "type": "padding"
+          },
+          {
+            "name": "attack_effect",
+            "type": "utf16"
+          },
+          {
+            "name": "walkanimframe",
+            "type": "u32"
+          },
+          {
+            "name": "attack_sound_count",
+            "type": "u32"
+          },
+          {
+            "name": "defense_sound_count",
+            "type": "u32"
+          },
+          {
+            "name": "damage_sound_count",
+            "type": "u32"
+          },
+          {
+            "count": "attack_sound_count",
+            "name": "attack_sound",
+            "type": "utf16"
+          },
+          {
+            "count": "defense_sound_count",
+            "name": "defense_sound",
+            "type": "utf16"
+          },
+          {
+            "count": "damage_sound_count",
+            "name": "damage_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_hand_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_hand_count",
+            "name": "voice_sound_hand",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_1hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_1hs_count",
+            "name": "voice_sound_1hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_2hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_2hs_count",
+            "name": "voice_sound_2hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_dual_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_dual_count",
+            "name": "voice_sound_dual",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_pole_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_pole_count",
+            "name": "voice_sound_pole",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_bow_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_bow_count",
+            "name": "voice_sound_bow",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_6_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_6_count",
+            "name": "voice_sound_6",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_fist_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_fist_count",
+            "name": "voice_sound_fist",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_8_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_8_count",
+            "name": "voice_sound_8",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_9_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_9_count",
+            "name": "voice_sound_9",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_10_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_10_count",
+            "name": "voice_sound_10",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_11_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_11_count",
+            "name": "voice_sound_11",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_12_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_12_count",
+            "name": "voice_sound_12",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_13_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_13_count",
+            "name": "voice_sound_13",
+            "type": "utf16"
+          },
+          {
+            "name": "final",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "count": 3,
+            "name": "unknown_3",
+            "type": "i32"
+          },
+          {
+            "name": "cntp1",
+            "type": "u32"
+          },
+          {
+            "count": "cntp1",
+            "name": "p1",
+            "type": "utf16"
+          },
+          {
+            "name": "cntp2",
+            "type": "u32"
+          },
+          {
+            "count": "cntp2",
+            "name": "p2",
+            "type": "utf16"
+          }
+        ],
+        "recordCount": 17
+      }
+    ]
+  },
+  {
+    "clients": [
+      "GD2-L2NA-P448",
+      "GD2-L2NA-P449",
+      "GD2.5-L2NA-P479"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "count": 600,
+            "name": "hair_tab",
+            "type": "utf16"
+          },
+          {
+            "name": "face_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_mesh_count",
+            "name": "face_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "face_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_texture_count",
+            "name": "face_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "unknown_1",
+            "size": 680,
+            "type": "padding"
+          },
+          {
+            "name": "gloves_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_count",
+            "name": "gloves_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_count",
+            "name": "gloves_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_add_count",
+            "name": "gloves_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_add_count",
+            "name": "gloves_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_byte_count",
+            "name": "gloves_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "gloves_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_dword_count",
+            "name": "glove_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_gmb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gmb",
+            "name": "glove_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_gte",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gte",
+            "name": "glove_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_gmc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gmc",
+            "name": "glove_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_gtf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gtf",
+            "name": "glove_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_count",
+            "name": "chest_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_count",
+            "name": "chest_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_add_count",
+            "name": "chest_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_add_count",
+            "name": "chest_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_byte_count",
+            "name": "chest_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "chest_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_dword_count",
+            "name": "upper_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_umb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_umb",
+            "name": "upper_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_ute",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_ute",
+            "name": "upper_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_umc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_umc",
+            "name": "upper_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_utf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_utf",
+            "name": "upper_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_count",
+            "name": "legs_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_count",
+            "name": "legs_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_add_count",
+            "name": "legs_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_add_count",
+            "name": "legs_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_byte_count",
+            "name": "legs_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "legs_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_dword_count",
+            "name": "lower_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_lmb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_lmb",
+            "name": "lower_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_lte",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_lte",
+            "name": "lower_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_lmc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_lmc",
+            "name": "lower_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_ltf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_ltf",
+            "name": "lower_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_count",
+            "name": "feet_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_count",
+            "name": "feet_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_add_count",
+            "name": "feet_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_add_count",
+            "name": "feet_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_byte_count",
+            "name": "feet_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "feet_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_dword_count",
+            "name": "boot_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_bmb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_bmb",
+            "name": "boot_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_bte",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_bte",
+            "name": "boot_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_bmc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_bmc",
+            "name": "boot_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_btf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_btf",
+            "name": "boot_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "unknown_2",
+            "size": 170,
+            "type": "padding"
+          },
+          {
+            "name": "attack_effect",
+            "type": "utf16"
+          },
+          {
+            "name": "walkanimframe",
+            "type": "u32"
+          },
+          {
+            "name": "attack_sound_count",
+            "type": "u8"
+          },
+          {
+            "count": "attack_sound_count",
+            "name": "attack_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "defense_sound_count",
+            "type": "u8"
+          },
+          {
+            "count": "defense_sound_count",
+            "name": "defense_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "damage_sound_count",
+            "type": "u8"
+          },
+          {
+            "count": "damage_sound_count",
+            "name": "damage_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_hand_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_hand_count",
+            "name": "voice_sound_hand",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_1hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_1hs_count",
+            "name": "voice_sound_1hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_2hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_2hs_count",
+            "name": "voice_sound_2hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_dual_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_dual_count",
+            "name": "voice_sound_dual",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_pole_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_pole_count",
+            "name": "voice_sound_pole",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_bow_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_bow_count",
+            "name": "voice_sound_bow",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_6_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_6_count",
+            "name": "voice_sound_6",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_fist_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_fist_count",
+            "name": "voice_sound_fist",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_8_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_8_count",
+            "name": "voice_sound_8",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_9_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_9_count",
+            "name": "voice_sound_9",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_10_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_10_count",
+            "name": "voice_sound_10",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_11_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_11_count",
+            "name": "voice_sound_11",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_12_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_12_count",
+            "name": "voice_sound_12",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_13_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_13_count",
+            "name": "voice_sound_13",
+            "type": "utf16"
+          },
+          {
+            "name": "final",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "count": 3,
+            "name": "unknown_3",
+            "type": "i32"
+          },
+          {
+            "name": "cntp1",
+            "type": "u32"
+          },
+          {
+            "count": "cntp1",
+            "name": "p1",
+            "type": "utf16"
+          },
+          {
+            "name": "cntp2",
+            "type": "u32"
+          },
+          {
+            "count": "cntp2",
+            "name": "p2",
+            "type": "utf16"
+          }
+        ],
+        "recordCount": 17
+      }
+    ]
+  },
+  {
+    "clients": [
+      "GD3-L2KR",
+      "GD3-L2NA-P531",
+      "GD3-L2NA-P558",
+      "GD3-L2RU-P531",
+      "GD3-L2RU-P558"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "count": 600,
+            "name": "hair_tab",
+            "type": "utf16"
+          },
+          {
+            "name": "face_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_mesh_count",
+            "name": "face_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "face_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_texture_count",
+            "name": "face_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_fm2",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_fm2",
+            "name": "face_mesh2",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_ft2",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_ft2",
+            "name": "face_tex",
+            "type": "utf16"
+          },
+          {
+            "name": "unknown_1",
+            "size": 680,
+            "type": "padding"
+          },
+          {
+            "name": "gloves_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_count",
+            "name": "gloves_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_count",
+            "name": "gloves_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_add_count",
+            "name": "gloves_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_add_count",
+            "name": "gloves_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_byte_count",
+            "name": "gloves_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "gloves_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_dword_count",
+            "name": "glove_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_gmb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gmb",
+            "name": "glove_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_gte",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gte",
+            "name": "glove_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_gmc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gmc",
+            "name": "glove_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_gtf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gtf",
+            "name": "glove_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_count",
+            "name": "chest_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_count",
+            "name": "chest_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_add_count",
+            "name": "chest_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_add_count",
+            "name": "chest_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_byte_count",
+            "name": "chest_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "chest_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_dword_count",
+            "name": "upper_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_umb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_umb",
+            "name": "upper_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_ute",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_ute",
+            "name": "upper_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_umc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_umc",
+            "name": "upper_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_utf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_utf",
+            "name": "upper_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_count",
+            "name": "legs_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_count",
+            "name": "legs_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_add_count",
+            "name": "legs_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_add_count",
+            "name": "legs_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_byte_count",
+            "name": "legs_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "legs_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_dword_count",
+            "name": "lower_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_lmb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_lmb",
+            "name": "lower_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_lte",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_lte",
+            "name": "lower_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_lmc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_lmc",
+            "name": "lower_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_ltf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_ltf",
+            "name": "lower_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_count",
+            "name": "feet_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_count",
+            "name": "feet_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_add_count",
+            "name": "feet_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_add_count",
+            "name": "feet_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_byte_count",
+            "name": "feet_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "feet_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_dword_count",
+            "name": "boot_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_bmb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_bmb",
+            "name": "boot_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_bte",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_bte",
+            "name": "boot_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_bmc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_bmc",
+            "name": "boot_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_btf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_btf",
+            "name": "boot_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "unknown_2",
+            "size": 170,
+            "type": "padding"
+          },
+          {
+            "name": "attack_effect",
+            "type": "utf16"
+          },
+          {
+            "name": "walkanimframe",
+            "type": "u32"
+          },
+          {
+            "name": "attack_sound_count",
+            "type": "u8"
+          },
+          {
+            "count": "attack_sound_count",
+            "name": "attack_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "defense_sound_count",
+            "type": "u8"
+          },
+          {
+            "count": "defense_sound_count",
+            "name": "defense_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "damage_sound_count",
+            "type": "u8"
+          },
+          {
+            "count": "damage_sound_count",
+            "name": "damage_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_hand_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_hand_count",
+            "name": "voice_sound_hand",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_1hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_1hs_count",
+            "name": "voice_sound_1hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_2hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_2hs_count",
+            "name": "voice_sound_2hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_dual_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_dual_count",
+            "name": "voice_sound_dual",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_pole_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_pole_count",
+            "name": "voice_sound_pole",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_bow_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_bow_count",
+            "name": "voice_sound_bow",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_6_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_6_count",
+            "name": "voice_sound_6",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_fist_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_fist_count",
+            "name": "voice_sound_fist",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_8_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_8_count",
+            "name": "voice_sound_8",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_9_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_9_count",
+            "name": "voice_sound_9",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_10_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_10_count",
+            "name": "voice_sound_10",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_11_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_11_count",
+            "name": "voice_sound_11",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_12_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_12_count",
+            "name": "voice_sound_12",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_13_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_13_count",
+            "name": "voice_sound_13",
+            "type": "utf16"
+          },
+          {
+            "name": "final",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "count": 3,
+            "name": "unknown_3",
+            "type": "i32"
+          },
+          {
+            "name": "cntp1",
+            "type": "u32"
+          },
+          {
+            "count": "cntp1",
+            "name": "p1",
+            "type": "utf16"
+          },
+          {
+            "name": "cntp2",
+            "type": "u32"
+          },
+          {
+            "count": "cntp2",
+            "name": "p2",
+            "type": "utf16"
+          }
+        ],
+        "recordCount": 17
+      }
+    ]
+  },
+  {
+    "clients": [
+      "GD3.5-L2KR"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "count": 660,
+            "name": "hair_tab",
+            "type": "utf16"
+          },
+          {
+            "name": "face_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_mesh_count",
+            "name": "face_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "face_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_texture_count",
+            "name": "face_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_fm2",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_fm2",
+            "name": "face_mesh2",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_ft2",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_ft2",
+            "name": "face_tex",
+            "type": "utf16"
+          },
+          {
+            "name": "unknown_1",
+            "size": 680,
+            "type": "padding"
+          },
+          {
+            "name": "gloves_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_count",
+            "name": "gloves_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_count",
+            "name": "gloves_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_add_count",
+            "name": "gloves_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_add_count",
+            "name": "gloves_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_byte_count",
+            "name": "gloves_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "gloves_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_dword_count",
+            "name": "glove_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_gmb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gmb",
+            "name": "glove_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_gte",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gte",
+            "name": "glove_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_gmc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gmc",
+            "name": "glove_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_gtf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gtf",
+            "name": "glove_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_count",
+            "name": "chest_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_count",
+            "name": "chest_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_add_count",
+            "name": "chest_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_add_count",
+            "name": "chest_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_byte_count",
+            "name": "chest_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "chest_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_dword_count",
+            "name": "upper_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_umb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_umb",
+            "name": "upper_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_ute",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_ute",
+            "name": "upper_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_umc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_umc",
+            "name": "upper_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_utf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_utf",
+            "name": "upper_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_count",
+            "name": "legs_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_count",
+            "name": "legs_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_add_count",
+            "name": "legs_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_add_count",
+            "name": "legs_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_byte_count",
+            "name": "legs_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "legs_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_dword_count",
+            "name": "lower_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_lmb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_lmb",
+            "name": "lower_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_lte",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_lte",
+            "name": "lower_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_lmc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_lmc",
+            "name": "lower_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_ltf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_ltf",
+            "name": "lower_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_count",
+            "name": "feet_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_count",
+            "name": "feet_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_add_count",
+            "name": "feet_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_add_count",
+            "name": "feet_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_byte_count",
+            "name": "feet_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "feet_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_dword_count",
+            "name": "boot_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_bmb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_bmb",
+            "name": "boot_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_bte",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_bte",
+            "name": "boot_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_bmc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_bmc",
+            "name": "boot_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_btf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_btf",
+            "name": "boot_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "unknown_2",
+            "size": 170,
+            "type": "padding"
+          },
+          {
+            "name": "attack_effect",
+            "type": "utf16"
+          },
+          {
+            "name": "walkanimframe",
+            "type": "u32"
+          },
+          {
+            "name": "attack_sound_count",
+            "type": "u8"
+          },
+          {
+            "count": "attack_sound_count",
+            "name": "attack_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "defense_sound_count",
+            "type": "u8"
+          },
+          {
+            "count": "defense_sound_count",
+            "name": "defense_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "damage_sound_count",
+            "type": "u8"
+          },
+          {
+            "count": "damage_sound_count",
+            "name": "damage_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_hand_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_hand_count",
+            "name": "voice_sound_hand",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_1hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_1hs_count",
+            "name": "voice_sound_1hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_2hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_2hs_count",
+            "name": "voice_sound_2hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_dual_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_dual_count",
+            "name": "voice_sound_dual",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_pole_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_pole_count",
+            "name": "voice_sound_pole",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_bow_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_bow_count",
+            "name": "voice_sound_bow",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_6_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_6_count",
+            "name": "voice_sound_6",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_fist_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_fist_count",
+            "name": "voice_sound_fist",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_8_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_8_count",
+            "name": "voice_sound_8",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_9_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_9_count",
+            "name": "voice_sound_9",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_10_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_10_count",
+            "name": "voice_sound_10",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_11_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_11_count",
+            "name": "voice_sound_11",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_12_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_12_count",
+            "name": "voice_sound_12",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_13_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_13_count",
+            "name": "voice_sound_13",
+            "type": "utf16"
+          },
+          {
+            "name": "final",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "count": 3,
+            "name": "unknown_3",
+            "type": "i32"
+          },
+          {
+            "name": "cntp1",
+            "type": "u32"
+          },
+          {
+            "count": "cntp1",
+            "name": "p1",
+            "type": "utf16"
+          },
+          {
+            "name": "cntp2",
+            "type": "u32"
+          },
+          {
+            "count": "cntp2",
+            "name": "p2",
+            "type": "utf16"
+          }
+        ],
+        "recordCount": 16
+      }
+    ]
+  },
+  {
+    "clients": [
+      "GD3.5-L2NA-P575"
+    ],
+    "blocks": [
+      {
+        "recordCount": 17,
+        "fields": [
+          {
+            "name": "hair",
+            "type": "group",
+            "count": 11,
+            "fields": [
+              {
+                "name": "class_name",
+                "type": "group",
+                "count": 15,
+                "fields": [
+                  {
+                    "name": "ahair_mesh0",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "ahair_texture0",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bhair_mesh0",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bhair_texture0",
+                    "type": "utf16"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "face_mesh",
+            "type": "u32"
+          },
+          {
+            "name": "param_face_mesh",
+            "type": "utf16",
+            "count": "face_mesh"
+          },
+          {
+            "name": "face_texture",
+            "type": "u32"
+          },
+          {
+            "name": "param_face_texture",
+            "type": "utf16",
+            "count": "face_texture"
+          },
+          {
+            "name": "beard_mesh",
+            "type": "u32"
+          },
+          {
+            "name": "param_beard_mesh",
+            "type": "utf16",
+            "count": "beard_mesh"
+          },
+          {
+            "name": "beard_texture",
+            "type": "u32"
+          },
+          {
+            "name": "param_beard_texture",
+            "type": "utf16",
+            "count": "beard_texture"
+          },
+          {
+            "name": "armor_sets",
+            "type": "group",
+            "count": 36,
+            "fields": [
+              {
+                "name": "chest",
+                "type": "u32"
+              },
+              {
+                "name": "param_chest",
+                "type": "utf16",
+                "count": "chest"
+              },
+              {
+                "name": "legs",
+                "type": "u32"
+              },
+              {
+                "name": "param_legs",
+                "type": "utf16",
+                "count": "legs"
+              },
+              {
+                "name": "feet",
+                "type": "u32"
+              },
+              {
+                "name": "param_feet",
+                "type": "utf16",
+                "count": "feet"
+              },
+              {
+                "name": "gloves",
+                "type": "u32"
+              },
+              {
+                "name": "param_gloves",
+                "type": "utf16",
+                "count": "gloves"
+              },
+              {
+                "name": "parse1",
+                "type": "i8"
+              },
+              {
+                "name": "param_parse1",
+                "type": "i8",
+                "count": "parse1"
+              },
+              {
+                "name": "parse2",
+                "type": "i8"
+              },
+              {
+                "name": "param_parse2",
+                "type": "i8",
+                "count": "parse2"
+              },
+              {
+                "name": "global_chest",
+                "type": "u32"
+              },
+              {
+                "name": "param_global_chest",
+                "type": "utf16",
+                "count": "global_chest"
+              },
+              {
+                "name": "global_legs",
+                "type": "u32"
+              },
+              {
+                "name": "param_global_legs",
+                "type": "utf16",
+                "count": "global_legs"
+              },
+              {
+                "name": "global_feet",
+                "type": "u32"
+              },
+              {
+                "name": "param_global_feet",
+                "type": "utf16",
+                "count": "global_feet"
+              },
+              {
+                "name": "global_gloves",
+                "type": "u32"
+              },
+              {
+                "name": "param_global_gloves",
+                "type": "utf16",
+                "count": "global_gloves"
+              }
+            ]
+          },
+          {
+            "name": "attack_effect",
+            "type": "utf16"
+          },
+          {
+            "name": "walkanimframe",
+            "type": "u32"
+          },
+          {
+            "name": "attack_sound",
+            "type": "compact"
+          },
+          {
+            "name": "param_attack_sound",
+            "type": "utf16",
+            "count": "attack_sound"
+          },
+          {
+            "name": "defense_sound",
+            "type": "compact"
+          },
+          {
+            "name": "param_defense_sound",
+            "type": "utf16",
+            "count": "defense_sound"
+          },
+          {
+            "name": "damage_sound",
+            "type": "compact"
+          },
+          {
+            "name": "param_damage_sound",
+            "type": "utf16",
+            "count": "damage_sound"
+          },
+          {
+            "name": "voice_sound_weapon",
+            "type": "group",
+            "count": 14,
+            "fields": [
+              {
+                "name": "voice_sound_weapon1",
+                "type": "u32"
+              },
+              {
+                "name": "param_voice_sound_weapon1",
+                "type": "utf16",
+                "count": "voice_sound_weapon1"
+              }
+            ]
+          },
+          {
+            "name": "unknown_1",
+            "type": "u32"
+          },
+          {
+            "name": "class_name",
+            "type": "string"
+          },
+          {
+            "name": "race",
+            "type": "u32"
+          },
+          {
+            "name": "class_id",
+            "type": "u32"
+          },
+          {
+            "name": "class_type",
+            "type": "u32"
+          },
+          {
+            "name": "parse_count",
+            "type": "u32"
+          },
+          {
+            "name": "parse",
+            "type": "utf16",
+            "count": "parse_count"
+          },
+          {
+            "name": "unknown_2_count",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_2",
+            "type": "utf16",
+            "count": "unknown_2_count"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "GD3.5-L2TW-P580"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "count": 660,
+            "name": "hair_tab",
+            "type": "utf16"
+          },
+          {
+            "name": "face_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_mesh_count",
+            "name": "face_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "face_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_texture_count",
+            "name": "face_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_fm2",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_fm2",
+            "name": "face_mesh2",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_ft2",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_ft2",
+            "name": "face_tex",
+            "type": "utf16"
+          },
+          {
+            "name": "unknown_1",
+            "size": 918,
+            "type": "padding"
+          },
+          {
+            "name": "gloves_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_count",
+            "name": "gloves_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_count",
+            "name": "gloves_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_add_count",
+            "name": "gloves_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_add_count",
+            "name": "gloves_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_byte_count",
+            "name": "gloves_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "gloves_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_dword_count",
+            "name": "glove_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_gmb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gmb",
+            "name": "glove_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_gte",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gte",
+            "name": "glove_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_gmc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gmc",
+            "name": "glove_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_gtf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gtf",
+            "name": "glove_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_count",
+            "name": "chest_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_count",
+            "name": "chest_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_add_count",
+            "name": "chest_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_add_count",
+            "name": "chest_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_byte_count",
+            "name": "chest_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "chest_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_dword_count",
+            "name": "upper_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_umb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_umb",
+            "name": "upper_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_ute",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_ute",
+            "name": "upper_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_umc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_umc",
+            "name": "upper_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_utf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_utf",
+            "name": "upper_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_count",
+            "name": "legs_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_count",
+            "name": "legs_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_add_count",
+            "name": "legs_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_add_count",
+            "name": "legs_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_byte_count",
+            "name": "legs_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "legs_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_dword_count",
+            "name": "lower_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "feet_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_count",
+            "name": "feet_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_count",
+            "name": "feet_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_add_count",
+            "name": "feet_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_add_count",
+            "name": "feet_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_byte_count",
+            "name": "feet_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "feet_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_dword_count",
+            "name": "boot_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "unknown_2",
+            "size": 90,
+            "type": "padding"
+          },
+          {
+            "name": "attack_effect",
+            "type": "utf16"
+          },
+          {
+            "name": "walkanimframe",
+            "type": "u32"
+          },
+          {
+            "name": "attack_sound_count",
+            "type": "u32"
+          },
+          {
+            "name": "defense_sound_count",
+            "type": "u32"
+          },
+          {
+            "name": "damage_sound_count",
+            "type": "u32"
+          },
+          {
+            "count": "attack_sound_count",
+            "name": "attack_sound",
+            "type": "utf16"
+          },
+          {
+            "count": "defense_sound_count",
+            "name": "defense_sound",
+            "type": "utf16"
+          },
+          {
+            "count": "damage_sound_count",
+            "name": "damage_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_hand_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_hand_count",
+            "name": "voice_sound_hand",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_1hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_1hs_count",
+            "name": "voice_sound_1hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_2hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_2hs_count",
+            "name": "voice_sound_2hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_dual_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_dual_count",
+            "name": "voice_sound_dual",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_pole_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_pole_count",
+            "name": "voice_sound_pole",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_bow_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_bow_count",
+            "name": "voice_sound_bow",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_6_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_6_count",
+            "name": "voice_sound_6",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_fist_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_fist_count",
+            "name": "voice_sound_fist",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_8_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_8_count",
+            "name": "voice_sound_8",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_9_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_9_count",
+            "name": "voice_sound_9",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_10_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_10_count",
+            "name": "voice_sound_10",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_11_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_11_count",
+            "name": "voice_sound_11",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_12_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_12_count",
+            "name": "voice_sound_12",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_13_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_13_count",
+            "name": "voice_sound_13",
+            "type": "utf16"
+          },
+          {
+            "name": "final",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "count": 3,
+            "name": "unknown_3",
+            "type": "i32"
+          },
+          {
+            "name": "cntp1",
+            "type": "u32"
+          },
+          {
+            "count": "cntp1",
+            "name": "p1",
+            "type": "utf16"
+          },
+          {
+            "name": "cntp2",
+            "type": "u32"
+          },
+          {
+            "count": "cntp2",
+            "name": "p2",
+            "type": "utf16"
+          }
+        ],
+        "recordCount": 16
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP1-L2NA-P603",
+      "EP1-L2NA-P606",
+      "EP1-L2RU-P606",
+      "EP2-L2NA-P24",
+      "EP2-L2RU-P24",
+      "EP2.5-L2JP-P28",
+      "EP2.5-L2KR-P43",
+      "EP2.5-L2NA-P28",
+      "EP2.5-L2RU-P28",
+      "EP2.5-L2TW"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "count": 660,
+            "name": "hair_tab",
+            "type": "utf16"
+          },
+          {
+            "name": "face_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_mesh_count",
+            "name": "face_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "face_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_texture_count",
+            "name": "face_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_fm2",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_fm2",
+            "name": "face_mesh2",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_ft2",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_ft2",
+            "name": "face_tex",
+            "type": "utf16"
+          },
+          {
+            "name": "unknown_1",
+            "size": 918,
+            "type": "padding"
+          },
+          {
+            "name": "gloves_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_count",
+            "name": "gloves_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_count",
+            "name": "gloves_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_add_count",
+            "name": "gloves_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_add_count",
+            "name": "gloves_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_byte_count",
+            "name": "gloves_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "gloves_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_dword_count",
+            "name": "glove_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_gmb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gmb",
+            "name": "glove_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_gte",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gte",
+            "name": "glove_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_gmc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gmc",
+            "name": "glove_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_gtf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gtf",
+            "name": "glove_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_count",
+            "name": "chest_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_count",
+            "name": "chest_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_add_count",
+            "name": "chest_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_add_count",
+            "name": "chest_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_byte_count",
+            "name": "chest_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "chest_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_dword_count",
+            "name": "upper_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_umb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_umb",
+            "name": "upper_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_ute",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_ute",
+            "name": "upper_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_umc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_umc",
+            "name": "upper_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_utf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_utf",
+            "name": "upper_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_count",
+            "name": "legs_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_count",
+            "name": "legs_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_add_count",
+            "name": "legs_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_add_count",
+            "name": "legs_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_byte_count",
+            "name": "legs_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "legs_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_dword_count",
+            "name": "lower_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_lmb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_lmb",
+            "name": "lower_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_lte",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_lte",
+            "name": "lower_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_lmc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_lmc",
+            "name": "lower_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_ltf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_ltf",
+            "name": "lower_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_count",
+            "name": "feet_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_count",
+            "name": "feet_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_add_count",
+            "name": "feet_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_add_count",
+            "name": "feet_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_byte_count",
+            "name": "feet_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "feet_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_dword_count",
+            "name": "boot_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_bmb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_bmb",
+            "name": "boot_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_bte",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_bte",
+            "name": "boot_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_bmc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_bmc",
+            "name": "boot_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_btf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_btf",
+            "name": "boot_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "unknown_2",
+            "size": 170,
+            "type": "padding"
+          },
+          {
+            "name": "attack_effect",
+            "type": "utf16"
+          },
+          {
+            "name": "walkanimframe",
+            "type": "u32"
+          },
+          {
+            "name": "attack_sound_count",
+            "type": "u8"
+          },
+          {
+            "count": "attack_sound_count",
+            "name": "attack_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "defense_sound_count",
+            "type": "u8"
+          },
+          {
+            "count": "defense_sound_count",
+            "name": "defense_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "damage_sound_count",
+            "type": "u8"
+          },
+          {
+            "count": "damage_sound_count",
+            "name": "damage_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_hand_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_hand_count",
+            "name": "voice_sound_hand",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_1hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_1hs_count",
+            "name": "voice_sound_1hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_2hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_2hs_count",
+            "name": "voice_sound_2hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_dual_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_dual_count",
+            "name": "voice_sound_dual",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_pole_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_pole_count",
+            "name": "voice_sound_pole",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_bow_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_bow_count",
+            "name": "voice_sound_bow",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_6_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_6_count",
+            "name": "voice_sound_6",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_fist_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_fist_count",
+            "name": "voice_sound_fist",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_8_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_8_count",
+            "name": "voice_sound_8",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_9_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_9_count",
+            "name": "voice_sound_9",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_10_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_10_count",
+            "name": "voice_sound_10",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_11_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_11_count",
+            "name": "voice_sound_11",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_12_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_12_count",
+            "name": "voice_sound_12",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_13_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_13_count",
+            "name": "voice_sound_13",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_14_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_14_count",
+            "name": "voice_sound_14",
+            "type": "utf16"
+          },
+          {
+            "name": "final",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "count": 3,
+            "name": "unknown_3",
+            "type": "i32"
+          },
+          {
+            "name": "cntp1",
+            "type": "u32"
+          },
+          {
+            "count": "cntp1",
+            "name": "p1",
+            "type": "utf16"
+          },
+          {
+            "name": "cntp2",
+            "type": "u32"
+          },
+          {
+            "count": "cntp2",
+            "name": "p2",
+            "type": "utf16"
+          }
+        ],
+        "recordCount": 19
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP2-L2KR"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "count": 660,
+            "name": "hair_tab",
+            "type": "utf16"
+          },
+          {
+            "name": "face_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_mesh_count",
+            "name": "face_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "face_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "face_texture_count",
+            "name": "face_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_fm2",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_fm2",
+            "name": "face_mesh2",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_ft2",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_ft2",
+            "name": "face_tex",
+            "type": "utf16"
+          },
+          {
+            "name": "unknown_1",
+            "size": 918,
+            "type": "padding"
+          },
+          {
+            "name": "gloves_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_count",
+            "name": "gloves_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_count",
+            "name": "gloves_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_mesh_add_count",
+            "name": "gloves_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "gloves_texture_add_count",
+            "name": "gloves_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "gloves_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_byte_count",
+            "name": "gloves_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "gloves_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "gloves_tab_dword_count",
+            "name": "glove_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_gmb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gmb",
+            "name": "glove_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_gte",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gte",
+            "name": "glove_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_gmc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gmc",
+            "name": "glove_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_gtf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_gtf",
+            "name": "glove_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_count",
+            "name": "chest_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_count",
+            "name": "chest_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_mesh_add_count",
+            "name": "chest_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "chest_texture_add_count",
+            "name": "chest_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "chest_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_byte_count",
+            "name": "chest_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "chest_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "chest_tab_dword_count",
+            "name": "upper_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_umb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_umb",
+            "name": "upper_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_ute",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_ute",
+            "name": "upper_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_umc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_umc",
+            "name": "upper_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_utf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_utf",
+            "name": "upper_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_count",
+            "name": "legs_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_count",
+            "name": "legs_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_mesh_add_count",
+            "name": "legs_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "legs_texture_add_count",
+            "name": "legs_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "legs_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_byte_count",
+            "name": "legs_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "legs_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "legs_tab_dword_count",
+            "name": "lower_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_lmb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_lmb",
+            "name": "lower_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_lte",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_lte",
+            "name": "lower_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_lmc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_lmc",
+            "name": "lower_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_ltf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_ltf",
+            "name": "lower_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_mesh_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_count",
+            "name": "feet_mesh",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_count",
+            "name": "feet_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_mesh_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_mesh_add_count",
+            "name": "feet_mesh_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_texture_add_count",
+            "type": "u32"
+          },
+          {
+            "count": "feet_texture_add_count",
+            "name": "feet_texture_add",
+            "type": "utf16"
+          },
+          {
+            "name": "feet_tab_byte_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_byte_count",
+            "name": "feet_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "feet_tab_dword_count",
+            "type": "compact"
+          },
+          {
+            "count": "feet_tab_dword_count",
+            "name": "boot_tab_byte",
+            "type": "u8"
+          },
+          {
+            "name": "cnt_bmb",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_bmb",
+            "name": "boot_mesha",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_bte",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_bte",
+            "name": "boot_texa",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_bmc",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_bmc",
+            "name": "boot_mesha_add",
+            "type": "utf16"
+          },
+          {
+            "name": "cnt_btf",
+            "type": "u32"
+          },
+          {
+            "count": "cnt_btf",
+            "name": "boot_texa_add",
+            "type": "utf16"
+          },
+          {
+            "name": "unknown_2",
+            "size": 170,
+            "type": "padding"
+          },
+          {
+            "name": "attack_effect",
+            "type": "utf16"
+          },
+          {
+            "name": "walkanimframe",
+            "type": "u32"
+          },
+          {
+            "name": "attack_sound_count",
+            "type": "u8"
+          },
+          {
+            "count": "attack_sound_count",
+            "name": "attack_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "defense_sound_count",
+            "type": "u8"
+          },
+          {
+            "count": "defense_sound_count",
+            "name": "defense_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "damage_sound_count",
+            "type": "u8"
+          },
+          {
+            "count": "damage_sound_count",
+            "name": "damage_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_hand_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_hand_count",
+            "name": "voice_sound_hand",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_1hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_1hs_count",
+            "name": "voice_sound_1hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_2hs_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_2hs_count",
+            "name": "voice_sound_2hs",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_dual_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_dual_count",
+            "name": "voice_sound_dual",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_pole_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_pole_count",
+            "name": "voice_sound_pole",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_bow_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_bow_count",
+            "name": "voice_sound_bow",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_6_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_6_count",
+            "name": "voice_sound_6",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_fist_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_fist_count",
+            "name": "voice_sound_fist",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_8_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_8_count",
+            "name": "voice_sound_8",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_9_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_9_count",
+            "name": "voice_sound_9",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_10_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_10_count",
+            "name": "voice_sound_10",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_11_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_11_count",
+            "name": "voice_sound_11",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_12_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_12_count",
+            "name": "voice_sound_12",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_13_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_13_count",
+            "name": "voice_sound_13",
+            "type": "utf16"
+          },
+          {
+            "name": "voice_sound_14_count",
+            "type": "u32"
+          },
+          {
+            "count": "voice_sound_14_count",
+            "name": "voice_sound_14",
+            "type": "utf16"
+          },
+          {
+            "name": "final",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "count": 3,
+            "name": "unknown_3",
+            "type": "i32"
+          },
+          {
+            "name": "cntp1",
+            "type": "u32"
+          },
+          {
+            "count": "cntp1",
+            "name": "p1",
+            "type": "utf16"
+          },
+          {
+            "name": "cntp2",
+            "type": "u32"
+          },
+          {
+            "count": "cntp2",
+            "name": "p2",
+            "type": "utf16"
+          }
+        ],
+        "recordCount": 16
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2NA-P109",
+      "EP4-L2NA-P110",
+      "EP4-L2RU-P109"
+    ],
+    "blocks": [
+      {
+        "recordCount": 19,
+        "fields": [
+          {
+            "name": "hair",
+            "type": "group",
+            "count": 11,
+            "fields": [
+              {
+                "name": "class_name",
+                "type": "group",
+                "count": 15,
+                "fields": [
+                  {
+                    "name": "ahair_mesh0",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "ahair_texture0",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "bhair_mesh0",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "bhair_texture0",
+                    "type": "u32",
+                    "format": "name-ref"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "face_mesh",
+            "type": "u32"
+          },
+          {
+            "name": "param_face_mesh",
+            "type": "u32",
+            "count": "face_mesh",
+            "format": "name-ref"
+          },
+          {
+            "name": "face_texture",
+            "type": "u32"
+          },
+          {
+            "name": "param_face_texture",
+            "type": "u32",
+            "count": "face_texture",
+            "format": "name-ref"
+          },
+          {
+            "name": "beard_mesh",
+            "type": "u32"
+          },
+          {
+            "name": "param_beard_mesh",
+            "type": "u32",
+            "count": "beard_mesh",
+            "format": "name-ref"
+          },
+          {
+            "name": "beard_texture",
+            "type": "u32"
+          },
+          {
+            "name": "param_beard_texture",
+            "type": "u32",
+            "count": "beard_texture",
+            "format": "name-ref"
+          },
+          {
+            "name": "armor_sets",
+            "type": "group",
+            "count": 36,
+            "fields": [
+              {
+                "name": "chest",
+                "type": "u32"
+              },
+              {
+                "name": "param_chest",
+                "type": "u32",
+                "count": "chest",
+                "format": "name-ref"
+              },
+              {
+                "name": "legs",
+                "type": "u32"
+              },
+              {
+                "name": "param_legs",
+                "type": "u32",
+                "count": "legs",
+                "format": "name-ref"
+              },
+              {
+                "name": "feet",
+                "type": "u32"
+              },
+              {
+                "name": "param_feet",
+                "type": "u32",
+                "count": "feet",
+                "format": "name-ref"
+              },
+              {
+                "name": "gloves",
+                "type": "u32"
+              },
+              {
+                "name": "param_gloves",
+                "type": "u32",
+                "count": "gloves",
+                "format": "name-ref"
+              },
+              {
+                "name": "parse1",
+                "type": "i8"
+              },
+              {
+                "name": "param_parse1",
+                "type": "i8",
+                "count": "parse1"
+              },
+              {
+                "name": "parse2",
+                "type": "i8"
+              },
+              {
+                "name": "param_parse2",
+                "type": "i8",
+                "count": "parse2"
+              },
+              {
+                "name": "global_chest",
+                "type": "u32"
+              },
+              {
+                "name": "param_global_chest",
+                "type": "u32",
+                "count": "global_chest",
+                "format": "name-ref"
+              },
+              {
+                "name": "global_legs",
+                "type": "u32"
+              },
+              {
+                "name": "param_global_legs",
+                "type": "u32",
+                "count": "global_legs",
+                "format": "name-ref"
+              },
+              {
+                "name": "global_feet",
+                "type": "u32"
+              },
+              {
+                "name": "param_global_feet",
+                "type": "u32",
+                "count": "global_feet",
+                "format": "name-ref"
+              },
+              {
+                "name": "global_gloves",
+                "type": "u32"
+              },
+              {
+                "name": "param_global_gloves",
+                "type": "u32",
+                "count": "global_gloves",
+                "format": "name-ref"
+              }
+            ]
+          },
+          {
+            "name": "attack_effect",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "walkanimframe",
+            "type": "u32"
+          },
+          {
+            "name": "attack_sound",
+            "type": "compact"
+          },
+          {
+            "name": "param_attack_sound",
+            "type": "u32",
+            "count": "attack_sound",
+            "format": "name-ref"
+          },
+          {
+            "name": "defense_sound",
+            "type": "compact"
+          },
+          {
+            "name": "param_defense_sound",
+            "type": "u32",
+            "count": "defense_sound",
+            "format": "name-ref"
+          },
+          {
+            "name": "damage_sound",
+            "type": "compact"
+          },
+          {
+            "name": "param_damage_sound",
+            "type": "u32",
+            "count": "damage_sound",
+            "format": "name-ref"
+          },
+          {
+            "name": "voice_sound_weapon",
+            "type": "group",
+            "count": 15,
+            "fields": [
+              {
+                "name": "voice_sound_weapon1",
+                "type": "u32"
+              },
+              {
+                "name": "param_voice_sound_weapon1",
+                "type": "u32",
+                "count": "voice_sound_weapon1",
+                "format": "name-ref"
+              }
+            ]
+          },
+          {
+            "name": "unknown_1",
+            "type": "u32"
+          },
+          {
+            "name": "class_name",
+            "type": "string"
+          },
+          {
+            "name": "race",
+            "type": "u32"
+          },
+          {
+            "name": "class_id",
+            "type": "u32"
+          },
+          {
+            "name": "class_type",
+            "type": "u32"
+          },
+          {
+            "name": "parse_count",
+            "type": "u32"
+          },
+          {
+            "name": "parse",
+            "type": "u32",
+            "count": "parse_count",
+            "format": "name-ref"
+          },
+          {
+            "name": "unknown_2_count",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_2",
+            "type": "u32",
+            "count": "unknown_2_count",
+            "format": "name-ref"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP5-L2NA-P140",
+      "EP5-L2RU-P140"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "count": 11,
+            "fields": [
+              {
+                "count": 15,
+                "fields": [
+                  {
+                    "name": "ahair_mesh0",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "ahair_texture0",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "bhair_mesh0",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "bhair_texture0",
+                    "type": "u32",
+                    "format": "name-ref"
+                  }
+                ],
+                "name": "class_name",
+                "type": "group"
+              }
+            ],
+            "name": "hair",
+            "type": "group"
+          },
+          {
+            "name": "face_mesh",
+            "type": "u32"
+          },
+          {
+            "count": "face_mesh",
+            "name": "param_face_mesh",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "face_texture",
+            "type": "u32"
+          },
+          {
+            "count": "face_texture",
+            "name": "param_face_texture",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "beard_mesh",
+            "type": "u32"
+          },
+          {
+            "count": "beard_mesh",
+            "name": "param_beard_mesh",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "beard_texture",
+            "type": "u32"
+          },
+          {
+            "count": "beard_texture",
+            "name": "param_beard_texture",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "count": 41,
+            "fields": [
+              {
+                "name": "chest",
+                "type": "u32"
+              },
+              {
+                "count": "chest",
+                "name": "param_chest",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "legs",
+                "type": "u32"
+              },
+              {
+                "count": "legs",
+                "name": "param_legs",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "feet",
+                "type": "u32"
+              },
+              {
+                "count": "feet",
+                "name": "param_feet",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "gloves",
+                "type": "u32"
+              },
+              {
+                "count": "gloves",
+                "name": "param_gloves",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "parse1",
+                "type": "i8"
+              },
+              {
+                "count": "parse1",
+                "name": "param_parse1",
+                "type": "i8"
+              },
+              {
+                "name": "parse2",
+                "type": "i8"
+              },
+              {
+                "count": "parse2",
+                "name": "param_parse2",
+                "type": "i8"
+              },
+              {
+                "name": "global_chest",
+                "type": "u32"
+              },
+              {
+                "count": "global_chest",
+                "name": "param_global_chest",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "global_legs",
+                "type": "u32"
+              },
+              {
+                "count": "global_legs",
+                "name": "param_global_legs",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "global_feet",
+                "type": "u32"
+              },
+              {
+                "count": "global_feet",
+                "name": "param_global_feet",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "global_gloves",
+                "type": "u32"
+              },
+              {
+                "count": "global_gloves",
+                "name": "param_global_gloves",
+                "type": "u32",
+                "format": "name-ref"
+              }
+            ],
+            "name": "armor_sets",
+            "type": "group"
+          },
+          {
+            "name": "attack_effect",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "walkanimframe",
+            "type": "u32"
+          },
+          {
+            "name": "attack_sound",
+            "type": "compact"
+          },
+          {
+            "count": "attack_sound",
+            "name": "param_attack_sound",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "defense_sound",
+            "type": "compact"
+          },
+          {
+            "count": "defense_sound",
+            "name": "param_defense_sound",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "damage_sound",
+            "type": "compact"
+          },
+          {
+            "count": "damage_sound",
+            "name": "param_damage_sound",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "count": 16,
+            "fields": [
+              {
+                "name": "voice_sound_weapon1",
+                "type": "u32"
+              },
+              {
+                "count": "voice_sound_weapon1",
+                "name": "param_voice_sound_weapon1",
+                "type": "u32",
+                "format": "name-ref"
+              }
+            ],
+            "name": "voice_sound_weapon",
+            "type": "group"
+          },
+          {
+            "name": "unknown_1",
+            "type": "u32"
+          },
+          {
+            "name": "class_name",
+            "type": "string"
+          },
+          {
+            "name": "race",
+            "type": "u32"
+          },
+          {
+            "name": "class_id",
+            "type": "u32"
+          },
+          {
+            "name": "class_type",
+            "type": "u32"
+          },
+          {
+            "name": "parse_count",
+            "type": "u32"
+          },
+          {
+            "count": "parse_count",
+            "name": "parse",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "unknown_2_count",
+            "type": "u32"
+          },
+          {
+            "count": "unknown_2_count",
+            "name": "unknown_2",
+            "type": "u32",
+            "format": "name-ref"
+          }
+        ],
+        "recordCount": 19
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP5-L2NA-P152",
+      "EP5-L2RU-P152",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "count": 19,
+            "fields": [
+              {
+                "count": 11,
+                "fields": [
+                  {
+                    "count": 15,
+                    "fields": [
+                      {
+                        "name": "ahair_mesh0",
+                        "type": "u32",
+                        "format": "name-ref"
+                      },
+                      {
+                        "name": "ahair_texture0",
+                        "type": "u32",
+                        "format": "name-ref"
+                      },
+                      {
+                        "name": "bhair_mesh0",
+                        "type": "u32",
+                        "format": "name-ref"
+                      },
+                      {
+                        "name": "bhair_texture0",
+                        "type": "u32",
+                        "format": "name-ref"
+                      }
+                    ],
+                    "name": "class_name",
+                    "type": "group"
+                  }
+                ],
+                "name": "hair",
+                "type": "group"
+              },
+              {
+                "name": "face_mesh",
+                "type": "u32"
+              },
+              {
+                "count": "face_mesh",
+                "name": "param_face_mesh",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "face_texture",
+                "type": "u32"
+              },
+              {
+                "count": "face_texture",
+                "name": "param_face_texture",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "beard_mesh",
+                "type": "u32"
+              },
+              {
+                "count": "beard_mesh",
+                "name": "param_beard_mesh",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "beard_texture",
+                "type": "u32"
+              },
+              {
+                "count": "beard_texture",
+                "name": "param_beard_texture",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "count": 63,
+                "fields": [
+                  {
+                    "name": "chest",
+                    "type": "u32"
+                  },
+                  {
+                    "count": "chest",
+                    "name": "param_chest",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "legs",
+                    "type": "u32"
+                  },
+                  {
+                    "count": "legs",
+                    "name": "param_legs",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "feet",
+                    "type": "u32"
+                  },
+                  {
+                    "count": "feet",
+                    "name": "param_feet",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "gloves",
+                    "type": "u32"
+                  },
+                  {
+                    "count": "gloves",
+                    "name": "param_gloves",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "parse1",
+                    "type": "i8"
+                  },
+                  {
+                    "count": "parse1",
+                    "name": "param_parse1",
+                    "type": "i8"
+                  },
+                  {
+                    "name": "parse2",
+                    "type": "i8"
+                  },
+                  {
+                    "count": "parse2",
+                    "name": "param_parse2",
+                    "type": "i8"
+                  },
+                  {
+                    "name": "global_chest",
+                    "type": "u32"
+                  },
+                  {
+                    "count": "global_chest",
+                    "name": "param_global_chest",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "global_legs",
+                    "type": "u32"
+                  },
+                  {
+                    "count": "global_legs",
+                    "name": "param_global_legs",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "global_feet",
+                    "type": "u32"
+                  },
+                  {
+                    "count": "global_feet",
+                    "name": "param_global_feet",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "global_gloves",
+                    "type": "u32"
+                  },
+                  {
+                    "count": "global_gloves",
+                    "name": "param_global_gloves",
+                    "type": "u32",
+                    "format": "name-ref"
+                  }
+                ],
+                "name": "armor_sets",
+                "type": "group"
+              },
+              {
+                "name": "attack_effect",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "walkanimframe",
+                "type": "u32"
+              },
+              {
+                "name": "attack_sound",
+                "type": "compact"
+              },
+              {
+                "count": "attack_sound",
+                "name": "param_attack_sound",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "defense_sound",
+                "type": "compact"
+              },
+              {
+                "count": "defense_sound",
+                "name": "param_defense_sound",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "damage_sound",
+                "type": "compact"
+              },
+              {
+                "count": "damage_sound",
+                "name": "param_damage_sound",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "count": 16,
+                "fields": [
+                  {
+                    "name": "voice_sound_weapon1",
+                    "type": "u32"
+                  },
+                  {
+                    "count": "voice_sound_weapon1",
+                    "name": "param_voice_sound_weapon1",
+                    "type": "u32",
+                    "format": "name-ref"
+                  }
+                ],
+                "name": "voice_sound_weapon",
+                "type": "group"
+              },
+              {
+                "name": "unknown_1",
+                "type": "u32"
+              },
+              {
+                "name": "class_name",
+                "type": "string"
+              },
+              {
+                "name": "race",
+                "type": "u32"
+              },
+              {
+                "name": "class_id",
+                "type": "u32"
+              },
+              {
+                "name": "class_type",
+                "type": "u32"
+              },
+              {
+                "name": "parse_count",
+                "type": "u32"
+              },
+              {
+                "count": "parse_count",
+                "name": "parse",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "unknown_2_count",
+                "type": "u32"
+              },
+              {
+                "count": "unknown_2_count",
+                "name": "unknown_2",
+                "type": "u32",
+                "format": "name-ref"
+              }
+            ],
+            "name": "Char",
+            "type": "group"
+          }
+        ],
+        "recordCount": 1
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP5.5-L2NA-P196"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "count": 19,
+            "fields": [
+              {
+                "count": 11,
+                "fields": [
+                  {
+                    "count": 15,
+                    "fields": [
+                      {
+                        "name": "ahair_mesh0",
+                        "type": "u32",
+                        "format": "name-ref"
+                      },
+                      {
+                        "name": "ahair_texture0",
+                        "type": "u32",
+                        "format": "name-ref"
+                      },
+                      {
+                        "name": "bhair_mesh0",
+                        "type": "u32",
+                        "format": "name-ref"
+                      },
+                      {
+                        "name": "bhair_texture0",
+                        "type": "u32",
+                        "format": "name-ref"
+                      }
+                    ],
+                    "name": "class_name",
+                    "type": "group"
+                  }
+                ],
+                "name": "hair",
+                "type": "group"
+              },
+              {
+                "name": "face_mesh",
+                "type": "u32"
+              },
+              {
+                "count": "face_mesh",
+                "name": "param_face_mesh",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "face_texture",
+                "type": "u32"
+              },
+              {
+                "count": "face_texture",
+                "name": "param_face_texture",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "beard_mesh",
+                "type": "u32"
+              },
+              {
+                "count": "beard_mesh",
+                "name": "param_beard_mesh",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "beard_texture",
+                "type": "u32"
+              },
+              {
+                "count": "beard_texture",
+                "name": "param_beard_texture",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "count": 63,
+                "fields": [
+                  {
+                    "name": "chest",
+                    "type": "u32"
+                  },
+                  {
+                    "count": "chest",
+                    "name": "param_chest",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "legs",
+                    "type": "u32"
+                  },
+                  {
+                    "count": "legs",
+                    "name": "param_legs",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "feet",
+                    "type": "u32"
+                  },
+                  {
+                    "count": "feet",
+                    "name": "param_feet",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "gloves",
+                    "type": "u32"
+                  },
+                  {
+                    "count": "gloves",
+                    "name": "param_gloves",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "parse1",
+                    "type": "i8"
+                  },
+                  {
+                    "count": "parse1",
+                    "name": "param_parse1",
+                    "type": "i8"
+                  },
+                  {
+                    "name": "parse2",
+                    "type": "i8"
+                  },
+                  {
+                    "count": "parse2",
+                    "name": "param_parse2",
+                    "type": "i8"
+                  },
+                  {
+                    "name": "global_chest",
+                    "type": "u32"
+                  },
+                  {
+                    "count": "global_chest",
+                    "name": "param_global_chest",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "global_legs",
+                    "type": "u32"
+                  },
+                  {
+                    "count": "global_legs",
+                    "name": "param_global_legs",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "global_feet",
+                    "type": "u32"
+                  },
+                  {
+                    "count": "global_feet",
+                    "name": "param_global_feet",
+                    "type": "u32",
+                    "format": "name-ref"
+                  },
+                  {
+                    "name": "global_gloves",
+                    "type": "u32"
+                  },
+                  {
+                    "count": "global_gloves",
+                    "name": "param_global_gloves",
+                    "type": "u32",
+                    "format": "name-ref"
+                  }
+                ],
+                "name": "armor_sets",
+                "type": "group"
+              },
+              {
+                "name": "attack_effect",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "walkanimframe",
+                "type": "u32"
+              },
+              {
+                "name": "attack_sound",
+                "type": "compact"
+              },
+              {
+                "count": "attack_sound",
+                "name": "param_attack_sound",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "defense_sound",
+                "type": "compact"
+              },
+              {
+                "count": "defense_sound",
+                "name": "param_defense_sound",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "damage_sound",
+                "type": "compact"
+              },
+              {
+                "count": "damage_sound",
+                "name": "param_damage_sound",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "count": 17,
+                "fields": [
+                  {
+                    "name": "voice_sound_weapon1",
+                    "type": "u32"
+                  },
+                  {
+                    "count": "voice_sound_weapon1",
+                    "name": "param_voice_sound_weapon1",
+                    "type": "u32",
+                    "format": "name-ref"
+                  }
+                ],
+                "name": "voice_sound_weapon",
+                "type": "group"
+              },
+              {
+                "name": "unknown_1",
+                "type": "u32"
+              },
+              {
+                "name": "class_name",
+                "type": "string"
+              },
+              {
+                "name": "race",
+                "type": "u32"
+              },
+              {
+                "name": "class_id",
+                "type": "u32"
+              },
+              {
+                "name": "class_type",
+                "type": "u32"
+              },
+              {
+                "name": "parse_count",
+                "type": "u32"
+              },
+              {
+                "count": "parse_count",
+                "name": "parse",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "unknown_2_count",
+                "type": "u32"
+              },
+              {
+                "count": "unknown_2_count",
+                "name": "unknown_2",
+                "type": "u32",
+                "format": "name-ref"
+              }
+            ],
+            "name": "Char",
+            "type": "group"
+          }
+        ],
+        "recordCount": 1
+      }
+    ]
+  }
+]

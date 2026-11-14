@@ -1,0 +1,63 @@
+[
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "CNT",
+            "type": "group",
+            "fields": [
+              {
+                "name": "count",
+                "type": "i32"
+              },
+              {
+                "name": "entries",
+                "type": "group",
+                "count": "count",
+                "fields": [
+                  {
+                    "name": "id",
+                    "type": "i32"
+                  },
+                  {
+                    "name": "count",
+                    "type": "i32"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "CNT2",
+            "type": "u32"
+          },
+          {
+            "count": "CNT2",
+            "name": "list1",
+            "type": "u32"
+          },
+          {
+            "count": "CNT2",
+            "name": "list2",
+            "type": "u32"
+          },
+          {
+            "count": "CNT2",
+            "name": "list3",
+            "type": "u32"
+          }
+        ],
+        "recordCount": 1
+      }
+    ]
+  }
+]

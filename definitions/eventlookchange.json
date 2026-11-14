@@ -1,0 +1,269 @@
+[
+  {
+    "clients": [
+      "GD3-L2KR",
+      "GD3-L2NA-P531",
+      "GD3.5-L2KR",
+      "GD3.5-L2NA-P575",
+      "GD3.5-L2TW-P580",
+      "EP1-L2NA-P603",
+      "EP1-L2NA-P606",
+      "EP1-L2RU-P606",
+      "EP2-L2KR",
+      "EP2-L2NA-P24",
+      "EP2-L2RU-P24",
+      "EP2.5-L2JP-P28",
+      "EP2.5-L2KR-P43",
+      "EP2.5-L2NA-P28",
+      "EP2.5-L2RU-P28",
+      "EP2.5-L2TW"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "count": 55,
+            "name": "unknown",
+            "type": "i32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2NA-P109",
+      "EP4-L2NA-P110",
+      "EP4-L2RU-P109",
+      "EP5-L2NA-P152",
+      "EP5-L2RU-P152",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2NA-P196",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "event_ave_id",
+            "type": "u32"
+          },
+          {
+            "name": "priority",
+            "type": "u32"
+          },
+          {
+            "name": "change_weapon",
+            "type": "u32"
+          },
+          {
+            "name": "attackitem_enchant",
+            "type": "u32"
+          },
+          {
+            "name": "change_back",
+            "type": "u32"
+          },
+          {
+            "name": "change_armor",
+            "type": "u32"
+          },
+          {
+            "name": "standard_item_slot",
+            "type": "u32"
+          },
+          {
+            "name": "need_equipped",
+            "type": "u32"
+          },
+          {
+            "name": "change_accessory",
+            "type": "u32"
+          },
+          {
+            "name": "ignore_beautyshop",
+            "type": "u32"
+          },
+          {
+            "name": "none",
+            "type": "u32"
+          },
+          {
+            "name": "sword",
+            "type": "u32"
+          },
+          {
+            "name": "twohandsword",
+            "type": "u32"
+          },
+          {
+            "name": "buster",
+            "type": "u32"
+          },
+          {
+            "name": "blunt",
+            "type": "u32"
+          },
+          {
+            "name": "twohandblunt",
+            "type": "u32"
+          },
+          {
+            "name": "staff",
+            "type": "u32"
+          },
+          {
+            "name": "twohandstaff",
+            "type": "u32"
+          },
+          {
+            "name": "dagger",
+            "type": "u32"
+          },
+          {
+            "name": "pole",
+            "type": "u32"
+          },
+          {
+            "name": "dualfist",
+            "type": "u32"
+          },
+          {
+            "name": "bow",
+            "type": "u32"
+          },
+          {
+            "name": "etc",
+            "type": "u32"
+          },
+          {
+            "name": "dual",
+            "type": "u32"
+          },
+          {
+            "name": "fist",
+            "type": "u32"
+          },
+          {
+            "name": "fishingrod",
+            "type": "u32"
+          },
+          {
+            "name": "rapier",
+            "type": "u32"
+          },
+          {
+            "name": "crossbow",
+            "type": "u32"
+          },
+          {
+            "name": "ancientsword",
+            "type": "u32"
+          },
+          {
+            "name": "flag",
+            "type": "u32"
+          },
+          {
+            "name": "dualdagger",
+            "type": "u32"
+          },
+          {
+            "name": "ownthing",
+            "type": "u32"
+          },
+          {
+            "name": "twohandcrossbow",
+            "type": "u32"
+          },
+          {
+            "name": "dualblunt",
+            "type": "u32"
+          },
+          {
+            "name": "pistol",
+            "type": "u32"
+          },
+          {
+            "name": "shield",
+            "type": "u32"
+          },
+          {
+            "name": "sigil",
+            "type": "u32"
+          },
+          {
+            "count": 4,
+            "fields": [
+              {
+                "name": "param_gloves",
+                "type": "u32"
+              },
+              {
+                "name": "param_chest",
+                "type": "u32"
+              },
+              {
+                "name": "param_legs",
+                "type": "u32"
+              },
+              {
+                "name": "param_feet",
+                "type": "u32"
+              }
+            ],
+            "name": "sets",
+            "type": "group"
+          },
+          {
+            "name": "back",
+            "type": "u32"
+          },
+          {
+            "name": "accessory",
+            "type": "u32"
+          },
+          {
+            "name": "accessory2",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP5-L2NA-P140",
+      "EP5-L2RU-P140"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "u32"
+          },
+          {
+            "count": 55,
+            "name": "unknown",
+            "type": "i32"
+          }
+        ]
+      }
+    ]
+  }
+]

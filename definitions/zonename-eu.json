@@ -1,0 +1,94 @@
+[
+  {
+    "clients": [
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "i16"
+          },
+          {
+            "name": "MapX",
+            "type": "i16"
+          },
+          {
+            "name": "MapY",
+            "type": "i16"
+          },
+          {
+            "name": "Top",
+            "type": "f32"
+          },
+          {
+            "name": "Bottom",
+            "type": "f32"
+          },
+          {
+            "name": "Name",
+            "type": "string"
+          },
+          {
+            "name": "TownBtnLocX",
+            "type": "i16"
+          },
+          {
+            "name": "TownBtnLocY",
+            "type": "i16"
+          },
+          {
+            "name": "TownMapX",
+            "type": "i32"
+          },
+          {
+            "name": "TownMapY",
+            "type": "i32"
+          },
+          {
+            "name": "TownMapWidth",
+            "type": "i16"
+          },
+          {
+            "name": "TownMapHeight",
+            "type": "i16"
+          },
+          {
+            "name": "TownMapScale",
+            "type": "f32"
+          },
+          {
+            "name": "TownMapTex",
+            "type": "i32",
+            "format": "name-ref"
+          },
+          {
+            "name": "Color",
+            "type": "i16"
+          },
+          {
+            "name": "Continent",
+            "type": "i16"
+          },
+          {
+            "name": "CurrentLayer",
+            "type": "i16"
+          },
+          {
+            "name": "TotalLayers",
+            "type": "i16"
+          },
+          {
+            "name": "TownCenterX",
+            "type": "i32"
+          },
+          {
+            "name": "TownCenterY",
+            "type": "i32"
+          }
+        ]
+      }
+    ]
+  }
+]

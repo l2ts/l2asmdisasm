@@ -1,0 +1,534 @@
+[
+  {
+    "clients": [
+      "EP1-L2NA-P603",
+      "EP2-L2KR",
+      "EP2-L2NA-P24",
+      "EP2-L2RU-P24",
+      "EP2.5-L2KR-P43",
+      "EP2.5-L2NA-P28",
+      "EP2.5-L2RU-P28",
+      "EP2.5-L2TW"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "skill_id",
+            "type": "u32"
+          },
+          {
+            "name": "skill_level",
+            "type": "u32"
+          },
+          {
+            "name": "oper_type",
+            "type": "u32"
+          },
+          {
+            "name": "resist_cast",
+            "type": "u32"
+          },
+          {
+            "name": "magic_type",
+            "type": "u32"
+          },
+          {
+            "name": "mp_consume",
+            "type": "u32"
+          },
+          {
+            "name": "cast_range",
+            "type": "i32"
+          },
+          {
+            "name": "cast_style",
+            "type": "u32"
+          },
+          {
+            "count": 3,
+            "name": "hit_time",
+            "type": "f32"
+          },
+          {
+            "name": "unknown_1",
+            "type": "i32"
+          },
+          {
+            "name": "is_magic",
+            "type": "i32"
+          },
+          {
+            "count": 3,
+            "name": "unknown_2",
+            "type": "u32"
+          },
+          {
+            "name": "CNT_0",
+            "type": "u32"
+          },
+          {
+            "count": "CNT_0",
+            "name": "ani_char",
+            "type": "utf16"
+          },
+          {
+            "name": "desc",
+            "type": "utf16"
+          },
+          {
+            "name": "icon_name",
+            "type": "utf16"
+          },
+          {
+            "name": "icon_name2",
+            "type": "utf16"
+          },
+          {
+            "name": "extra_eff",
+            "type": "u32"
+          },
+          {
+            "name": "is_ench",
+            "type": "u32"
+          },
+          {
+            "name": "ench_skill_id",
+            "type": "u32"
+          },
+          {
+            "name": "hp_consume",
+            "type": "u32"
+          },
+          {
+            "name": "enchant_icon",
+            "type": "string"
+          },
+          {
+            "name": "unknown_3",
+            "type": "i32"
+          },
+          {
+            "name": "rumble_self",
+            "type": "i32"
+          },
+          {
+            "name": "rumble_target",
+            "type": "i32"
+          },
+          {
+            "name": "unknown_4",
+            "type": "i32"
+          },
+          {
+            "name": "unknown_5",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP2.5-L2JP-P28"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "skill_id",
+            "type": "u32"
+          },
+          {
+            "name": "skill_level",
+            "type": "u32"
+          },
+          {
+            "name": "oper_type",
+            "type": "u32"
+          },
+          {
+            "name": "resist_cast",
+            "type": "u32"
+          },
+          {
+            "name": "magic_type",
+            "type": "u32"
+          },
+          {
+            "name": "mp_consume",
+            "type": "u32"
+          },
+          {
+            "name": "cast_range",
+            "type": "i32"
+          },
+          {
+            "name": "cast_style",
+            "type": "u32"
+          },
+          {
+            "count": 3,
+            "name": "hit_time",
+            "type": "f32"
+          },
+          {
+            "name": "is_magic",
+            "type": "i32"
+          },
+          {
+            "count": 3,
+            "name": "unknown_1",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_2",
+            "type": "i32"
+          },
+          {
+            "name": "CNT_0",
+            "type": "u32"
+          },
+          {
+            "count": "CNT_0",
+            "name": "ani_char",
+            "type": "utf16"
+          },
+          {
+            "name": "desc",
+            "type": "utf16"
+          },
+          {
+            "name": "icon_name",
+            "type": "utf16"
+          },
+          {
+            "name": "icon_name2",
+            "type": "utf16"
+          },
+          {
+            "name": "extra_eff",
+            "type": "u32"
+          },
+          {
+            "name": "is_ench",
+            "type": "u32"
+          },
+          {
+            "name": "ench_skill_id",
+            "type": "u32"
+          },
+          {
+            "name": "hp_consume",
+            "type": "u32"
+          },
+          {
+            "name": "enchant_icon",
+            "type": "string"
+          },
+          {
+            "name": "unknown_3",
+            "type": "i32"
+          },
+          {
+            "name": "rumble_self",
+            "type": "i32"
+          },
+          {
+            "name": "rumble_target",
+            "type": "i32"
+          },
+          {
+            "name": "unknown_4",
+            "type": "i32"
+          },
+          {
+            "name": "unknown_5",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2NA-P109",
+      "EP4-L2NA-P110",
+      "EP4-L2RU-P109",
+      "EP5-L2NA-P140",
+      "EP5-L2NA-P152",
+      "EP5-L2RU-P140",
+      "EP5-L2RU-P152",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "skill_id",
+            "type": "u16"
+          },
+          {
+            "name": "skill_level",
+            "type": "u8"
+          },
+          {
+            "name": "enchant",
+            "type": "u16"
+          },
+          {
+            "name": "operate_type",
+            "type": "u8"
+          },
+          {
+            "name": "resist_cast",
+            "type": "u8"
+          },
+          {
+            "name": "magic_type",
+            "type": "u8"
+          },
+          {
+            "name": "mp_consume",
+            "type": "i16"
+          },
+          {
+            "name": "cast_range",
+            "type": "i32"
+          },
+          {
+            "name": "cast_style",
+            "type": "u8"
+          },
+          {
+            "name": "hit_time",
+            "type": "f32"
+          },
+          {
+            "name": "cool_time",
+            "type": "f32"
+          },
+          {
+            "name": "recast_time",
+            "type": "f32"
+          },
+          {
+            "name": "aggro_points",
+            "type": "i32"
+          },
+          {
+            "name": "is_magic",
+            "type": "i8"
+          },
+          {
+            "name": "origin_skill",
+            "type": "i16"
+          },
+          {
+            "name": "is_double",
+            "type": "i8"
+          },
+          {
+            "name": "animation_count",
+            "type": "u32"
+          },
+          {
+            "count": "animation_count",
+            "name": "animation",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "skill_visual_effect",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "icon_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "icon_ext_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "debuff",
+            "type": "u8"
+          },
+          {
+            "name": "icon_type",
+            "type": "u8"
+          },
+          {
+            "name": "enchant_skill_level",
+            "type": "u8"
+          },
+          {
+            "name": "enchant_icon",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "hp_consume",
+            "type": "i16"
+          },
+          {
+            "name": "rumble_self",
+            "type": "i8"
+          },
+          {
+            "name": "rumble_target",
+            "type": "i8"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP5.5-L2NA-P196"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "skill_id",
+            "type": "u16"
+          },
+          {
+            "name": "skill_level",
+            "type": "i8"
+          },
+          {
+            "name": "skill_sublevel",
+            "type": "i16"
+          },
+          {
+            "name": "operate_type",
+            "type": "i8"
+          },
+          {
+            "name": "resist_cast",
+            "type": "i8"
+          },
+          {
+            "name": "MagicType",
+            "type": "i8"
+          },
+          {
+            "name": "mp_consume",
+            "type": "i16"
+          },
+          {
+            "name": "cast_range",
+            "type": "u32"
+          },
+          {
+            "name": "cast_style",
+            "type": "i8"
+          },
+          {
+            "name": "hit_time",
+            "type": "f32"
+          },
+          {
+            "name": "cool_time",
+            "type": "f32"
+          },
+          {
+            "name": "reuse_delay",
+            "type": "f32"
+          },
+          {
+            "name": "effect_point",
+            "type": "u32"
+          },
+          {
+            "name": "is_magic",
+            "type": "i8"
+          },
+          {
+            "name": "origin_skill",
+            "type": "i16"
+          },
+          {
+            "name": "is_double",
+            "type": "i8"
+          },
+          {
+            "name": "animation",
+            "type": "u32"
+          },
+          {
+            "count": "animation",
+            "name": "param_animation",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "skill_visual_effect",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "icon",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "icon_panel",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "debuff",
+            "type": "i8"
+          },
+          {
+            "name": "icon_type",
+            "type": "i8"
+          },
+          {
+            "name": "enchant_skill_level",
+            "type": "i8"
+          },
+          {
+            "name": "enchant_icon",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "hp_consume",
+            "type": "u16"
+          },
+          {
+            "name": "rumble_self",
+            "type": "i8"
+          },
+          {
+            "name": "rumble_target",
+            "type": "i8"
+          }
+        ]
+      },
+      {
+        "fields": [
+          {
+            "name": "macro_skill_id",
+            "type": "u32"
+          },
+          {
+            "name": "automatic_use",
+            "type": "u32"
+          }
+        ],
+        "recordCount": "compact"
+      }
+    ]
+  }
+]

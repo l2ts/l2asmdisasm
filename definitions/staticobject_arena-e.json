@@ -1,0 +1,22 @@
+[
+  {
+    "clients": [
+      "EP3-L2NA-P64"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "u32",
+            "format": "name-ref"
+          }
+        ]
+      }
+    ]
+  }
+]

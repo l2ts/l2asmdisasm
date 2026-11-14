@@ -1,0 +1,37 @@
+[
+  {
+    "clients": [
+      "GD1-L2CN",
+      "GD1-L2CN-CBT2.1",
+      "GD1-L2CN-CBT2.4",
+      "GD1-L2CN-TX2.4"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "desc",
+            "type": "string"
+          },
+          {
+            "count": 6,
+            "name": "unknown",
+            "type": "u32"
+          },
+          {
+            "name": "desc2",
+            "type": "string"
+          },
+          {
+            "name": "desc3",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

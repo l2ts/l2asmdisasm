@@ -1,0 +1,111 @@
+[
+  {
+    "clients": [
+      "CT2.4-L2NA-P148",
+      "CT2.4-L2RU-P148"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "u32"
+          },
+          {
+            "name": "int1",
+            "type": "u32"
+          },
+          {
+            "name": "int2",
+            "type": "u32"
+          },
+          {
+            "name": "effect",
+            "type": "utf16"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "CT2.4-L2NA-P152",
+      "CT2.5-L2NA-P216",
+      "CT2.5-L2RU-P216",
+      "CT2.6-L2NA-P267",
+      "CT2.6-L2RU-P253",
+      "CT2.6-L2RU-P268"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "u32"
+          },
+          {
+            "name": "int1",
+            "type": "u32"
+          },
+          {
+            "name": "int2",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "utf16"
+          },
+          {
+            "name": "IDconn",
+            "type": "u32"
+          },
+          {
+            "count": 9,
+            "name": "vals",
+            "type": "u32"
+          },
+          {
+            "name": "tail",
+            "type": "i32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "CT2.4-L2RU-P146"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "u32"
+          },
+          {
+            "name": "int1",
+            "type": "u32"
+          },
+          {
+            "name": "int2",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "utf16"
+          },
+          {
+            "name": "IDconn",
+            "type": "u32"
+          },
+          {
+            "name": "vals",
+            "type": "u32",
+            "count": 9
+          }
+        ]
+      }
+    ]
+  }
+]

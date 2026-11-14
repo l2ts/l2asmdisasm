@@ -1,0 +1,25 @@
+[
+  {
+    "clients": [
+      "EP5.5-L2NA-P196"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "default_price",
+            "type": "i64"
+          },
+          {
+            "name": "is_locked",
+            "type": "i8"
+          }
+        ]
+      }
+    ]
+  }
+]

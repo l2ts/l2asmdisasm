@@ -1,0 +1,33 @@
+[
+  {
+    "clients": [
+      "EP5.5-L2NA-P196"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "npc_id",
+            "type": "u32"
+          },
+          {
+            "name": "var1",
+            "type": "f32"
+          },
+          {
+            "name": "var2",
+            "type": "f32"
+          },
+          {
+            "name": "var3",
+            "type": "f32"
+          }
+        ]
+      }
+    ]
+  }
+]

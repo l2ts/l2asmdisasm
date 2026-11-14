@@ -1,0 +1,137 @@
+[
+  {
+    "clients": [
+      "EP4-L2NA-P109",
+      "EP4-L2NA-P110",
+      "EP5-L2NA-P140",
+      "EP5-L2NA-P152",
+      "EP5-L2RU-P140",
+      "EP5-L2RU-P152",
+      "EP5.5-L2NA-P196",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "regionid",
+            "type": "u16"
+          },
+          {
+            "name": "IconTexNormal",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "IconTexOver",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "IconTexPushed",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "WorldLocX",
+            "type": "u32"
+          },
+          {
+            "name": "WorldLocY",
+            "type": "u32"
+          },
+          {
+            "name": "Width",
+            "type": "u16"
+          },
+          {
+            "name": "Height",
+            "type": "u16"
+          },
+          {
+            "name": "DescOffsetX",
+            "type": "i16"
+          },
+          {
+            "name": "DescOffsetY",
+            "type": "i16"
+          },
+          {
+            "name": "DescFontName",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "applycountry",
+            "type": "compact"
+          },
+          {
+            "count": "applycountry",
+            "name": "id",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP4-L2RU-P109",
+      "EP5.5-L2KR-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "regionid",
+            "type": "u16"
+          },
+          {
+            "name": "IconTexNormal",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "IconTexOver",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "IconTexPushed",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "WorldLocX",
+            "type": "u32"
+          },
+          {
+            "name": "WorldLocY",
+            "type": "u32"
+          },
+          {
+            "name": "Width",
+            "type": "u16"
+          },
+          {
+            "name": "Height",
+            "type": "u16"
+          },
+          {
+            "name": "DescOffsetX",
+            "type": "i16"
+          },
+          {
+            "name": "DescOffsetY",
+            "type": "i16"
+          },
+          {
+            "name": "DescFontName",
+            "type": "u32",
+            "format": "name-ref"
+          }
+        ]
+      }
+    ]
+  }
+]

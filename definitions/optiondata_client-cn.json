@@ -1,0 +1,40 @@
+[
+  {
+    "clients": [
+      "GD1-L2CN",
+      "GD1-L2CN-CBT2.1",
+      "GD1-L2CN-CBT2.4",
+      "GD1-L2CN-TX2.4"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "level?",
+            "type": "u32"
+          },
+          {
+            "name": "var_of_level?",
+            "type": "u32"
+          },
+          {
+            "name": "effect1_desc",
+            "type": "string"
+          },
+          {
+            "name": "effect2_desc",
+            "type": "string"
+          },
+          {
+            "name": "effect3_desc?",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

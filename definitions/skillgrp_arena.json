@@ -1,0 +1,136 @@
+[
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "skill_id",
+            "type": "u16"
+          },
+          {
+            "name": "skill_level",
+            "type": "u8"
+          },
+          {
+            "name": "enchant",
+            "type": "u16"
+          },
+          {
+            "name": "operate_type",
+            "type": "u8"
+          },
+          {
+            "name": "resist_cast",
+            "type": "u8"
+          },
+          {
+            "name": "magic_type",
+            "type": "u8"
+          },
+          {
+            "name": "mp_consume",
+            "type": "i16"
+          },
+          {
+            "name": "cast_range",
+            "type": "i32"
+          },
+          {
+            "name": "cast_style",
+            "type": "u8"
+          },
+          {
+            "name": "hit_time",
+            "type": "f32"
+          },
+          {
+            "name": "cool_time",
+            "type": "f32"
+          },
+          {
+            "name": "recast_time",
+            "type": "f32"
+          },
+          {
+            "name": "aggro_points",
+            "type": "i32"
+          },
+          {
+            "name": "is_magic",
+            "type": "i8"
+          },
+          {
+            "name": "origin_skill",
+            "type": "i16"
+          },
+          {
+            "name": "is_double",
+            "type": "i8"
+          },
+          {
+            "name": "animation_count",
+            "type": "u32"
+          },
+          {
+            "count": "animation_count",
+            "name": "animation",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "skill_visual_effect",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "icon_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "icon_ext_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "debuff",
+            "type": "u8"
+          },
+          {
+            "name": "icon_type",
+            "type": "u8"
+          },
+          {
+            "name": "enchant_skill_level",
+            "type": "u8"
+          },
+          {
+            "name": "enchant_icon",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "hp_consume",
+            "type": "i16"
+          },
+          {
+            "name": "rumble_self",
+            "type": "i8"
+          },
+          {
+            "name": "rumble_target",
+            "type": "i8"
+          }
+        ]
+      }
+    ]
+  }
+]

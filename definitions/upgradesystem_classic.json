@@ -1,0 +1,122 @@
+[
+  {
+    "clients": [
+      "EP5-L2NA-P152",
+      "EP5-L2RU-P152",
+      "EP5.5-L2NA-P196",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "upgrade_id",
+            "type": "u32"
+          },
+          {
+            "name": "upgrade_item_id",
+            "type": "u32"
+          },
+          {
+            "name": "upgrade_item_enchant",
+            "type": "u32"
+          },
+          {
+            "name": "material_items",
+            "type": "compact"
+          },
+          {
+            "count": "material_items",
+            "fields": [
+              {
+                "name": "itemid",
+                "type": "u32"
+              },
+              {
+                "name": "itemcount",
+                "type": "u32"
+              }
+            ],
+            "name": "material_items",
+            "type": "group"
+          },
+          {
+            "name": "commission",
+            "type": "i64"
+          },
+          {
+            "name": "result_item_id",
+            "type": "u32"
+          },
+          {
+            "name": "result_item_enchant",
+            "type": "u32"
+          },
+          {
+            "name": "applycountry",
+            "type": "compact"
+          },
+          {
+            "count": "applycountry",
+            "name": "id",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP5.5-L2KR-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "upgrade_id",
+            "type": "u32"
+          },
+          {
+            "name": "upgrade_item_id",
+            "type": "u32"
+          },
+          {
+            "name": "upgrade_item_enchant",
+            "type": "u32"
+          },
+          {
+            "name": "material_items",
+            "type": "compact"
+          },
+          {
+            "count": "material_items",
+            "fields": [
+              {
+                "name": "itemid",
+                "type": "u32"
+              },
+              {
+                "name": "itemcount",
+                "type": "u32"
+              }
+            ],
+            "name": "material_items",
+            "type": "group"
+          },
+          {
+            "name": "commission",
+            "type": "i64"
+          },
+          {
+            "name": "result_item_id",
+            "type": "u32"
+          },
+          {
+            "name": "result_item_enchant",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

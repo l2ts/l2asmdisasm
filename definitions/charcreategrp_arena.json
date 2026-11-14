@@ -1,0 +1,83 @@
+[
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "count": 3,
+            "name": "flts",
+            "type": "f32"
+          },
+          {
+            "count": 6,
+            "name": "ints",
+            "type": "i32"
+          }
+        ],
+        "recordCount": 24
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP5.5-L2KR-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "count": 82,
+            "fields": [
+              {
+                "name": "x",
+                "type": "f32"
+              },
+              {
+                "name": "y",
+                "type": "f32"
+              },
+              {
+                "name": "z",
+                "type": "f32"
+              },
+              {
+                "name": "chest",
+                "type": "u32"
+              },
+              {
+                "name": "legs",
+                "type": "u32"
+              },
+              {
+                "name": "gloves",
+                "type": "u32"
+              },
+              {
+                "name": "feet",
+                "type": "u32"
+              },
+              {
+                "name": "rhand",
+                "type": "u32"
+              },
+              {
+                "name": "lhand",
+                "type": "u32"
+              }
+            ],
+            "name": "Char",
+            "type": "group"
+          }
+        ],
+        "recordCount": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+{
+    "name": "l2asmdisasm",
+    "version": "1.0.0",
+    "description": "assemble/disassemble L2 DAT files",
+    "type": "module",
+    "bin": {
+        "l2asmdisasm": "./dist/cli.js"
+    },
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+        },
+        "./definitions/*": "./definitions/*"
+    },
+    "files": [
+        "dist",
+        "definitions",
+        "JSON.md",
+        "README.md"
+    ],
+    "keywords": [
+        "l2",
+        "l2asmdisasm",
+        "lineage2",
+        "dat",
+        "typescript",
+        "javascript"
+    ],
+    "author": "ritsuwastaken",
+    "license": "Unlicense",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ritsuwastaken/l2asmdisasm.git"
+    },
+    "engines": {
+        "node": ">=22"
+    },
+    "scripts": {
+        "build": "tsc -p tsconfig.json",
+        "test": "npm run build && node --test \"test/**/*.test.ts\"",
+        "prepack": "npm run build"
+    },
+    "devDependencies": {
+        "@types/node": "^22.20.5",
+        "typescript": "7.0.2"
+    }
+}

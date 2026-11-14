@@ -1,0 +1,80 @@
+[
+  {
+    "clients": [
+      "GD1-L2KR",
+      "GD1-L2KR-P389",
+      "GD2.5-L2KR-P516",
+      "EP2.5-L2KR-P43",
+      "EP5-L2RU-P140"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "html",
+            "type": "string"
+          }
+        ],
+        "recordCount": 1
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP5.5-L2KR-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "team",
+            "type": "compact"
+          },
+          {
+            "count": "team",
+            "fields": [
+              {
+                "name": "members",
+                "type": "compact"
+              },
+              {
+                "count": "members",
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "string"
+                  },
+                  {
+                    "name": "comment",
+                    "type": "string"
+                  }
+                ],
+                "name": "members",
+                "type": "group"
+              },
+              {
+                "name": "t_position",
+                "type": "string"
+              },
+              {
+                "name": "t_comment",
+                "type": "string"
+              }
+            ],
+            "name": "team",
+            "type": "group"
+          },
+          {
+            "name": "d_name",
+            "type": "string"
+          },
+          {
+            "name": "d_comment",
+            "type": "string"
+          }
+        ],
+        "recordCount": "compact"
+      }
+    ]
+  }
+]

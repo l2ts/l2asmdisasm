@@ -1,0 +1,86 @@
+[
+  {
+    "clients": [
+      "EP5-L2RU-P140"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "event_id",
+            "type": "i16"
+          },
+          {
+            "name": "event_type",
+            "type": "i16"
+          },
+          {
+            "name": "event_icon",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "event_title",
+            "type": "string"
+          },
+          {
+            "name": "start_date",
+            "type": "u32"
+          },
+          {
+            "name": "start_time",
+            "type": "u32"
+          },
+          {
+            "name": "end_date",
+            "type": "u32"
+          },
+          {
+            "name": "end_time",
+            "type": "u32"
+          },
+          {
+            "name": "activate_time",
+            "type": "u32"
+          },
+          {
+            "name": "deactivate_time",
+            "type": "u32"
+          },
+          {
+            "name": "sun",
+            "type": "u32"
+          },
+          {
+            "name": "mon",
+            "type": "u32"
+          },
+          {
+            "name": "tue",
+            "type": "u32"
+          },
+          {
+            "name": "wed",
+            "type": "u32"
+          },
+          {
+            "name": "thu",
+            "type": "u32"
+          },
+          {
+            "name": "fri",
+            "type": "u32"
+          },
+          {
+            "name": "sat",
+            "type": "u32"
+          },
+          {
+            "name": "event_desc",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

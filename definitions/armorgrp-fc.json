@@ -1,0 +1,1236 @@
+[
+  {
+    "clients": [
+      "GD1-L2CN-CBT2.1",
+      "GD1-L2CN-CBT2.4",
+      "GD1-L2CN-TX2.4"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "item_category",
+            "type": "u32"
+          },
+          {
+            "name": "object_id",
+            "type": "u32"
+          },
+          {
+            "name": "drop_type",
+            "type": "u32"
+          },
+          {
+            "name": "drop_anim_type",
+            "type": "u32"
+          },
+          {
+            "name": "drop_radius",
+            "type": "u32"
+          },
+          {
+            "name": "drop_height",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_1",
+            "type": "u32"
+          },
+          {
+            "count": 3,
+            "name": "drop_mesh",
+            "type": "utf16"
+          },
+          {
+            "count": 9,
+            "name": "drop_texture",
+            "type": "utf16"
+          },
+          {
+            "name": "unknown_2",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_3",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_4",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "name": "icon",
+            "type": "utf16"
+          },
+          {
+            "name": "durability",
+            "type": "i32"
+          },
+          {
+            "name": "weight",
+            "type": "u32"
+          },
+          {
+            "name": "material_type",
+            "type": "u32"
+          },
+          {
+            "name": "crystallizable",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_5",
+            "type": "u32"
+          },
+          {
+            "name": "related_quest_id_count",
+            "type": "u32"
+          },
+          {
+            "count": "related_quest_id_count",
+            "name": "related_quest_id",
+            "type": "u32"
+          },
+          {
+            "name": "color",
+            "type": "u32"
+          },
+          {
+            "name": "is_attribution",
+            "type": "u32"
+          },
+          {
+            "name": "property_params",
+            "type": "u32"
+          },
+          {
+            "name": "icon_panel",
+            "type": "utf16"
+          },
+          {
+            "name": "body_part",
+            "type": "u32"
+          },
+          {
+            "name": "mfighter",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "utf16",
+                "count": "mesh_count"
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              }
+            ]
+          },
+          {
+            "name": "mfighter_add",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "group",
+                "count": "mesh_count",
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bytes",
+                    "type": "u8",
+                    "count": 2
+                  }
+                ]
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              },
+              {
+                "name": "extraTexture",
+                "type": "utf16"
+              }
+            ]
+          },
+          {
+            "name": "ffighter",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "utf16",
+                "count": "mesh_count"
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              }
+            ]
+          },
+          {
+            "name": "ffighter_add",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "group",
+                "count": "mesh_count",
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bytes",
+                    "type": "u8",
+                    "count": 2
+                  }
+                ]
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              },
+              {
+                "name": "extraTexture",
+                "type": "utf16"
+              }
+            ]
+          },
+          {
+            "name": "mdarkelf",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "utf16",
+                "count": "mesh_count"
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              }
+            ]
+          },
+          {
+            "name": "mdarkelf_add",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "group",
+                "count": "mesh_count",
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bytes",
+                    "type": "u8",
+                    "count": 2
+                  }
+                ]
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              },
+              {
+                "name": "extraTexture",
+                "type": "utf16"
+              }
+            ]
+          },
+          {
+            "name": "fdarkelf",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "utf16",
+                "count": "mesh_count"
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              }
+            ]
+          },
+          {
+            "name": "fdarkelf_add",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "group",
+                "count": "mesh_count",
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bytes",
+                    "type": "u8",
+                    "count": 2
+                  }
+                ]
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              },
+              {
+                "name": "extraTexture",
+                "type": "utf16"
+              }
+            ]
+          },
+          {
+            "name": "mdwarf",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "utf16",
+                "count": "mesh_count"
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              }
+            ]
+          },
+          {
+            "name": "mdwarf_add",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "group",
+                "count": "mesh_count",
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bytes",
+                    "type": "u8",
+                    "count": 2
+                  }
+                ]
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              },
+              {
+                "name": "extraTexture",
+                "type": "utf16"
+              }
+            ]
+          },
+          {
+            "name": "fdwarf",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "utf16",
+                "count": "mesh_count"
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              }
+            ]
+          },
+          {
+            "name": "fdwarf_add",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "group",
+                "count": "mesh_count",
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bytes",
+                    "type": "u8",
+                    "count": 2
+                  }
+                ]
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              },
+              {
+                "name": "extraTexture",
+                "type": "utf16"
+              }
+            ]
+          },
+          {
+            "name": "melf",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "utf16",
+                "count": "mesh_count"
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              }
+            ]
+          },
+          {
+            "name": "melf_add",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "group",
+                "count": "mesh_count",
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bytes",
+                    "type": "u8",
+                    "count": 2
+                  }
+                ]
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              },
+              {
+                "name": "extraTexture",
+                "type": "utf16"
+              }
+            ]
+          },
+          {
+            "name": "felf",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "utf16",
+                "count": "mesh_count"
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              }
+            ]
+          },
+          {
+            "name": "felf_add",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "group",
+                "count": "mesh_count",
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bytes",
+                    "type": "u8",
+                    "count": 2
+                  }
+                ]
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              },
+              {
+                "name": "extraTexture",
+                "type": "utf16"
+              }
+            ]
+          },
+          {
+            "name": "mmagic",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "utf16",
+                "count": "mesh_count"
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              }
+            ]
+          },
+          {
+            "name": "mmagic_add",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "group",
+                "count": "mesh_count",
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bytes",
+                    "type": "u8",
+                    "count": 2
+                  }
+                ]
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              },
+              {
+                "name": "extraTexture",
+                "type": "utf16"
+              }
+            ]
+          },
+          {
+            "name": "fmagic",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "utf16",
+                "count": "mesh_count"
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              }
+            ]
+          },
+          {
+            "name": "fmagic_add",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "group",
+                "count": "mesh_count",
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bytes",
+                    "type": "u8",
+                    "count": 2
+                  }
+                ]
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              },
+              {
+                "name": "extraTexture",
+                "type": "utf16"
+              }
+            ]
+          },
+          {
+            "name": "morc",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "utf16",
+                "count": "mesh_count"
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              }
+            ]
+          },
+          {
+            "name": "morc_add",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "group",
+                "count": "mesh_count",
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bytes",
+                    "type": "u8",
+                    "count": 2
+                  }
+                ]
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              },
+              {
+                "name": "extraTexture",
+                "type": "utf16"
+              }
+            ]
+          },
+          {
+            "name": "forc",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "utf16",
+                "count": "mesh_count"
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              }
+            ]
+          },
+          {
+            "name": "forc_add",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "group",
+                "count": "mesh_count",
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bytes",
+                    "type": "u8",
+                    "count": 2
+                  }
+                ]
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              },
+              {
+                "name": "extraTexture",
+                "type": "utf16"
+              }
+            ]
+          },
+          {
+            "name": "mshaman",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "utf16",
+                "count": "mesh_count"
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              }
+            ]
+          },
+          {
+            "name": "mshaman_add",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "group",
+                "count": "mesh_count",
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bytes",
+                    "type": "u8",
+                    "count": 2
+                  }
+                ]
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              },
+              {
+                "name": "extraTexture",
+                "type": "utf16"
+              }
+            ]
+          },
+          {
+            "name": "fshaman",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "utf16",
+                "count": "mesh_count"
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              }
+            ]
+          },
+          {
+            "name": "fshaman_add",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "group",
+                "count": "mesh_count",
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bytes",
+                    "type": "u8",
+                    "count": 2
+                  }
+                ]
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              },
+              {
+                "name": "extraTexture",
+                "type": "utf16"
+              }
+            ]
+          },
+          {
+            "name": "mkamael",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "utf16",
+                "count": "mesh_count"
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              }
+            ]
+          },
+          {
+            "name": "mkamael_add",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "group",
+                "count": "mesh_count",
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bytes",
+                    "type": "u8",
+                    "count": 2
+                  }
+                ]
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              },
+              {
+                "name": "extraTexture",
+                "type": "utf16"
+              }
+            ]
+          },
+          {
+            "name": "fkamael",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "utf16",
+                "count": "mesh_count"
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              }
+            ]
+          },
+          {
+            "name": "fkamael_add",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "group",
+                "count": "mesh_count",
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bytes",
+                    "type": "u8",
+                    "count": 2
+                  }
+                ]
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              },
+              {
+                "name": "extraTexture",
+                "type": "utf16"
+              }
+            ]
+          },
+          {
+            "name": "NPC",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "utf16",
+                "count": "mesh_count"
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              }
+            ]
+          },
+          {
+            "name": "NPC_add",
+            "type": "group",
+            "fields": [
+              {
+                "name": "mesh_count",
+                "type": "i32"
+              },
+              {
+                "name": "mesh",
+                "type": "group",
+                "count": "mesh_count",
+                "fields": [
+                  {
+                    "name": "name",
+                    "type": "utf16"
+                  },
+                  {
+                    "name": "bytes",
+                    "type": "u8",
+                    "count": 2
+                  }
+                ]
+              },
+              {
+                "name": "texture_count",
+                "type": "i32"
+              },
+              {
+                "name": "texture",
+                "type": "utf16",
+                "count": "texture_count"
+              },
+              {
+                "name": "extraTexture",
+                "type": "utf16"
+              }
+            ]
+          },
+          {
+            "name": "att_eff",
+            "type": "utf16"
+          },
+          {
+            "name": "item_sound_count",
+            "type": "u32"
+          },
+          {
+            "count": "item_sound_count",
+            "name": "item_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "drop_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "equip_sound",
+            "type": "utf16"
+          },
+          {
+            "name": "idle_sound_count",
+            "type": "u32"
+          },
+          {
+            "name": "idle_sound",
+            "type": "utf16",
+            "count": "idle_sound_count"
+          },
+          {
+            "name": "armor_type",
+            "type": "u32"
+          },
+          {
+            "name": "crystal_type",
+            "type": "u32"
+          },
+          {
+            "name": "avoid_mod",
+            "type": "u32"
+          },
+          {
+            "name": "hide_mask",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

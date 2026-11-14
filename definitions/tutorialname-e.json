@@ -1,0 +1,72 @@
+[
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP4-L2NA-P109",
+      "EP4-L2NA-P110"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "i32"
+          },
+          {
+            "name": "Name",
+            "type": "string"
+          },
+          {
+            "name": "unknown",
+            "type": "i32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP5-L2NA-P140",
+      "EP5-L2NA-P152",
+      "EP5.5-L2NA-P196"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "type": "u32"
+          },
+          {
+            "name": "category",
+            "type": "u32"
+          },
+          {
+            "name": "order_id",
+            "type": "u32"
+          },
+          {
+            "name": "level",
+            "type": "u32"
+          },
+          {
+            "name": "desc",
+            "type": "string"
+          },
+          {
+            "name": "display_type",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

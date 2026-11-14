@@ -1,0 +1,2405 @@
+[
+  {
+    "clients": [
+      "EP1-L2NA-P603",
+      "EP2-L2KR",
+      "EP2-L2NA-P24",
+      "EP2-L2RU-P24",
+      "EP2.5-L2JP-P28",
+      "EP2.5-L2KR-P43",
+      "EP2.5-L2NA-P28",
+      "EP2.5-L2RU-P28",
+      "EP2.5-L2TW"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "tag",
+            "size": 3,
+            "type": "padding"
+          },
+          {
+            "name": "id",
+            "type": "u8"
+          },
+          {
+            "name": "type",
+            "type": "string"
+          },
+          {
+            "name": "CNT_0",
+            "type": "u32"
+          },
+          {
+            "count": "CNT_0",
+            "name": "effect",
+            "type": "string"
+          },
+          {
+            "name": "unknown_1",
+            "type": "u32"
+          },
+          {
+            "name": "EnchantMeshShow_1",
+            "type": "u32"
+          },
+          {
+            "name": "R1_ench1",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench1",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench1",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench1",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench1",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench1",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench1",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench2",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench2",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench2",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench2",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench2",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench2",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench2",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench3",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench3",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench3",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench3",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench3",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench3",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench3",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench4",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench4",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench4",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench4",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench4",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench4",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench4",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench5",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench5",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench5",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench5",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench5",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench5",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench5",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench6",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench6",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench6",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench6",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench6",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench6",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench6",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench7",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench7",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench7",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench7",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench7",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench7",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench7",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench8",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench8",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench8",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench8",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench8",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench8",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench8",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench9",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench9",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench9",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench9",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench9",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench9",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench9",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench10",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench10",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench10",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench10",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench10",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench10",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench10",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench11",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench11",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench11",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench11",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench11",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench11",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench11",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench12",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench12",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench12",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench12",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench12",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench12",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench12",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench13",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench13",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench13",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench13",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench13",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench13",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench13",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench14",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench14",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench14",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench14",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench14",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench14",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench14",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench15",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench15",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench15",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench15",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench15",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench15",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench15",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench16",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench16",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench16",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench16",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench16",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench16",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench16",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench17",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench17",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench17",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench17",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench17",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench17",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench17",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench18",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench18",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench18",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench18",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench18",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench18",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench18",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench19",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench19",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench19",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench19",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench19",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench19",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench19",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench20",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench20",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench20",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench20",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench20",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench20",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench20",
+            "type": "f32"
+          },
+          {
+            "name": "EnchantEffectShow",
+            "type": "u32"
+          },
+          {
+            "count": 20,
+            "name": "num_ench",
+            "type": "f32"
+          },
+          {
+            "name": "CNT_1",
+            "type": "u32"
+          },
+          {
+            "count": "CNT_1",
+            "name": "effect2",
+            "type": "string"
+          },
+          {
+            "name": "unknown_2",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_3",
+            "type": "i32"
+          },
+          {
+            "name": "CNT_2",
+            "type": "u32"
+          },
+          {
+            "count": "CNT_2",
+            "name": "effect3",
+            "type": "string"
+          },
+          {
+            "name": "unknown_4",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_5",
+            "type": "i32"
+          },
+          {
+            "name": "R1_ench1",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench1",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench1",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench1",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench1",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench1",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench1",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench2",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench2",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench2",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench2",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench2",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench2",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench2",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench3",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench3",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench3",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench3",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench3",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench3",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench3",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench4",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench4",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench4",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench4",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench4",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench4",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench4",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench5",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench5",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench5",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench5",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench5",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench5",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench5",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench6",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench6",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench6",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench6",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench6",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench6",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench6",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench7",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench7",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench7",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench7",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench7",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench7",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench7",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench8",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench8",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench8",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench8",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench8",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench8",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench8",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench9",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench9",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench9",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench9",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench9",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench9",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench9",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench10",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench10",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench10",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench10",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench10",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench10",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench10",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench11",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench11",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench11",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench11",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench11",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench11",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench11",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench12",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench12",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench12",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench12",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench12",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench12",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench12",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench13",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench13",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench13",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench13",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench13",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench13",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench13",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench14",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench14",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench14",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench14",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench14",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench14",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench14",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench15",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench15",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench15",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench15",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench15",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench15",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench15",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench16",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench16",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench16",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench16",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench16",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench16",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench16",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench17",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench17",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench17",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench17",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench17",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench17",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench17",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench18",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench18",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench18",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench18",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench18",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench18",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench18",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench19",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench19",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench19",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench19",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench19",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench19",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench19",
+            "type": "f32"
+          },
+          {
+            "name": "R1_ench20",
+            "type": "u8"
+          },
+          {
+            "name": "G1_ench20",
+            "type": "u8"
+          },
+          {
+            "name": "B1_ench20",
+            "type": "u16"
+          },
+          {
+            "name": "R2_ench20",
+            "type": "u8"
+          },
+          {
+            "name": "G2_ench20",
+            "type": "u8"
+          },
+          {
+            "name": "B2_ench20",
+            "type": "u16"
+          },
+          {
+            "name": "Opacity_ench20",
+            "type": "f32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2NA-P109",
+      "EP4-L2NA-P110",
+      "EP4-L2RU-P109",
+      "EP5-L2NA-P140",
+      "EP5-L2NA-P152",
+      "EP5-L2RU-P140",
+      "EP5-L2RU-P152",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "type",
+            "type": "u32"
+          },
+          {
+            "name": "grade",
+            "type": "string"
+          },
+          {
+            "name": "radiance_effect_name",
+            "type": "u32"
+          },
+          {
+            "count": "radiance_effect_name",
+            "name": "radiance_effect_name0",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "radiance_effect_show_value",
+            "type": "u32"
+          },
+          {
+            "count": "radiance_effect_show_value",
+            "name": "radiance_effect_show_value0",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e1_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e1_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e1_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e2_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e2_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e2_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e3_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e3_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e3_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e4_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e4_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e4_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e5_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e5_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e5_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e6_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e6_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e6_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e7_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e7_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e7_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e8_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e8_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e8_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e9_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e9_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e9_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e10_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e10_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e10_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e11_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e11_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e11_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e12_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e12_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e12_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e13_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e13_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e13_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e14_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e14_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e14_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e15_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e15_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e15_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e16_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e16_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e16_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e17_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e17_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e17_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e18_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e18_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e18_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e19_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e19_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e19_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e20_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e20_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e20_B",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_show_value",
+            "type": "u32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e1",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e2",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e3",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e4",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e5",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e6",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e7",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e8",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e9",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e10",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e11",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e12",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e13",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e14",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e15",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e16",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e17",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e18",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e19",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e20",
+            "type": "f32"
+          },
+          {
+            "name": "particle_effect_name",
+            "type": "u32"
+          },
+          {
+            "count": "particle_effect_name",
+            "name": "particle_effect_name0",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "particle_effect_show_value",
+            "type": "u32"
+          },
+          {
+            "count": "particle_effect_show_value",
+            "name": "particle_effect_show_value0",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_name",
+            "type": "u32"
+          },
+          {
+            "count": "ring_effect_name",
+            "name": "ring_effect_name0",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "ring_effect_show_value",
+            "type": "u32"
+          },
+          {
+            "count": "ring_effect_show_value",
+            "name": "ring_effect_show_value0",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e1_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e1_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e1_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e2_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e2_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e2_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e3_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e3_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e3_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e4_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e4_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e4_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e5_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e5_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e5_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e6_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e6_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e6_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e7_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e7_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e7_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e8_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e8_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e8_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e9_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e9_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e9_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e10_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e10_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e10_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e11_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e11_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e11_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e12_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e12_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e12_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e13_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e13_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e13_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e14_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e14_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e14_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e15_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e15_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e15_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e16_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e16_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e16_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e17_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e17_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e17_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e18_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e18_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e18_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e19_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e19_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e19_B",
+            "type": "f32"
+          },
+          {
+            "name": "ring_effect_RGB_e20_R",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e20_R1",
+            "type": "u32"
+          },
+          {
+            "name": "ring_effect_RGB_e20_B",
+            "type": "f32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP5.5-L2NA-P196"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "type",
+            "type": "u32"
+          },
+          {
+            "name": "grade",
+            "type": "string"
+          },
+          {
+            "name": "radiance_effect_name",
+            "type": "u32"
+          },
+          {
+            "count": "radiance_effect_name",
+            "name": "radiance_effect_name0",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "radiance_effect_show_value",
+            "type": "u32"
+          },
+          {
+            "count": "radiance_effect_show_value",
+            "name": "radiance_effect_show_value0",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e1_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e1_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e1_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e2_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e2_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e2_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e3_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e3_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e3_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e4_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e4_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e4_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e5_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e5_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e5_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e6_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e6_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e6_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e7_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e7_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e7_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e8_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e8_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e8_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e9_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e9_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e9_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e10_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e10_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e10_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e11_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e11_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e11_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e12_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e12_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e12_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e13_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e13_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e13_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e14_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e14_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e14_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e15_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e15_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e15_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e16_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e16_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e16_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e17_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e17_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e17_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e18_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e18_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e18_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e19_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e19_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e19_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e20_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e20_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e20_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e21_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e21_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e21_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e22_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e22_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e22_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e23_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e23_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e23_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e24_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e24_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e24_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e25_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e25_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e25_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e26_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e26_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e26_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e27_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e27_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e27_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e28_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e28_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e28_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e29_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e29_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e29_B",
+            "type": "f32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e30_R",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e30_R1",
+            "type": "u32"
+          },
+          {
+            "name": "radiance_effect_RGB_opacity_e30_B",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_show_value",
+            "type": "u32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e1",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e2",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e3",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e4",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e5",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e6",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e7",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e8",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e9",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e10",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e11",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e12",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e13",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e14",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e15",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e16",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e17",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e18",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e19",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e20",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e21",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e22",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e23",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e24",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e25",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e26",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e27",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e28",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e29",
+            "type": "f32"
+          },
+          {
+            "name": "sword_flow_effect_max_particle_e30",
+            "type": "f32"
+          },
+          {
+            "name": "particle_effect_name",
+            "type": "u32"
+          },
+          {
+            "count": "particle_effect_name",
+            "name": "particle_effect_name0",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "particle_effect_show_value",
+            "type": "u32"
+          },
+          {
+            "count": "particle_effect_show_value",
+            "name": "particle_effect_show_value0",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

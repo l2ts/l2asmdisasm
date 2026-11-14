@@ -1,0 +1,29 @@
+[
+  {
+    "clients": [
+      "EP5.5-L2NA-P196"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "huntingzone_id",
+            "type": "u32"
+          },
+          {
+            "name": "town_id",
+            "type": "u32"
+          },
+          {
+            "name": "price",
+            "type": "u32"
+          },
+          {
+            "name": "priority",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

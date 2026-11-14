@@ -1,0 +1,33 @@
+[
+  {
+    "clients": [
+      "GD2-L2JP-P447"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "html",
+            "type": "string"
+          },
+          {
+            "name": "image",
+            "type": "string"
+          },
+          {
+            "name": "time",
+            "type": "u32"
+          },
+          {
+            "name": "align",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

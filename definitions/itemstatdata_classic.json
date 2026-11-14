@@ -1,0 +1,175 @@
+[
+  {
+    "clients": [
+      "EP1-L2NA-P603",
+      "EP2-L2KR",
+      "EP2-L2NA-P24",
+      "EP2-L2RU-P24",
+      "EP2.5-L2JP-P28",
+      "EP2.5-L2KR-P43",
+      "EP2.5-L2NA-P28",
+      "EP2.5-L2RU-P28",
+      "EP2.5-L2TW"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "u32"
+          },
+          {
+            "name": "pdef",
+            "type": "f32"
+          },
+          {
+            "name": "mdef",
+            "type": "f32"
+          },
+          {
+            "name": "patt",
+            "type": "f32"
+          },
+          {
+            "name": "matt",
+            "type": "f32"
+          },
+          {
+            "name": "unknown_1",
+            "type": "f32"
+          },
+          {
+            "name": "speed",
+            "type": "f32"
+          },
+          {
+            "name": "avoid_mod",
+            "type": "f32"
+          },
+          {
+            "name": "unknown_2",
+            "type": "f32"
+          },
+          {
+            "name": "critical",
+            "type": "f32"
+          },
+          {
+            "name": "unknown_3",
+            "type": "f32"
+          },
+          {
+            "name": "unknown_4",
+            "type": "f32"
+          },
+          {
+            "name": "shield_pdef",
+            "type": "f32"
+          },
+          {
+            "name": "shield_rate",
+            "type": "f32"
+          },
+          {
+            "name": "hit_mod",
+            "type": "f32"
+          },
+          {
+            "name": "unknown_5",
+            "type": "f32"
+          },
+          {
+            "name": "unknown_6",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2NA-P109",
+      "EP4-L2NA-P110",
+      "EP4-L2RU-P109",
+      "EP5-L2NA-P140",
+      "EP5-L2NA-P152",
+      "EP5-L2RU-P140",
+      "EP5-L2RU-P152",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2NA-P196",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "object_id",
+            "type": "u32"
+          },
+          {
+            "name": "pDefense",
+            "type": "i16"
+          },
+          {
+            "name": "mDefense",
+            "type": "i16"
+          },
+          {
+            "name": "pAttack",
+            "type": "i16"
+          },
+          {
+            "name": "mAttack",
+            "type": "i16"
+          },
+          {
+            "name": "pAttackSpeed",
+            "type": "i16"
+          },
+          {
+            "name": "pHit",
+            "type": "f32"
+          },
+          {
+            "name": "mHit",
+            "type": "f32"
+          },
+          {
+            "name": "pCritical",
+            "type": "f32"
+          },
+          {
+            "name": "mCritical",
+            "type": "f32"
+          },
+          {
+            "name": "speed",
+            "type": "i8"
+          },
+          {
+            "name": "ShieldDefense",
+            "type": "i16"
+          },
+          {
+            "name": "ShieldDefenseRate",
+            "type": "i8"
+          },
+          {
+            "name": "pavoid",
+            "type": "f32"
+          },
+          {
+            "name": "mavoid",
+            "type": "f32"
+          },
+          {
+            "name": "property_params",
+            "type": "u16"
+          }
+        ]
+      }
+    ]
+  }
+]

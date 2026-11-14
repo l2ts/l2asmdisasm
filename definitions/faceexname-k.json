@@ -1,0 +1,63 @@
+[
+  {
+    "clients": [
+      "GD3-L2KR",
+      "GD3-L2NA-P531",
+      "GD3.5-L2KR",
+      "EP1-L2NA-P603",
+      "EP2-L2KR",
+      "EP2.5-L2KR-P43"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "id2",
+            "type": "u32"
+          },
+          {
+            "name": "Name",
+            "type": "utf16"
+          },
+          {
+            "name": "Html_Color",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP5-L2RU-P140",
+      "EP5.5-L2KR-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "class_name",
+            "type": "u32"
+          },
+          {
+            "name": "face_name",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "Description",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

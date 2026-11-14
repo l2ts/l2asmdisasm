@@ -1,0 +1,96 @@
+[
+  {
+    "clients": [
+      "GD1-L2CN",
+      "GD1-L2CN-CBT2.1",
+      "GD1-L2CN-CBT2.4",
+      "GD1-L2CN-TX2.4"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "u32"
+          },
+          {
+            "name": "Color",
+            "type": "u32"
+          },
+          {
+            "name": "MapX",
+            "type": "u32"
+          },
+          {
+            "name": "MapY",
+            "type": "u32"
+          },
+          {
+            "name": "Top",
+            "type": "f32"
+          },
+          {
+            "name": "Bottom",
+            "type": "f32"
+          },
+          {
+            "name": "Name",
+            "type": "string"
+          },
+          {
+            "name": "TownBtnLocX",
+            "type": "i32"
+          },
+          {
+            "name": "TownBtnLocY",
+            "type": "i32"
+          },
+          {
+            "name": "TownMapX",
+            "type": "i32"
+          },
+          {
+            "name": "TownMapY",
+            "type": "i32"
+          },
+          {
+            "name": "TownMapWidth",
+            "type": "i32"
+          },
+          {
+            "name": "TownMapHeight",
+            "type": "i32"
+          },
+          {
+            "name": "TownMapScale",
+            "type": "f32"
+          },
+          {
+            "name": "TownMapTex",
+            "type": "string"
+          },
+          {
+            "name": "Continent",
+            "type": "i32"
+          },
+          {
+            "name": "CurrentLayer",
+            "type": "i32"
+          },
+          {
+            "name": "TotalLayers",
+            "type": "i32"
+          },
+          {
+            "name": "TownCenterX",
+            "type": "i32"
+          },
+          {
+            "name": "TownCenterY",
+            "type": "i32"
+          }
+        ]
+      }
+    ]
+  }
+]

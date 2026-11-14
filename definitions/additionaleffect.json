@@ -1,0 +1,571 @@
+[
+  {
+    "clients": [
+      "CT2.5-L2NA-P216",
+      "CT2.5-L2RU-P216",
+      "CT2.6-L2NA-P267",
+      "CT2.6-L2RU-P253",
+      "CT2.6-L2RU-P268"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "val",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "GD1-L2CN",
+      "GD1-L2CN-CBT2.1",
+      "GD1-L2CN-CBT2.4",
+      "GD1-L2CN-TX2.4",
+      "GD1-L2KR",
+      "GD1-L2KR-P389",
+      "GD1-L2NA-P414",
+      "GD1-L2RU-P404",
+      "GD1.5-L2NA-P410",
+      "GD1.5-L2NA-P411",
+      "GD1.5-L2RU-P410",
+      "GD1.5-L2TW-P410",
+      "GD1.5-L2TW-P411",
+      "GD2-L2JP-P447",
+      "GD2-L2TW-P447"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "val",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "name2",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "GD2-L2NA-P448",
+      "GD2-L2NA-P449",
+      "GD2-L2TW-P448",
+      "GD2-L2TW-P449",
+      "GD2.5-L2KR-P516",
+      "GD2.5-L2NA-P479",
+      "GD2.5-L2TW-P479",
+      "GD2.5-L2TW-P488",
+      "GD3-L2KR",
+      "GD3-L2NA-P531",
+      "GD3-L2NA-P558",
+      "GD3-L2RU-P531",
+      "GD3-L2RU-P558",
+      "GD3-L2TW-P528",
+      "GD3-L2TW-P569",
+      "GD3.5-L2KR",
+      "GD3.5-L2NA-P575",
+      "GD3.5-L2TW-P575",
+      "GD3.5-L2TW-P580",
+      "EP1-L2NA-P603",
+      "EP1-L2NA-P606",
+      "EP1-L2RU-P606",
+      "EP2-L2KR",
+      "EP2-L2NA-P24",
+      "EP2-L2RU-P24",
+      "EP2.5-L2JP-P28",
+      "EP2.5-L2KR-P43",
+      "EP2.5-L2NA-P28",
+      "EP2.5-L2RU-P28",
+      "EP2.5-L2TW"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "IsNextString1",
+            "type": "i8"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "IsNextString1",
+                  "value": 0
+                }
+              ]
+            ],
+            "name": "EmptyChar",
+            "type": "i8"
+          },
+          {
+            "count": "IsNextString1",
+            "enabledBy": [
+              [
+                {
+                  "field": "IsNextString1",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString1",
+                  "value": 2
+                }
+              ]
+            ],
+            "name": "String1",
+            "type": "string"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "IsNextString1",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString1",
+                  "value": 2
+                }
+              ]
+            ],
+            "name": "IsNextString2",
+            "type": "i8"
+          },
+          {
+            "count": "IsNextString2",
+            "enabledBy": [
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 2
+                }
+              ]
+            ],
+            "name": "String2",
+            "type": "string"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 2
+                }
+              ]
+            ],
+            "name": "IsNextString3",
+            "type": "i8"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString3",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString3",
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString3",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString3",
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString3",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString3",
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString3",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString3",
+                  "value": 2
+                }
+              ]
+            ],
+            "name": "String3",
+            "type": "string"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString3",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString3",
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString3",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString3",
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString3",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 1
+                },
+                {
+                  "field": "IsNextString3",
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString3",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString2",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString1",
+                  "value": 2
+                },
+                {
+                  "field": "IsNextString3",
+                  "value": 2
+                }
+              ]
+            ],
+            "name": "IsNextString4",
+            "type": "i8"
+          },
+          {
+            "count": "IsNextString3",
+            "name": "unknown_1",
+            "type": "i32"
+          },
+          {
+            "count": 2,
+            "enabledBy": [
+              [
+                {
+                  "field": "IsNextString3",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "IsNextString3",
+                  "value": 2
+                }
+              ]
+            ],
+            "name": "unknown_2",
+            "type": "u8"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2NA-P109",
+      "EP4-L2NA-P110",
+      "EP4-L2RU-P109",
+      "EP5-L2NA-P140",
+      "EP5-L2NA-P152",
+      "EP5-L2RU-P140",
+      "EP5-L2RU-P152",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2NA-P196",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "EffectNames",
+            "type": "compact"
+          },
+          {
+            "count": "EffectNames",
+            "name": "EffectNames0",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "MeshSocketNames",
+            "type": "compact"
+          },
+          {
+            "count": "MeshSocketNames",
+            "name": "MeshSocketNames0",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "EffectScales",
+            "type": "compact"
+          },
+          {
+            "count": "EffectScales",
+            "name": "EffectScales0",
+            "type": "f32"
+          },
+          {
+            "name": "bUsePawnScale",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

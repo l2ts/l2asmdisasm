@@ -1,0 +1,125 @@
+[
+  {
+    "clients": [
+      "GD2-L2JP-P447"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "tag",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "type",
+            "type": "i32"
+          },
+          {
+            "name": "category",
+            "type": "u32"
+          },
+          {
+            "name": "cat2_cnt",
+            "type": "compact"
+          },
+          {
+            "count": "cat2_cnt",
+            "name": "c",
+            "type": "i32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "icon",
+            "type": "string"
+          },
+          {
+            "name": "icon2",
+            "type": "string"
+          },
+          {
+            "name": "desc",
+            "type": "string"
+          },
+          {
+            "name": "unknown",
+            "type": "u32"
+          },
+          {
+            "name": "cmd",
+            "type": "utf16"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP4-L2RU-P109"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "tag",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "type",
+            "type": "u32"
+          },
+          {
+            "name": "category",
+            "type": "u32"
+          },
+          {
+            "name": "category2",
+            "type": "compact"
+          },
+          {
+            "name": "class",
+            "type": "i32",
+            "count": "category2"
+          },
+          {
+            "name": "cmd",
+            "type": "string"
+          },
+          {
+            "name": "icon",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "iconEx1",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "toggle_group_id",
+            "type": "u32"
+          },
+          {
+            "name": "desc",
+            "type": "u32",
+            "format": "name-ref"
+          }
+        ]
+      }
+    ]
+  }
+]

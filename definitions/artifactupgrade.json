@@ -1,0 +1,37 @@
+[
+  {
+    "clients": [
+      "EP5-L2NA-P152",
+      "EP5-L2RU-P152",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2NA-P196",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "item_id",
+            "type": "u32"
+          },
+          {
+            "name": "level",
+            "type": "u32"
+          },
+          {
+            "name": "artifact_group_id",
+            "type": "u32"
+          },
+          {
+            "name": "count",
+            "type": "u32"
+          },
+          {
+            "name": "result_prob",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

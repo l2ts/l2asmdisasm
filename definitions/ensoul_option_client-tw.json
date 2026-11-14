@@ -1,0 +1,41 @@
+[
+  {
+    "clients": [
+      "EP2.5-L2TW"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "type",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "item_Count",
+            "type": "u32"
+          },
+          {
+            "name": "ensoul_name",
+            "type": "string"
+          },
+          {
+            "name": "ensoul_effect",
+            "type": "string"
+          },
+          {
+            "name": "ensoul_icon",
+            "type": "utf16"
+          },
+          {
+            "name": "ensoul_level",
+            "type": "utf16"
+          }
+        ]
+      }
+    ]
+  }
+]

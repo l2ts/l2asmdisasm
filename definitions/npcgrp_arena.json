@@ -1,0 +1,868 @@
+[
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "tag",
+            "type": "u32"
+          },
+          {
+            "name": "class_name",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "mesh_name",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "tex1_cnt",
+            "type": "u32"
+          },
+          {
+            "count": "tex1_cnt",
+            "name": "tex1_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "tex2_cnt",
+            "type": "u32"
+          },
+          {
+            "count": "tex2_cnt",
+            "name": "tex2_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "skill_cnt",
+            "type": "compact"
+          },
+          {
+            "count": "skill_cnt",
+            "name": "skill",
+            "type": "u32"
+          },
+          {
+            "name": "npc_speed",
+            "type": "f32"
+          },
+          {
+            "name": "unknown_1_count",
+            "type": "u32"
+          },
+          {
+            "count": "unknown_1_count",
+            "name": "unknown_1",
+            "type": "u32"
+          },
+          {
+            "name": "snd1_cnt",
+            "type": "compact"
+          },
+          {
+            "count": "snd1_cnt",
+            "name": "snd1_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "snd2_cnt",
+            "type": "compact"
+          },
+          {
+            "count": "snd2_cnt",
+            "name": "snd2_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "snd3_cnt",
+            "type": "compact"
+          },
+          {
+            "count": "snd3_cnt",
+            "name": "snd3_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "rb_effect_cnt",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "rb_effect_1_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "rb_effect_fl_1",
+            "type": "f32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "rb_effect_2_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "rb_effect_fl_2",
+            "type": "f32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "rb_effect_3_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "rb_effect_fl_3",
+            "type": "f32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "rb_effect_4_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "rb_effect_fl_4",
+            "type": "f32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "value": 5
+                }
+              ]
+            ],
+            "name": "rb_effect_5_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "value": 5
+                }
+              ]
+            ],
+            "name": "rb_effect_fl_5",
+            "type": "f32"
+          },
+          {
+            "name": "quest_cnt",
+            "type": "compact"
+          },
+          {
+            "count": "quest_cnt",
+            "name": "quest",
+            "type": "u32"
+          },
+          {
+            "name": "quest_step_count",
+            "type": "compact"
+          },
+          {
+            "count": "quest_step_count",
+            "name": "quest_step",
+            "type": "i32"
+          },
+          {
+            "name": "attack_effect",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "unknown_2",
+            "type": "u32"
+          },
+          {
+            "name": "sound_radius",
+            "type": "f32"
+          },
+          {
+            "name": "sound_vol",
+            "type": "f32"
+          },
+          {
+            "name": "sound_random",
+            "type": "f32"
+          },
+          {
+            "name": "social",
+            "type": "u32"
+          },
+          {
+            "name": "hpshowable",
+            "type": "u32"
+          },
+          {
+            "name": "dialog_sound_count",
+            "type": "u32"
+          },
+          {
+            "count": "dialog_sound_count",
+            "name": "dialog_sound",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_3",
+            "type": "u32"
+          },
+          {
+            "name": "summon_sort",
+            "type": "u32"
+          },
+          {
+            "name": "summon_max_count",
+            "type": "u32"
+          },
+          {
+            "name": "summon_grade",
+            "type": "u32"
+          },
+          {
+            "name": "drawscale",
+            "type": "f32"
+          },
+          {
+            "name": "use_zoomincam",
+            "type": "f32"
+          },
+          {
+            "name": "npc_icon_name",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "sound_priority",
+            "type": "u32"
+          },
+          {
+            "name": "ground_high",
+            "type": "f32"
+          },
+          {
+            "name": "ground_low",
+            "type": "f32"
+          },
+          {
+            "name": "ground_high1",
+            "type": "f32"
+          },
+          {
+            "name": "ground_low1",
+            "type": "f32"
+          },
+          {
+            "name": "ground_high2",
+            "type": "f32"
+          },
+          {
+            "name": "ground_low2",
+            "type": "f32"
+          },
+          {
+            "name": "ground_high3",
+            "type": "f32"
+          },
+          {
+            "name": "ground_low3",
+            "type": "f32"
+          },
+          {
+            "name": "collision_radius",
+            "type": "f32"
+          },
+          {
+            "name": "collision_radius_2",
+            "type": "f32"
+          },
+          {
+            "name": "collision_height",
+            "type": "f32"
+          },
+          {
+            "name": "collision_height_2",
+            "type": "f32"
+          },
+          {
+            "name": "slot_lhand",
+            "type": "u32"
+          },
+          {
+            "name": "slot_rhand",
+            "type": "u32"
+          },
+          {
+            "name": "slot_chest",
+            "type": "u32"
+          },
+          {
+            "name": "org_hp",
+            "type": "u32"
+          },
+          {
+            "name": "org_mp",
+            "type": "u32"
+          },
+          {
+            "name": "npc_type",
+            "type": "i32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP5.5-L2KR-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "tag",
+            "type": "u16"
+          },
+          {
+            "name": "class_name",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "mesh_name",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "tex_1_cnt",
+            "type": "compact"
+          },
+          {
+            "count": "tex_1_cnt",
+            "name": "tex_1_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "tex_2_cnt",
+            "type": "u32"
+          },
+          {
+            "count": "tex_2_cnt",
+            "name": "tex_2_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "skill_cnt",
+            "type": "compact"
+          },
+          {
+            "count": "skill_cnt",
+            "name": "skill",
+            "type": "u16"
+          },
+          {
+            "name": "npc_speed",
+            "type": "f32"
+          },
+          {
+            "name": "snd_1_cnt",
+            "type": "compact"
+          },
+          {
+            "count": "snd_1_cnt",
+            "name": "snd_1_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "snd_2_cnt",
+            "type": "compact"
+          },
+          {
+            "count": "snd_2_cnt",
+            "name": "snd_2_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "snd_3_cnt",
+            "type": "compact"
+          },
+          {
+            "count": "snd_3_cnt",
+            "name": "snd_3_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "rb_effect_cnt",
+            "type": "i8"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "rb_effect_1_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "rb_effect_fl_1",
+            "type": "f32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "rb_effect_2_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "rb_effect_fl_2",
+            "type": "f32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "rb_effect_3_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "rb_effect_fl_3",
+            "type": "f32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "rb_effect_4_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "rb_effect_fl_4",
+            "type": "f32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "value": 5
+                }
+              ]
+            ],
+            "name": "rb_effect_5_sid",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "rb_effect_cnt",
+                  "value": 5
+                }
+              ]
+            ],
+            "name": "rb_effect_fl_5",
+            "type": "f32"
+          },
+          {
+            "name": "quest_cnt",
+            "type": "compact"
+          },
+          {
+            "count": "quest_cnt",
+            "name": "quest_1",
+            "type": "u8"
+          },
+          {
+            "count": "quest_cnt",
+            "name": "quest_2",
+            "type": "u8"
+          },
+          {
+            "count": "quest_cnt",
+            "name": "quest_3",
+            "type": "u8"
+          },
+          {
+            "name": "attack_effect",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "sound_radius",
+            "type": "u8"
+          },
+          {
+            "name": "sound_vol",
+            "type": "u8"
+          },
+          {
+            "name": "sound_random",
+            "type": "u8"
+          },
+          {
+            "name": "social",
+            "type": "i8"
+          },
+          {
+            "name": "hpshowable",
+            "type": "i8"
+          },
+          {
+            "name": "dialog_sound_count",
+            "type": "u32"
+          },
+          {
+            "count": "dialog_sound_count",
+            "name": "dialog_sound",
+            "type": "u32"
+          },
+          {
+            "name": "use_zoomincam",
+            "type": "i8"
+          },
+          {
+            "name": "summon_sort",
+            "type": "i8"
+          },
+          {
+            "name": "summon_max_count",
+            "type": "i8"
+          },
+          {
+            "name": "summon_grade",
+            "type": "i8"
+          },
+          {
+            "name": "drawscale",
+            "type": "f32"
+          },
+          {
+            "name": "sound_priority",
+            "type": "f32"
+          },
+          {
+            "name": "npc_icon_name",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "unknown_1",
+            "type": "i8"
+          },
+          {
+            "name": "ground_high",
+            "type": "u16"
+          },
+          {
+            "name": "ground_low",
+            "type": "u16"
+          },
+          {
+            "name": "collision_radius",
+            "type": "f32"
+          },
+          {
+            "name": "collision_radius_2",
+            "type": "f32"
+          },
+          {
+            "name": "collision_height",
+            "type": "f32"
+          },
+          {
+            "name": "collision_height_2",
+            "type": "f32"
+          },
+          {
+            "name": "slot_rhand",
+            "type": "u32"
+          },
+          {
+            "name": "slot_lhand",
+            "type": "u32"
+          },
+          {
+            "name": "slot_chest",
+            "type": "u32"
+          },
+          {
+            "name": "org_hp",
+            "type": "f64"
+          },
+          {
+            "name": "org_mp",
+            "type": "f64"
+          },
+          {
+            "name": "npc_type",
+            "type": "i16"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "clients": [
+      "GD2-L2JP-P447",
+      "EP4-L2RU-P109"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "level?",
+            "type": "u32"
+          },
+          {
+            "name": "var_of_level?",
+            "type": "u32"
+          },
+          {
+            "name": "effect1_desc",
+            "type": "string"
+          },
+          {
+            "name": "effect2_desc",
+            "type": "string"
+          },
+          {
+            "name": "effect3_desc?",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

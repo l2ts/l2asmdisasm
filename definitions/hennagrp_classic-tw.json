@@ -1,0 +1,37 @@
+[
+  {
+    "clients": [
+      "EP2.5-L2TW"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "dye_id",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "icon",
+            "type": "string"
+          },
+          {
+            "name": "symbol_description",
+            "type": "string"
+          },
+          {
+            "name": "symbol_add_name",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "clients": [
+      "EP5-L2RU-P140",
+      "EP5.5-L2KR-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "tag",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "type",
+            "type": "i32"
+          },
+          {
+            "name": "category",
+            "type": "u32"
+          },
+          {
+            "name": "cat2_cnt",
+            "type": "compact"
+          },
+          {
+            "count": "cat2_cnt",
+            "name": "c",
+            "type": "i32"
+          },
+          {
+            "name": "cmd",
+            "type": "string"
+          },
+          {
+            "name": "name1",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "icon",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "name2",
+            "type": "string"
+          },
+          {
+            "name": "unknown",
+            "type": "u32"
+          },
+          {
+            "name": "desc",
+            "type": "u32",
+            "format": "name-ref"
+          }
+        ]
+      }
+    ]
+  }
+]

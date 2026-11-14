@@ -1,0 +1,76 @@
+[
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "Item",
+            "type": "u32"
+          },
+          {
+            "name": "Location_x",
+            "type": "f32"
+          },
+          {
+            "name": "Location_y",
+            "type": "f32"
+          },
+          {
+            "name": "Location_z",
+            "type": "f32"
+          },
+          {
+            "name": "unknown_1",
+            "type": "u32"
+          },
+          {
+            "name": "CNT",
+            "type": "u8"
+          },
+          {
+            "count": "CNT",
+            "enabledBy": [
+              [
+                {
+                  "field": "CNT",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "CNT",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "CNT",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "CNT",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "unknown_2",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

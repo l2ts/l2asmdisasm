@@ -1,0 +1,4280 @@
+[
+  {
+    "clients": [
+      "GD3-L2KR",
+      "GD3.5-L2KR"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "cnt",
+            "type": "u32"
+          },
+          {
+            "name": "list",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "name": "unknown_1",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "name": "unknown_2",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_3",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "name": "unknown_4",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": "cnt",
+            "name": "Name",
+            "type": "utf16"
+          },
+          {
+            "name": "list",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "name": "unknown_5",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "name": "unknown_6",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_7",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "name": "unknown_8",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": "cnt",
+            "name": "Name2",
+            "type": "utf16"
+          },
+          {
+            "name": "list",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "name": "unknown_9",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "name": "unknown_10",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_11",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "name": "unknown_12",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": "cnt",
+            "name": "Name3",
+            "type": "utf16"
+          },
+          {
+            "name": "list",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "name": "unknown_13",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "name": "unknown_14",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_15",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "name": "unknown_16",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": "cnt",
+            "name": "Name4",
+            "type": "utf16"
+          },
+          {
+            "name": "list",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "name": "unknown_17",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "name": "unknown_18",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_19",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "name": "unknown_20",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": "cnt",
+            "name": "Name5",
+            "type": "utf16"
+          }
+        ],
+        "recordCount": 16
+      }
+    ]
+  },
+  {
+    "clients": [
+      "GD3-L2NA-P531",
+      "GD3-L2NA-P558",
+      "GD3-L2RU-P531",
+      "GD3-L2RU-P558"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "cnt",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "list",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_1",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_2",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_3",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_4",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": "cnt",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "Name",
+            "type": "utf16"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "list",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_5",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_6",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_7",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_8",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": "cnt",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "Name2",
+            "type": "utf16"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "list",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_9",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_10",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_11",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_12",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": "cnt",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "Name3",
+            "type": "utf16"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "list",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_13",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_14",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_15",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_16",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": "cnt",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "Name4",
+            "type": "utf16"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "list",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_17",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_18",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_19",
+            "type": "u32"
+          },
+          {
+            "count": 2,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "unknown_20",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": "cnt",
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": 1,
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 8,
+                  "value": 8
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": 16,
+                  "value": 16
+                }
+              ]
+            ],
+            "name": "Name5",
+            "type": "utf16"
+          }
+        ],
+        "recordCount": 17
+      }
+    ]
+  },
+  {
+    "clients": [
+      "GD3.5-L2NA-P575",
+      "EP2.5-L2KR-P43"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "cnt",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "list_A",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id_A",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_1",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_2",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_3",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id_A",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "Name",
+            "type": "utf16"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "list_B",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id_B",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_4",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_5",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_6",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "Name2",
+            "type": "utf16"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "list_C",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id_C",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_7",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_8",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_9",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id_C",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "Name3",
+            "type": "utf16"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "list_D",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_10",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_11",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_12",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id_D",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "Name4",
+            "type": "utf16"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "list_E",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "id_E",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "unknown_13",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "unknown_14",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "unknown_15",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "id_E",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "Name5",
+            "type": "utf16"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "list_F",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "id_F",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "unknown_16",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "unknown_17",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "unknown_18",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "id_F",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "Name6",
+            "type": "utf16"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "list_F",
+                  "value": 15
+                }
+              ],
+              [
+                {
+                  "field": "list_F",
+                  "value": 16
+                }
+              ],
+              [
+                {
+                  "field": "list_F",
+                  "value": 17
+                }
+              ]
+            ],
+            "name": "unknown_19",
+            "type": "i32"
+          }
+        ],
+        "recordCount": 17
+      }
+    ]
+  },
+  {
+    "clients": [
+      "GD3.5-L2TW-P580"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "cnt",
+            "type": "u32"
+          },
+          {
+            "name": "list",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 3,
+            "name": "unknown_1",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": "cnt",
+            "name": "Name",
+            "type": "utf16"
+          },
+          {
+            "name": "list",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 3,
+            "name": "unknown_2",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": "cnt",
+            "name": "Name2",
+            "type": "utf16"
+          },
+          {
+            "name": "list",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 3,
+            "name": "unknown_3",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": "cnt",
+            "name": "Name3",
+            "type": "utf16"
+          },
+          {
+            "name": "list",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 3,
+            "name": "unknown_4",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": "cnt",
+            "name": "Name4",
+            "type": "utf16"
+          },
+          {
+            "name": "list",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 3,
+            "name": "unknown_5",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": "cnt",
+            "name": "Name5",
+            "type": "utf16"
+          }
+        ],
+        "recordCount": 16
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP1-L2NA-P603",
+      "EP1-L2NA-P606",
+      "EP1-L2RU-P606",
+      "EP2-L2KR",
+      "EP2-L2NA-P24",
+      "EP2-L2RU-P24",
+      "EP2.5-L2JP-P28",
+      "EP2.5-L2NA-P28",
+      "EP2.5-L2RU-P28",
+      "EP2.5-L2TW"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "cnt",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "list_A",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id_A",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_1",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_2",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_3",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id_A",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "Name",
+            "type": "utf16"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "list_B",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id_B",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_4",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_5",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_6",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "Name2",
+            "type": "utf16"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "list_C",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id_C",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_7",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_8",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_9",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id_C",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "Name3",
+            "type": "utf16"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "list_D",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_10",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_11",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_12",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id_D",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "Name4",
+            "type": "utf16"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ]
+            ],
+            "name": "list_E",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ]
+            ],
+            "name": "id_E",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ]
+            ],
+            "name": "unknown_13",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ]
+            ],
+            "name": "unknown_14",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ]
+            ],
+            "name": "unknown_15",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ]
+            ],
+            "name": "id_E",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ]
+            ],
+            "name": "Name5",
+            "type": "utf16"
+          }
+        ],
+        "recordCount": 19
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2NA-P109",
+      "EP4-L2NA-P110",
+      "EP4-L2RU-P109",
+      "EP5-L2NA-P140",
+      "EP5-L2NA-P152",
+      "EP5-L2RU-P140",
+      "EP5-L2RU-P152",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2NA-P196",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "cnt",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "list_A",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id_A",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_1",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_2",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_3",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id_A",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "Name",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "list_B",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id_B",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_4",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_5",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_6",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "Name2",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "list_C",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id_C",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_7",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_8",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_9",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id_C",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "Name3",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "list_D",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_10",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_11",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "unknown_12",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "id_D",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ]
+            ],
+            "name": "Name4",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "list_E",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "id_E",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "unknown_13",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "unknown_14",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "unknown_15",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "id_E",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "Name5",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "list_F",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "id_F",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "unknown_16",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "unknown_17",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "unknown_18",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "id_F",
+            "type": "u32"
+          },
+          {
+            "count": 5,
+            "enabledBy": [
+              [
+                {
+                  "field": "cnt",
+                  "value": 6
+                }
+              ]
+            ],
+            "name": "Name6",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "list_F",
+                  "value": 15
+                }
+              ],
+              [
+                {
+                  "field": "list_F",
+                  "value": 16
+                }
+              ],
+              [
+                {
+                  "field": "list_F",
+                  "value": 17
+                }
+              ]
+            ],
+            "name": "unknown_19",
+            "type": "i32"
+          }
+        ],
+        "recordCount": 17
+      }
+    ]
+  }
+]

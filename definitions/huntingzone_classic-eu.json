@@ -1,0 +1,74 @@
+[
+  {
+    "clients": [
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "type",
+            "type": "u32"
+          },
+          {
+            "name": "rc_level_min",
+            "type": "u32"
+          },
+          {
+            "name": "rc_level_max",
+            "type": "u32"
+          },
+          {
+            "name": "loc_x",
+            "type": "f32"
+          },
+          {
+            "name": "loc_y",
+            "type": "f32"
+          },
+          {
+            "name": "loc_z",
+            "type": "f32"
+          },
+          {
+            "name": "desc",
+            "type": "string"
+          },
+          {
+            "name": "search_zoneid",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "regionid",
+            "type": "i16"
+          },
+          {
+            "name": "npc_id",
+            "type": "i32"
+          },
+          {
+            "name": "quest_id_count",
+            "type": "compact"
+          },
+          {
+            "count": "quest_id_count",
+            "name": "quest_id",
+            "type": "i16"
+          },
+          {
+            "name": "instantzone_id",
+            "type": "i32"
+          }
+        ]
+      }
+    ]
+  }
+]

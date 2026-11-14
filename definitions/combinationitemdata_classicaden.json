@@ -1,0 +1,53 @@
+[
+  {
+    "clients": [
+      "EP5.5-L2NA-P196"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "slotone",
+            "type": "u32"
+          },
+          {
+            "name": "slottwo",
+            "type": "u32"
+          },
+          {
+            "name": "resultitem",
+            "type": "compact"
+          },
+          {
+            "count": "resultitem",
+            "fields": [
+              {
+                "name": "itemid",
+                "type": "u32"
+              },
+              {
+                "name": "count",
+                "type": "u32"
+              }
+            ],
+            "name": "resultitem",
+            "type": "group"
+          },
+          {
+            "name": "result_effecttype",
+            "type": "i8"
+          },
+          {
+            "name": "applycountry",
+            "type": "compact"
+          },
+          {
+            "count": "applycountry",
+            "name": "id",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "clients": [
+      "EP2.5-L2TW"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "level",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_1",
+            "type": "u32"
+          },
+          {
+            "name": "unknown_2",
+            "type": "i32"
+          },
+          {
+            "name": "skill_name",
+            "type": "string"
+          },
+          {
+            "name": "skill_description1",
+            "type": "string"
+          },
+          {
+            "name": "skill_description2",
+            "type": "string"
+          },
+          {
+            "name": "skill_enhance1",
+            "type": "string"
+          },
+          {
+            "name": "skill_enhance2",
+            "type": "string"
+          },
+          {
+            "name": "skill_enhance3",
+            "type": "string"
+          },
+          {
+            "name": "skill_enhance4",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

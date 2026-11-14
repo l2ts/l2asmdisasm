@@ -1,0 +1,714 @@
+[
+  {
+    "clients": [
+      "EP1-L2NA-P603",
+      "EP2-L2KR",
+      "EP2-L2NA-P24",
+      "EP2-L2RU-P24",
+      "EP2.5-L2JP-P28",
+      "EP2.5-L2KR-P43",
+      "EP2.5-L2NA-P28",
+      "EP2.5-L2RU-P28",
+      "EP2.5-L2TW"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "skill_id",
+            "type": "u32"
+          },
+          {
+            "name": "skill_level",
+            "type": "u32"
+          },
+          {
+            "name": "spelleffect_sound_1",
+            "type": "utf16"
+          },
+          {
+            "name": "shoteffect_sound_1",
+            "type": "utf16"
+          },
+          {
+            "name": "expeffect_sound_1",
+            "type": "utf16"
+          },
+          {
+            "name": "spelleffect_sound_vol_1",
+            "type": "f32"
+          },
+          {
+            "name": "spelleffect_sound_rad_1",
+            "type": "f32"
+          },
+          {
+            "name": "spelleffect_sound_unk_1",
+            "type": "f32"
+          },
+          {
+            "name": "shoteffect_sound_vol_1",
+            "type": "f32"
+          },
+          {
+            "name": "shoteffect_sound_rad_1",
+            "type": "f32"
+          },
+          {
+            "name": "shoteffect_sound_unk_1",
+            "type": "f32"
+          },
+          {
+            "name": "expeffect_sound_vol_1",
+            "type": "f32"
+          },
+          {
+            "name": "expeffect_sound_rad_1",
+            "type": "f32"
+          },
+          {
+            "name": "expeffect_sound_unk_1",
+            "type": "f32"
+          },
+          {
+            "name": "spelleffect_sound_2",
+            "type": "utf16"
+          },
+          {
+            "name": "shoteffect_sound_2",
+            "type": "utf16"
+          },
+          {
+            "name": "expeffect_sound_2",
+            "type": "utf16"
+          },
+          {
+            "name": "spelleffect_sound_vol_2",
+            "type": "f32"
+          },
+          {
+            "name": "spelleffect_sound_rad_2",
+            "type": "f32"
+          },
+          {
+            "name": "spelleffect_sound_unk_2",
+            "type": "f32"
+          },
+          {
+            "name": "shoteffect_sound_vol_2",
+            "type": "f32"
+          },
+          {
+            "name": "shoteffect_sound_rad_2",
+            "type": "f32"
+          },
+          {
+            "name": "shoteffect_sound_unk_2",
+            "type": "f32"
+          },
+          {
+            "name": "expeffect_sound_vol_2",
+            "type": "f32"
+          },
+          {
+            "name": "expeffect_sound_rad_2",
+            "type": "f32"
+          },
+          {
+            "name": "expeffect_sound_unk_2",
+            "type": "f32"
+          },
+          {
+            "name": "spelleffect_sound_3",
+            "type": "utf16"
+          },
+          {
+            "name": "shoteffect_sound_3",
+            "type": "utf16"
+          },
+          {
+            "name": "expeffect_sound_3",
+            "type": "utf16"
+          },
+          {
+            "name": "spelleffect_sound_vol_3",
+            "type": "f32"
+          },
+          {
+            "name": "spelleffect_sound_rad_3",
+            "type": "f32"
+          },
+          {
+            "name": "spelleffect_sound_unk_3",
+            "type": "f32"
+          },
+          {
+            "name": "shoteffect_sound_vol_3",
+            "type": "f32"
+          },
+          {
+            "name": "shoteffect_sound_rad_3",
+            "type": "f32"
+          },
+          {
+            "name": "shoteffect_sound_unk_3",
+            "type": "f32"
+          },
+          {
+            "name": "expeffect_sound_vol_3",
+            "type": "f32"
+          },
+          {
+            "name": "expeffect_sound_rad_3",
+            "type": "f32"
+          },
+          {
+            "name": "expeffect_sound_unk_3",
+            "type": "f32"
+          },
+          {
+            "name": "mfighter_cast",
+            "type": "utf16"
+          },
+          {
+            "name": "ffighter_cast",
+            "type": "utf16"
+          },
+          {
+            "name": "mdarkelf_cast",
+            "type": "utf16"
+          },
+          {
+            "name": "fdarkelf_cast",
+            "type": "utf16"
+          },
+          {
+            "name": "mdwarf_cast",
+            "type": "utf16"
+          },
+          {
+            "name": "fdwarf_cast",
+            "type": "utf16"
+          },
+          {
+            "name": "melf_cast",
+            "type": "utf16"
+          },
+          {
+            "name": "felf_cast",
+            "type": "utf16"
+          },
+          {
+            "name": "mmagic_cast",
+            "type": "utf16"
+          },
+          {
+            "name": "fmagic_cast",
+            "type": "utf16"
+          },
+          {
+            "name": "morc_cast",
+            "type": "utf16"
+          },
+          {
+            "name": "forc_cast",
+            "type": "utf16"
+          },
+          {
+            "name": "mshaman_cast",
+            "type": "utf16"
+          },
+          {
+            "name": "fshaman_cast",
+            "type": "utf16"
+          },
+          {
+            "name": "mkamael_cast",
+            "type": "utf16"
+          },
+          {
+            "name": "fkamael_cast",
+            "type": "utf16"
+          },
+          {
+            "name": "merathia_cast",
+            "type": "utf16"
+          },
+          {
+            "name": "ferathia_cast",
+            "type": "utf16"
+          },
+          {
+            "name": "mfighter_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "ffighter_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "mdarkelf_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "fdarkelf_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "mdwarf_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "fdwarf_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "melf_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "felf_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "mmagic_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "fmagic_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "morc_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "forc_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "mshaman_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "fshaman_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "mkamael_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "fkamael_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "mextra_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "fextra_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "merathia_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "ferathia_magic",
+            "type": "utf16"
+          },
+          {
+            "name": "sound_vol",
+            "type": "f32"
+          },
+          {
+            "name": "sound_rad",
+            "type": "f32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2NA-P109",
+      "EP4-L2NA-P110",
+      "EP4-L2RU-P109",
+      "EP5-L2NA-P140",
+      "EP5-L2NA-P152",
+      "EP5-L2RU-P140",
+      "EP5-L2RU-P152",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2NA-P196",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "skill_id",
+            "type": "u32"
+          },
+          {
+            "name": "skill_level",
+            "type": "u32"
+          },
+          {
+            "name": "spelleffect_sound_1",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "shoteffect_sound_1",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "expeffect_sound_1",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "spelleffect_sound_vol_1",
+            "type": "f32"
+          },
+          {
+            "name": "spelleffect_sound_rad_1",
+            "type": "f32"
+          },
+          {
+            "name": "spelleffect_sound_delay_1",
+            "type": "f32"
+          },
+          {
+            "name": "shoteffect_sound_vol_1",
+            "type": "f32"
+          },
+          {
+            "name": "shoteffect_sound_rad_1",
+            "type": "f32"
+          },
+          {
+            "name": "shoteffect_sound_delay_1",
+            "type": "f32"
+          },
+          {
+            "name": "expeffect_sound_vol_1",
+            "type": "f32"
+          },
+          {
+            "name": "expeffect_sound_rad_1",
+            "type": "f32"
+          },
+          {
+            "name": "expeffect_sound_delay_1",
+            "type": "f32"
+          },
+          {
+            "name": "spelleffect_sound_2",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "shoteffect_sound_2",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "expeffect_sound_2",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "spelleffect_sound_vol_2",
+            "type": "f32"
+          },
+          {
+            "name": "spelleffect_sound_rad_2",
+            "type": "f32"
+          },
+          {
+            "name": "spelleffect_sound_delay_2",
+            "type": "f32"
+          },
+          {
+            "name": "shoteffect_sound_vol_2",
+            "type": "f32"
+          },
+          {
+            "name": "shoteffect_sound_rad_2",
+            "type": "f32"
+          },
+          {
+            "name": "shoteffect_sound_delay_2",
+            "type": "f32"
+          },
+          {
+            "name": "expeffect_sound_vol_2",
+            "type": "f32"
+          },
+          {
+            "name": "expeffect_sound_rad_2",
+            "type": "f32"
+          },
+          {
+            "name": "expeffect_sound_delay_2",
+            "type": "f32"
+          },
+          {
+            "name": "spelleffect_sound_3",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "shoteffect_sound_3",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "expeffect_sound_3",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "spelleffect_sound_vol_3",
+            "type": "f32"
+          },
+          {
+            "name": "spelleffect_sound_rad_3",
+            "type": "f32"
+          },
+          {
+            "name": "spelleffect_sound_delay_3",
+            "type": "f32"
+          },
+          {
+            "name": "shoteffect_sound_vol_3",
+            "type": "f32"
+          },
+          {
+            "name": "shoteffect_sound_rad_3",
+            "type": "f32"
+          },
+          {
+            "name": "shoteffect_sound_delay_3",
+            "type": "f32"
+          },
+          {
+            "name": "expeffect_sound_vol_3",
+            "type": "f32"
+          },
+          {
+            "name": "expeffect_sound_rad_3",
+            "type": "f32"
+          },
+          {
+            "name": "expeffect_sound_delay_3",
+            "type": "f32"
+          },
+          {
+            "name": "mfighter_cast",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "ffighter_cast",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "mdarkelf_cast",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "fdarkelf_cast",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "mdwarf_cast",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "fdwarf_cast",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "melf_cast",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "felf_cast",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "mmagic_cast",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "fmagic_cast",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "morc_cast",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "forc_cast",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "mshaman_cast",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "fshaman_cast",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "mkamael_cast",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "fkamael_cast",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "merathia_cast",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "ferathia_cast",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "mfighter_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "ffighter_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "mdarkelf_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "fdarkelf_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "mdwarf_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "fdwarf_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "melf_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "felf_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "mmagic_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "fmagic_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "morc_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "forc_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "mshaman_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "fshaman_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "mkamael_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "fkamael_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "mextra_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "fextra_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "merathia_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "ferathia_magic",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "sound_vol",
+            "type": "f32"
+          },
+          {
+            "name": "sound_rad",
+            "type": "f32"
+          }
+        ]
+      }
+    ]
+  }
+]

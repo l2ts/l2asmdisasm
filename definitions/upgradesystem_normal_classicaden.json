@@ -1,0 +1,146 @@
+[
+  {
+    "clients": [
+      "EP5.5-L2NA-P196"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "upgrade_id",
+            "type": "u32"
+          },
+          {
+            "name": "type",
+            "type": "u32"
+          },
+          {
+            "name": "upgrade_item_id",
+            "type": "u32"
+          },
+          {
+            "name": "upgrade_item_enchant",
+            "type": "u32"
+          },
+          {
+            "name": "material_items",
+            "type": "compact"
+          },
+          {
+            "count": "material_items",
+            "fields": [
+              {
+                "name": "material_itemid",
+                "type": "u32"
+              },
+              {
+                "name": "material_itemcount",
+                "type": "u32"
+              },
+              {
+                "name": "material_itemench",
+                "type": "u32"
+              }
+            ],
+            "name": "material_items",
+            "type": "group"
+          },
+          {
+            "name": "success_result_items",
+            "type": "compact"
+          },
+          {
+            "count": "success_result_items",
+            "fields": [
+              {
+                "name": "success_itemid",
+                "type": "u32"
+              },
+              {
+                "name": "success_itemcount",
+                "type": "u32"
+              },
+              {
+                "name": "success_itemench",
+                "type": "u32"
+              }
+            ],
+            "name": "success_result_items",
+            "type": "group"
+          },
+          {
+            "name": "fail_result_items",
+            "type": "compact"
+          },
+          {
+            "count": "fail_result_items",
+            "fields": [
+              {
+                "name": "fail_itemid",
+                "type": "u32"
+              },
+              {
+                "name": "fail_itemcount",
+                "type": "u32"
+              },
+              {
+                "name": "fail_itemench",
+                "type": "u32"
+              }
+            ],
+            "name": "fail_result_items",
+            "type": "group"
+          },
+          {
+            "name": "bonus_items",
+            "type": "compact"
+          },
+          {
+            "count": "bonus_items",
+            "fields": [
+              {
+                "name": "bonus_itemid",
+                "type": "u32"
+              },
+              {
+                "name": "bonus_itemcount",
+                "type": "u32"
+              },
+              {
+                "name": "bonus_itemench",
+                "type": "u32"
+              }
+            ],
+            "name": "bonus_items",
+            "type": "group"
+          },
+          {
+            "name": "commission",
+            "type": "i64"
+          },
+          {
+            "name": "probability_success",
+            "type": "u32"
+          },
+          {
+            "name": "probability_fail",
+            "type": "u32"
+          },
+          {
+            "name": "probability_bonus",
+            "type": "u32"
+          },
+          {
+            "name": "applycountry",
+            "type": "compact"
+          },
+          {
+            "count": "applycountry",
+            "name": "id",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

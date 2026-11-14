@@ -1,0 +1,31 @@
+[
+  {
+    "clients": [
+      "GD3-L2TW-P528",
+      "GD3-L2TW-P569",
+      "GD3.5-L2TW-P575"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "itemID",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "utf16"
+          },
+          {
+            "name": "desc",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "clients": [
+      "EP2.5-L2TW"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "Race",
+            "type": "u32"
+          },
+          {
+            "name": "STR",
+            "type": "u32"
+          },
+          {
+            "name": "DEX",
+            "type": "u32"
+          },
+          {
+            "name": "CON",
+            "type": "u32"
+          },
+          {
+            "name": "INTE",
+            "type": "u32"
+          },
+          {
+            "name": "WIT",
+            "type": "u32"
+          },
+          {
+            "name": "MEN",
+            "type": "u32"
+          },
+          {
+            "name": "LUC",
+            "type": "u32"
+          },
+          {
+            "name": "CHA",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,109 @@
+[
+  {
+    "clients": [
+      "EP4-L2RU-P109"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "faction_id",
+            "type": "u32"
+          },
+          {
+            "name": "faction_name",
+            "type": "string"
+          },
+          {
+            "name": "emblem_texture",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "emblem_big_texture",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "faction_desc",
+            "type": "string"
+          },
+          {
+            "name": "faction_npc",
+            "type": "compact"
+          },
+          {
+            "name": "param_faction_npc",
+            "type": "u32",
+            "count": "faction_npc"
+          },
+          {
+            "name": "faction_area",
+            "type": "compact"
+          },
+          {
+            "name": "param_faction_area",
+            "type": "u16",
+            "count": "faction_area"
+          },
+          {
+            "name": "regionid",
+            "type": "u16"
+          },
+          {
+            "name": "monsterbook_use",
+            "type": "u16"
+          },
+          {
+            "name": "level_count",
+            "type": "u32"
+          },
+          {
+            "name": "level_count",
+            "type": "group",
+            "count": "level_count",
+            "fields": [
+              {
+                "name": "faction_level",
+                "type": "u16"
+              },
+              {
+                "name": "level_icon",
+                "type": "u32",
+                "format": "name-ref"
+              },
+              {
+                "name": "level_quest",
+                "type": "compact"
+              },
+              {
+                "name": "param_level_quest",
+                "type": "u32",
+                "count": "level_quest"
+              },
+              {
+                "name": "faction_name",
+                "type": "group",
+                "count": 5,
+                "fields": [
+                  {
+                    "name": "reward_list",
+                    "type": "string"
+                  },
+                  {
+                    "name": "reward_desc",
+                    "type": "string"
+                  },
+                  {
+                    "name": "reward_group",
+                    "type": "u32"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,882 @@
+[
+  {
+    "clients": [
+      "EP1-L2NA-P603",
+      "EP1-L2NA-P606",
+      "EP1-L2RU-P606",
+      "EP2-L2NA-P24",
+      "EP2-L2RU-P24",
+      "EP2.5-L2JP-P28",
+      "EP2.5-L2KR-P43",
+      "EP2.5-L2NA-P28",
+      "EP2.5-L2RU-P28",
+      "EP2.5-L2TW",
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2NA-P109",
+      "EP4-L2NA-P110",
+      "EP4-L2RU-P109",
+      "EP5-L2NA-P140",
+      "EP5-L2NA-P152",
+      "EP5-L2RU-P140",
+      "EP5-L2RU-P152",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2NA-P196",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "recipe_id",
+            "type": "u32"
+          },
+          {
+            "name": "level",
+            "type": "u32"
+          },
+          {
+            "name": "product_id",
+            "type": "u32"
+          },
+          {
+            "name": "product_num",
+            "type": "u32"
+          },
+          {
+            "name": "is_showtree",
+            "type": "u32"
+          },
+          {
+            "name": "is_multiple_product",
+            "type": "u32"
+          },
+          {
+            "name": "mp_consume",
+            "type": "u32"
+          },
+          {
+            "name": "success_rate",
+            "type": "u32"
+          },
+          {
+            "name": "mat_cnt",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_1",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_1",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "recipe_id_1",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_2",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_2",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "recipe_id_2",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_3",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_3",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "recipe_id_3",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_4",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_4",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "recipe_id_4",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_5",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_5",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "recipe_id_5",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_6",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_6",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "recipe_id_6",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 7
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_7",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 7
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_7",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 7
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "recipe_id_7",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "item_8",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "count_8",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "recipe_id_8",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 9
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 11
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "item_9",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 9
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 11
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "count_9",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 9
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 11
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "recipe_id_9",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 11
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "item_10",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 11
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "count_10",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 11
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "recipe_id_10",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 11
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "item_11",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 11
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "count_11",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 11
+                }
+              ],
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "recipe_id_11",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "item_12",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "count_12",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "mat_cnt",
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "recipe_id_12",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

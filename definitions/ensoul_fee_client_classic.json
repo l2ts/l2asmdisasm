@@ -1,0 +1,178 @@
+[
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2NA-P109",
+      "EP4-L2NA-P110",
+      "EP4-L2RU-P109",
+      "EP5-L2NA-P140",
+      "EP5-L2NA-P152",
+      "EP5-L2RU-P140",
+      "EP5-L2RU-P152",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2NA-P196",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "i32"
+          },
+          {
+            "name": "dat1",
+            "type": "group",
+            "fields": [
+              {
+                "name": "count",
+                "type": "i32"
+              },
+              {
+                "name": "entries",
+                "type": "group",
+                "count": "count",
+                "fields": [
+                  {
+                    "name": "id",
+                    "type": "i32"
+                  },
+                  {
+                    "name": "count",
+                    "type": "i32"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "dat2",
+            "type": "group",
+            "fields": [
+              {
+                "name": "count",
+                "type": "i32"
+              },
+              {
+                "name": "entries",
+                "type": "group",
+                "count": "count",
+                "fields": [
+                  {
+                    "name": "id",
+                    "type": "i32"
+                  },
+                  {
+                    "name": "count",
+                    "type": "i32"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "dat3",
+            "type": "group",
+            "fields": [
+              {
+                "name": "count",
+                "type": "i32"
+              },
+              {
+                "name": "entries",
+                "type": "group",
+                "count": "count",
+                "fields": [
+                  {
+                    "name": "id",
+                    "type": "i32"
+                  },
+                  {
+                    "name": "count",
+                    "type": "i32"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "dat4",
+            "type": "group",
+            "fields": [
+              {
+                "name": "count",
+                "type": "i32"
+              },
+              {
+                "name": "entries",
+                "type": "group",
+                "count": "count",
+                "fields": [
+                  {
+                    "name": "id",
+                    "type": "i32"
+                  },
+                  {
+                    "name": "count",
+                    "type": "i32"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "dat5",
+            "type": "group",
+            "fields": [
+              {
+                "name": "count",
+                "type": "i32"
+              },
+              {
+                "name": "entries",
+                "type": "group",
+                "count": "count",
+                "fields": [
+                  {
+                    "name": "id",
+                    "type": "i32"
+                  },
+                  {
+                    "name": "count",
+                    "type": "i32"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "dat6",
+            "type": "group",
+            "fields": [
+              {
+                "name": "count",
+                "type": "i32"
+              },
+              {
+                "name": "entries",
+                "type": "group",
+                "count": "count",
+                "fields": [
+                  {
+                    "name": "id",
+                    "type": "i32"
+                  },
+                  {
+                    "name": "count",
+                    "type": "i32"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

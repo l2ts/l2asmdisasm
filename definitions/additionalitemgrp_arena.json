@@ -1,0 +1,55 @@
+[
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "has_ani",
+            "type": "i8"
+          },
+          {
+            "name": "include_item",
+            "type": "compact"
+          },
+          {
+            "count": "include_item",
+            "name": "param_include_item",
+            "type": "u32"
+          },
+          {
+            "name": "max_energy",
+            "type": "u32"
+          },
+          {
+            "name": "lookchange",
+            "type": "u32"
+          },
+          {
+            "name": "cloakhide",
+            "type": "i8"
+          },
+          {
+            "name": "cloakmeshtype",
+            "type": "i8"
+          },
+          {
+            "name": "armor_hide",
+            "type": "i8"
+          }
+        ]
+      }
+    ]
+  }
+]

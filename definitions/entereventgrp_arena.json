@@ -1,0 +1,53 @@
+[
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "sound_name",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "sound_vol",
+            "type": "f32"
+          },
+          {
+            "name": "sound_rad",
+            "type": "f32"
+          },
+          {
+            "name": "isrise",
+            "type": "u32"
+          },
+          {
+            "name": "spawn_type",
+            "type": "u32"
+          },
+          {
+            "name": "effect_name",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "anim_name",
+            "type": "u32",
+            "format": "name-ref"
+          }
+        ]
+      }
+    ]
+  }
+]

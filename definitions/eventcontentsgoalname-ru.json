@@ -1,0 +1,84 @@
+[
+  {
+    "clients": [
+      "GD3-L2RU-P531",
+      "GD3-L2RU-P558",
+      "EP1-L2RU-P606",
+      "EP2-L2RU-P24",
+      "EP2.5-L2RU-P28",
+      "EP3-L2RU-P64",
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5-L2RU-P152",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "u32"
+          },
+          {
+            "name": "Name",
+            "type": "string"
+          },
+          {
+            "name": "Tooltip",
+            "type": "string"
+          },
+          {
+            "name": "Goal_Count",
+            "type": "i16"
+          },
+          {
+            "name": "unknown",
+            "type": "u32"
+          },
+          {
+            "name": "GoalDescription",
+            "type": "u32"
+          },
+          {
+            "name": "GoalDescription",
+            "type": "group",
+            "count": "GoalDescription",
+            "fields": [
+              {
+                "name": "param_Goal_ID",
+                "type": "u32"
+              },
+              {
+                "name": "param_Goal_Desc",
+                "type": "string"
+              }
+            ]
+          },
+          {
+            "name": "map",
+            "type": "u32"
+          },
+          {
+            "name": "map",
+            "type": "group",
+            "count": "map",
+            "fields": [
+              {
+                "name": "param_map1",
+                "type": "u32"
+              },
+              {
+                "name": "param_map2",
+                "type": "u32"
+              },
+              {
+                "name": "param_map3",
+                "type": "u32"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

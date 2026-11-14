@@ -1,0 +1,91 @@
+[
+  {
+    "clients": [
+      "GD1.5-L2RU-P410",
+      "GD1.5-L2TW-P410",
+      "GD1.5-L2TW-P411",
+      "GD2-L2TW-P447",
+      "GD2-L2TW-P448",
+      "GD2-L2TW-P449",
+      "GD2.5-L2TW-P479",
+      "GD2.5-L2TW-P488",
+      "GD3-L2TW-P528",
+      "GD3-L2TW-P569",
+      "GD3.5-L2TW-P575",
+      "EP2.5-L2TW"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 3,
+            "name": "unknown_1",
+            "type": "i32"
+          },
+          {
+            "name": "desc",
+            "type": "string"
+          },
+          {
+            "name": "desc2",
+            "type": "string"
+          },
+          {
+            "count": 2,
+            "name": "unknown_2",
+            "type": "u32"
+          },
+          {
+            "name": "cnt0",
+            "type": "u32"
+          },
+          {
+            "count": "cnt0",
+            "name": "unknown_3",
+            "type": "u32"
+          }
+        ]
+      },
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 3,
+            "name": "unknown_1",
+            "type": "i32"
+          },
+          {
+            "name": "desc",
+            "type": "string"
+          },
+          {
+            "name": "desc2",
+            "type": "string"
+          },
+          {
+            "count": 2,
+            "name": "unknown_2",
+            "type": "u32"
+          },
+          {
+            "name": "cnt0",
+            "type": "u32"
+          },
+          {
+            "count": "cnt0",
+            "name": "unknown_3",
+            "type": "u32"
+          }
+        ],
+        "recordCount": "eof"
+      }
+    ]
+  }
+]

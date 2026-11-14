@@ -1,0 +1,60 @@
+[
+  {
+    "clients": [
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "nbr",
+            "type": "u32"
+          },
+          {
+            "name": "tag",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "castle_name",
+            "type": "string"
+          },
+          {
+            "name": "location",
+            "type": "string"
+          },
+          {
+            "name": "desc",
+            "type": "string"
+          },
+          {
+            "name": "extra1_sid",
+            "type": "i32",
+            "format": "name-ref"
+          },
+          {
+            "name": "extra2_sid",
+            "type": "i32",
+            "format": "name-ref"
+          },
+          {
+            "name": "extra3_sid",
+            "type": "i32",
+            "format": "name-ref"
+          },
+          {
+            "name": "extra4",
+            "type": "string"
+          },
+          {
+            "name": "region",
+            "type": "i16"
+          }
+        ]
+      }
+    ]
+  }
+]

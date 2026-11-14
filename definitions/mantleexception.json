@@ -1,0 +1,1227 @@
+[
+  {
+    "clients": [
+      "CT2.6-L2NA-P267",
+      "CT2.6-L2RU-P253",
+      "CT2.6-L2RU-P268",
+      "GD1-L2CN",
+      "GD1-L2CN-CBT2.1",
+      "GD1-L2CN-CBT2.4",
+      "GD1-L2CN-TX2.4",
+      "GD1-L2KR",
+      "GD1-L2KR-P389",
+      "GD1-L2NA-P414",
+      "GD1-L2RU-P404",
+      "GD1.5-L2NA-P410",
+      "GD1.5-L2NA-P411",
+      "GD1.5-L2RU-P410",
+      "GD1.5-L2TW-P410",
+      "GD1.5-L2TW-P411",
+      "GD2-L2JP-P447",
+      "GD2-L2NA-P448",
+      "GD2-L2NA-P449",
+      "GD2-L2TW-P447",
+      "GD2-L2TW-P448",
+      "GD2-L2TW-P449",
+      "GD2.5-L2KR-P516",
+      "GD2.5-L2NA-P479",
+      "GD2.5-L2TW-P479",
+      "GD2.5-L2TW-P488",
+      "GD3-L2KR",
+      "GD3-L2NA-P531",
+      "GD3-L2NA-P558",
+      "GD3-L2RU-P531",
+      "GD3-L2RU-P558",
+      "GD3-L2TW-P528",
+      "GD3-L2TW-P569",
+      "GD3.5-L2KR",
+      "GD3.5-L2NA-P575",
+      "GD3.5-L2TW-P575",
+      "GD3.5-L2TW-P580",
+      "EP1-L2NA-P603",
+      "EP1-L2NA-P606",
+      "EP1-L2RU-P606",
+      "EP2-L2KR",
+      "EP2-L2NA-P24",
+      "EP2-L2RU-P24",
+      "EP2.5-L2JP-P28",
+      "EP2.5-L2KR-P43",
+      "EP2.5-L2NA-P28",
+      "EP2.5-L2RU-P28",
+      "EP2.5-L2TW"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "txt_cnt",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rcid_1",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rctex_1",
+            "type": "string"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rcid_2",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rctex_2",
+            "type": "string"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rcid_3",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rctex_3",
+            "type": "string"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rcid_4",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rctex_4",
+            "type": "string"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rcid_5",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rctex_5",
+            "type": "string"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rcid_6",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rctex_6",
+            "type": "string"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 7
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rcid_7",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 7
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rctex_7",
+            "type": "string"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rcid_8",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rctex_8",
+            "type": "string"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 9
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -6,
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "rcid_9",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 9
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -6,
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "rctex_9",
+            "type": "string"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -6,
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "rcid_10",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -6,
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "rctex_10",
+            "type": "string"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 11
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "rcid_11",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 11
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "rctex_11",
+            "type": "string"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 12
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 13
+                }
+              ]
+            ],
+            "name": "rcid_12",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 12
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 13
+                }
+              ]
+            ],
+            "name": "rctex_12",
+            "type": "string"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 13
+                }
+              ]
+            ],
+            "name": "rcid_13",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 13
+                }
+              ]
+            ],
+            "name": "rctex_13",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2NA-P109",
+      "EP4-L2NA-P110",
+      "EP4-L2RU-P109",
+      "EP5-L2NA-P140",
+      "EP5-L2NA-P152",
+      "EP5-L2RU-P140",
+      "EP5-L2RU-P152",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2NA-P196",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "txt_cnt",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rcid_1",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 1
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rctex_1",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rcid_2",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -2,
+                  "value": 2
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rctex_2",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rcid_3",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 3
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rctex_3",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rcid_4",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 4
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rctex_4",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rcid_5",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 5
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rctex_5",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rcid_6",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -2,
+                  "value": 6
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rctex_6",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 7
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rcid_7",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 7
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rctex_7",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rcid_8",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -8,
+                  "value": 8
+                }
+              ]
+            ],
+            "name": "rctex_8",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 9
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -6,
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "rcid_9",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 9
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -6,
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "rctex_9",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -6,
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "rcid_10",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -6,
+                  "value": 10
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "rctex_10",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 11
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "rcid_11",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 11
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "mask": -4,
+                  "value": 12
+                }
+              ]
+            ],
+            "name": "rctex_11",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 12
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 13
+                }
+              ]
+            ],
+            "name": "rcid_12",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 12
+                }
+              ],
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 13
+                }
+              ]
+            ],
+            "name": "rctex_12",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 13
+                }
+              ]
+            ],
+            "name": "rcid_13",
+            "type": "u32"
+          },
+          {
+            "enabledBy": [
+              [
+                {
+                  "field": "txt_cnt",
+                  "value": 13
+                }
+              ]
+            ],
+            "name": "rctex_13",
+            "type": "u32",
+            "format": "name-ref"
+          }
+        ]
+      }
+    ]
+  }
+]

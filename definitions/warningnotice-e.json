@@ -1,0 +1,28 @@
+[
+  {
+    "clients": [
+      "GD1-L2NA-P414",
+      "GD1.5-L2NA-P411",
+      "GD2-L2NA-P448",
+      "GD2.5-L2NA-P479",
+      "GD3-L2KR",
+      "GD3-L2NA-P531",
+      "GD3.5-L2KR",
+      "GD3.5-L2TW-P580",
+      "EP1-L2NA-P603",
+      "EP2-L2KR",
+      "EP2.5-L2TW"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "desc",
+            "type": "string"
+          }
+        ],
+        "recordCount": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "clients": [
+      "GD1-L2CN",
+      "GD1-L2CN-CBT2.1",
+      "GD1-L2CN-CBT2.4",
+      "GD1-L2CN-TX2.4"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 3,
+            "name": "unknown_1",
+            "type": "i32"
+          },
+          {
+            "name": "desc",
+            "type": "string"
+          },
+          {
+            "name": "desc2",
+            "type": "string"
+          },
+          {
+            "count": 2,
+            "name": "unknown_2",
+            "type": "u32"
+          },
+          {
+            "name": "cnt0",
+            "type": "u32"
+          },
+          {
+            "count": "cnt0",
+            "name": "unknown_3",
+            "type": "u32"
+          }
+        ]
+      },
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "count": 3,
+            "name": "unknown_1",
+            "type": "i32"
+          },
+          {
+            "name": "desc",
+            "type": "string"
+          },
+          {
+            "name": "desc2",
+            "type": "string"
+          },
+          {
+            "count": 2,
+            "name": "unknown_2",
+            "type": "u32"
+          },
+          {
+            "name": "cnt0",
+            "type": "u32"
+          },
+          {
+            "count": "cnt0",
+            "name": "unknown_3",
+            "type": "u32"
+          }
+        ],
+        "recordCount": "eof"
+      }
+    ]
+  }
+]

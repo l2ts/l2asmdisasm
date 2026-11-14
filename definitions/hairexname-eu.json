@@ -1,0 +1,30 @@
+[
+  {
+    "clients": [
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "id2",
+            "type": "u32"
+          },
+          {
+            "name": "String_Id",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "Html_Color",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

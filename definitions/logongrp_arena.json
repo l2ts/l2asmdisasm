@@ -1,0 +1,35 @@
+[
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "x",
+            "type": "f32"
+          },
+          {
+            "name": "y",
+            "type": "f32"
+          },
+          {
+            "name": "z",
+            "type": "f32"
+          },
+          {
+            "name": "yaw",
+            "type": "f32"
+          }
+        ],
+        "recordCount": 8
+      }
+    ]
+  }
+]

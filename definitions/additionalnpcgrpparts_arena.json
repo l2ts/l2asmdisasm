@@ -1,0 +1,62 @@
+[
+  {
+    "clients": [
+      "EP3-L2NA-P64",
+      "EP3-L2RU-P64",
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5.5-L2KR-P166",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "npc_id",
+            "type": "u32"
+          },
+          {
+            "name": "class",
+            "type": "u32"
+          },
+          {
+            "name": "chest",
+            "type": "u32"
+          },
+          {
+            "name": "legs",
+            "type": "u32"
+          },
+          {
+            "name": "gloves",
+            "type": "u32"
+          },
+          {
+            "name": "feet",
+            "type": "u32"
+          },
+          {
+            "name": "back",
+            "type": "u32"
+          },
+          {
+            "name": "hairAcc",
+            "type": "u32"
+          },
+          {
+            "name": "hairStyle",
+            "type": "u32"
+          },
+          {
+            "name": "rhand",
+            "type": "u32"
+          },
+          {
+            "name": "lhand",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

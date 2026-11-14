@@ -1,0 +1,67 @@
+[
+  {
+    "clients": [
+      "EP5-L2RU-P140",
+      "EP5.5-L2KR-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "class",
+            "type": "u32"
+          },
+          {
+            "name": "classrole",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "classrole_name",
+            "type": "u8"
+          },
+          {
+            "name": "classtransfer_degree",
+            "type": "u8"
+          },
+          {
+            "name": "str",
+            "type": "u32"
+          },
+          {
+            "name": "dex",
+            "type": "u32"
+          },
+          {
+            "name": "con",
+            "type": "u32"
+          },
+          {
+            "name": "int",
+            "type": "u32"
+          },
+          {
+            "name": "wit",
+            "type": "u32"
+          },
+          {
+            "name": "men",
+            "type": "u32"
+          },
+          {
+            "name": "luc",
+            "type": "u32"
+          },
+          {
+            "name": "cha",
+            "type": "u32"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

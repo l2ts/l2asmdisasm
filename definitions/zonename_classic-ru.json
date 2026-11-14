@@ -1,0 +1,281 @@
+[
+  {
+    "clients": [
+      "EP2-L2RU-P24",
+      "EP2.5-L2RU-P28"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "u32"
+          },
+          {
+            "name": "Color",
+            "type": "u32"
+          },
+          {
+            "name": "MapX",
+            "type": "u32"
+          },
+          {
+            "name": "MapY",
+            "type": "u32"
+          },
+          {
+            "name": "Top",
+            "type": "f32"
+          },
+          {
+            "name": "Bottom",
+            "type": "f32"
+          },
+          {
+            "name": "Name",
+            "type": "string"
+          },
+          {
+            "name": "TownBtnLocX",
+            "type": "u32"
+          },
+          {
+            "name": "TownBtnLocY",
+            "type": "u32"
+          },
+          {
+            "name": "TownMapX",
+            "type": "u32"
+          },
+          {
+            "name": "TownMapY",
+            "type": "u32"
+          },
+          {
+            "name": "TownMapWidth",
+            "type": "u32"
+          },
+          {
+            "name": "TownMapHeight",
+            "type": "u32"
+          },
+          {
+            "name": "TownMapScale",
+            "type": "f32"
+          },
+          {
+            "name": "TownMapTex",
+            "type": "string"
+          },
+          {
+            "name": "Continent",
+            "type": "u32"
+          },
+          {
+            "name": "CurrentLayer",
+            "type": "u32"
+          },
+          {
+            "name": "TotalLayers",
+            "type": "u32"
+          },
+          {
+            "name": "TownCenterX",
+            "type": "u32"
+          },
+          {
+            "name": "TownCenterY",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP3-L2RU-P64"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "u32"
+          },
+          {
+            "name": "Color",
+            "type": "u32"
+          },
+          {
+            "name": "MapX",
+            "type": "u32"
+          },
+          {
+            "name": "MapY",
+            "type": "u32"
+          },
+          {
+            "name": "Top",
+            "type": "f32"
+          },
+          {
+            "name": "Bottom",
+            "type": "f32"
+          },
+          {
+            "name": "Name",
+            "type": "string"
+          },
+          {
+            "name": "TownBtnLocX",
+            "type": "u32"
+          },
+          {
+            "name": "TownBtnLocY",
+            "type": "u32"
+          },
+          {
+            "name": "TownMapX",
+            "type": "u32"
+          },
+          {
+            "name": "TownMapY",
+            "type": "u32"
+          },
+          {
+            "name": "TownMapWidth",
+            "type": "u32"
+          },
+          {
+            "name": "TownMapHeight",
+            "type": "u32"
+          },
+          {
+            "name": "TownMapScale",
+            "type": "f32"
+          },
+          {
+            "name": "TownMapTex",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "Continent",
+            "type": "u32"
+          },
+          {
+            "name": "CurrentLayer",
+            "type": "u32"
+          },
+          {
+            "name": "TotalLayers",
+            "type": "u32"
+          },
+          {
+            "name": "TownCenterX",
+            "type": "u32"
+          },
+          {
+            "name": "TownCenterY",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP4-L2RU-P109",
+      "EP5-L2RU-P140",
+      "EP5-L2RU-P152",
+      "EP5.5-L2RU-P166"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "ID",
+            "type": "i16"
+          },
+          {
+            "name": "MapX",
+            "type": "i16"
+          },
+          {
+            "name": "MapY",
+            "type": "i16"
+          },
+          {
+            "name": "Top",
+            "type": "f32"
+          },
+          {
+            "name": "Bottom",
+            "type": "f32"
+          },
+          {
+            "name": "Name",
+            "type": "string"
+          },
+          {
+            "name": "TownBtnLocX",
+            "type": "i16"
+          },
+          {
+            "name": "TownBtnLocY",
+            "type": "i16"
+          },
+          {
+            "name": "TownMapX",
+            "type": "i32"
+          },
+          {
+            "name": "TownMapY",
+            "type": "i32"
+          },
+          {
+            "name": "TownMapWidth",
+            "type": "i16"
+          },
+          {
+            "name": "TownMapHeight",
+            "type": "i16"
+          },
+          {
+            "name": "TownMapScale",
+            "type": "f32"
+          },
+          {
+            "name": "TownMapTex",
+            "type": "i32",
+            "format": "name-ref"
+          },
+          {
+            "name": "Color",
+            "type": "i16"
+          },
+          {
+            "name": "Continent",
+            "type": "i16"
+          },
+          {
+            "name": "CurrentLayer",
+            "type": "i16"
+          },
+          {
+            "name": "TotalLayers",
+            "type": "i16"
+          },
+          {
+            "name": "TownCenterX",
+            "type": "i32"
+          },
+          {
+            "name": "TownCenterY",
+            "type": "i32"
+          }
+        ]
+      }
+    ]
+  }
+]

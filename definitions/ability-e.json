@@ -1,0 +1,68 @@
+[
+  {
+    "clients": [
+      "GD3.5-L2NA-P575",
+      "GD3.5-L2TW-P580"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "list_1",
+            "type": "u32"
+          },
+          {
+            "name": "skill_id",
+            "type": "u32"
+          },
+          {
+            "name": "skill_maxlvl",
+            "type": "u32"
+          },
+          {
+            "name": "list_2",
+            "type": "u32"
+          },
+          {
+            "name": "list_3",
+            "type": "u32"
+          },
+          {
+            "name": "char_lvl",
+            "type": "u32"
+          },
+          {
+            "name": "skill2_id",
+            "type": "u32"
+          },
+          {
+            "name": "skill2_maxlvl",
+            "type": "u32"
+          },
+          {
+            "name": "list_4",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "count": 2,
+            "name": "icons",
+            "type": "string"
+          },
+          {
+            "name": "cnt",
+            "type": "u8"
+          },
+          {
+            "count": "cnt",
+            "name": "info",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

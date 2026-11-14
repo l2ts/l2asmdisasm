@@ -1,0 +1,60 @@
+[
+  {
+    "clients": [
+      "EP4-L2RU-P109"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "namber",
+            "type": "u32"
+          },
+          {
+            "name": "tag",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "loc",
+            "type": "string"
+          },
+          {
+            "name": "desc",
+            "type": "string"
+          },
+          {
+            "name": "mark",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "markgray",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "flagicon",
+            "type": "u32",
+            "format": "name-ref"
+          },
+          {
+            "name": "mercname",
+            "type": "string"
+          },
+          {
+            "name": "regionid",
+            "type": "u16"
+          }
+        ]
+      }
+    ]
+  }
+]

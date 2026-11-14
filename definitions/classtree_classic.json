@@ -1,0 +1,26 @@
+[
+  {
+    "clients": [
+      "EP5.5-L2NA-P196"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "tree",
+            "type": "compact"
+          },
+          {
+            "count": "tree",
+            "name": "class_id",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]

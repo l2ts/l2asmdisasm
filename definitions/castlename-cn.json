@@ -1,0 +1,56 @@
+[
+  {
+    "clients": [
+      "GD1-L2CN",
+      "GD1-L2CN-CBT2.1",
+      "GD1-L2CN-CBT2.4",
+      "GD1-L2CN-TX2.4"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "nbr",
+            "type": "u32"
+          },
+          {
+            "name": "tag",
+            "type": "u32"
+          },
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "castle_name",
+            "type": "string"
+          },
+          {
+            "name": "location",
+            "type": "string"
+          },
+          {
+            "name": "desc",
+            "type": "string"
+          },
+          {
+            "name": "extra1",
+            "type": "string"
+          },
+          {
+            "name": "extra2",
+            "type": "string"
+          },
+          {
+            "name": "extra3",
+            "type": "string"
+          },
+          {
+            "name": "extra4",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  }
+]

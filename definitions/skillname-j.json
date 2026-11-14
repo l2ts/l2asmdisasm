@@ -1,0 +1,113 @@
+[
+  {
+    "clients": [
+      "GD2-L2JP-P447"
+    ],
+    "blocks": [
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "u32"
+          },
+          {
+            "name": "level",
+            "type": "u32"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          },
+          {
+            "name": "desc_add1",
+            "type": "string"
+          },
+          {
+            "name": "desc_add2",
+            "type": "string"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "clients": [
+      "EP4-L2RU-P109"
+    ],
+    "blocks": [
+      {
+        "recordCount": "compact",
+        "fields": [
+          {
+            "name": "text",
+            "type": "string"
+          },
+          {
+            "name": "index",
+            "type": "u32"
+          }
+        ]
+      },
+      {
+        "fields": [
+          {
+            "name": "skill_id",
+            "type": "u32"
+          },
+          {
+            "name": "level",
+            "type": "i16"
+          },
+          {
+            "name": "sub_level",
+            "type": "i16"
+          },
+          {
+            "name": "prev_skill_id",
+            "type": "u32"
+          },
+          {
+            "name": "prev_level",
+            "type": "i16"
+          },
+          {
+            "name": "prev_sub_level",
+            "type": "i16"
+          },
+          {
+            "name": "name",
+            "type": "u32"
+          },
+          {
+            "name": "desc",
+            "type": "u32"
+          },
+          {
+            "name": "desc_param",
+            "type": "u32"
+          },
+          {
+            "name": "enchant_name",
+            "type": "u32"
+          },
+          {
+            "name": "enchant_name_param",
+            "type": "u32"
+          },
+          {
+            "name": "enchant_desc",
+            "type": "u32"
+          },
+          {
+            "name": "enchant_desc_param",
+            "type": "u32"
+          }
+        ]
+      }
+    ]
+  }
+]
