@@ -5,6 +5,10 @@ Definitions are bundled; see [`JSON.md`](JSON.md) for the format.
 
 ## Usage
 
+```bash
+$ npm install l2asmdisasm
+```
+
 ```typescript
 import { assemble, disassemble, parseSchema } from "l2asmdisasm";
 
