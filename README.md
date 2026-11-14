@@ -1,6 +1,6 @@
 # l2asmdisasm
 
-TypeScript port of [open-l2asmdisasm](https://github.com/ritsuwastaken/open-l2asmdisasm): converts decrypted L2 DAT files to JSON and back.
+Converts decrypted L2 DAT files to JSON and back.  
 Definitions are bundled; see [`JSON.md`](JSON.md) for the format.
 
 ## Usage
