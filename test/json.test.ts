@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
-import { assemble, disassemble, parseSchema, parseSchemas } from "../src/index.ts";
+import { assemble, disassemble, L2AsmDisasmError, parseSchema, parseSchemas } from "../src/index.ts";
 import { rejects, roundTrip } from "./support.ts";
 
 test("primitive types", () => {
@@ -107,6 +107,32 @@ test("error locations", () => {
   const list = parseSchema(`{"blocks":[{"fields":[{"name":"ids","type":"string","format":"id-list"}]}]}`);
   rejects(() => assemble(`[\n  {"ids": [1,\n    -1]}\n]`, list), "line 3, column 5");
   rejects(() => assemble(`[\n  {"ids": {\n    "value": [1],\n    "encoding": "utf8"}}\n]`, list), "line 4, column 17");
+});
+
+function details(run: () => unknown) {
+  try {
+    run();
+  } catch (error) {
+    assert.ok(error instanceof L2AsmDisasmError);
+    const { detail, block, record, field, offset, line, column } = error;
+    return { detail, block, record, field, offset, line, column };
+  }
+  assert.fail("expected an error");
+}
+
+test("error details", () => {
+  const schema = parseSchema(`{"safePackage":false,"blocks":[{"fields":[{"name":"rows","type":"group","count":2,"fields":[{"name":"id","type":"u8"}]}]}]}`);
+  const invalid = `[\n  {"rows": [\n    {"id": 1},\n    {"id": 256}\n  ]}\n]`;
+  assert.deepEqual(details(() => assemble(invalid, schema)), {
+    detail: "Integer field overflow", block: 1, record: 1, field: "rows[1].id", offset: invalid.indexOf("256"), line: 4, column: 12,
+  });
+  assert.deepEqual(details(() => assemble(`[\n  1\n]`, schema)), {
+    detail: "Expected record object", block: 1, record: 1, field: undefined, offset: 4, line: 2, column: 3,
+  });
+  const syntax = details(() => assemble(`[\n  {"rows": [\n    {"id": 1},\n    {"id": 2}\n  }\n]`, schema));
+  assert.deepEqual([syntax.block, syntax.record, syntax.line, syntax.column], [undefined, undefined, 5, 3]);
+  const truncated = details(() => disassemble(new Uint8Array([2, 0, 0, 0, 1, 2, 3]), schema));
+  assert.deepEqual([truncated.block, truncated.record, truncated.offset, truncated.line], [1, 2, 6, undefined]);
 });
 
 test("float bits round trip", () => {

@@ -1,13 +1,13 @@
 import { cellInteger, readCell, Reader, writeCell, Writer } from "./binary.ts";
-import { fail, L2AsmDisasmError, LocatedError } from "./errors.ts";
+import { fail, L2AsmDisasmError, LocatedError, type ErrorDetails } from "./errors.ts";
 import { decodeField, encodeField, NameLookup, type Out } from "./fields.ts";
-import { at, atPath, count, MAX_VALUES, object, parseDocument, parseRecord, sourceLocation, type JsonNode } from "./json.ts";
+import { at, atPath, count, failAt, MAX_VALUES, object, parseDocument, parseRecord, type JsonNode } from "./json.ts";
 import { RecordPlan, recordPlans } from "./plan.ts";
 import { validateSchema } from "./schema.ts";
 import type { Block, NameTable, Schema } from "./types.ts";
 import { JsonWriter } from "./writer.ts";
 
-export { L2AsmDisasmError } from "./errors.ts";
+export { L2AsmDisasmError, type ErrorDetails } from "./errors.ts";
 export { parseSchema, parseSchemas } from "./schema.ts";
 export type * from "./types.ts";
 
@@ -22,14 +22,15 @@ function stripMarker(input: Uint8Array): Uint8Array {
   return input.subarray(0, input.length - SAFE_PACKAGE.length);
 }
 
-function rowError(error: unknown, prefix: string, locate: (offset: number | null) => string): never {
-  if (error instanceof LocatedError) {
-    const message = error.path ? `${error.path}: ${error.message}` : error.message;
-    fail(`${prefix}: ${message}${locate(error.offset)}`);
-  }
-  if (error instanceof L2AsmDisasmError)
-    fail(`${prefix}: ${error.message}${locate(null)}`);
-  throw error;
+function rowError(error: unknown, prefix: string, details: ErrorDetails, source = ""): never {
+  if (!(error instanceof L2AsmDisasmError))
+    throw error;
+  const field = error instanceof LocatedError && error.path ? error.path : undefined;
+  const message = `${prefix}: ${field ? `${field}: ` : ""}${error.message}`;
+  const all = { ...details, field, detail: error.message };
+  if (!source)
+    fail(message, all);
+  failAt(source, message, error instanceof LocatedError ? error.offset : details.offset ?? 0, all);
 }
 
 const NOWHERE: JsonNode = { kind: "null", start: 0, end: 0 };
@@ -67,7 +68,7 @@ class RecordReader {
       if (this.reader.offset === start)
         fail("Record consumes no bytes");
     } catch (error) {
-      rowError(error, `Block ${block + 1}, record ${index + 1}, byte ${start}`, () => "");
+      rowError(error, `Block ${block + 1}, record ${index + 1}, byte ${start}`, { block: block + 1, record: index + 1, offset: start });
     }
     return record;
   }
@@ -132,7 +133,7 @@ class RecordWriter {
       if (this.output.length === start)
         fail("Record consumes no bytes");
     } catch (error) {
-      rowError(error, `Block ${block + 1}, record ${index + 1}`, offset => sourceLocation(this.source, offset ?? node.start));
+      rowError(error, `Block ${block + 1}, record ${index + 1}`, { block: block + 1, record: index + 1, offset: node.start }, this.source);
     }
   }
 

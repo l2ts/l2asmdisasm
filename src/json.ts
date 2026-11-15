@@ -1,4 +1,4 @@
-import { fail, L2AsmDisasmError, LocatedError } from "./errors.ts";
+import { fail, L2AsmDisasmError, LocatedError, type ErrorDetails } from "./errors.ts";
 
 export const MAX_VALUES = 100000;
 const STACK_LIMIT = 256;
@@ -21,16 +21,15 @@ export type JsonObject = Extract<JsonNode, { kind: "object" }>;
 
 export const withoutBom = (text: string) => text.charCodeAt(0) === 0xfeff ? text.slice(1) : text;
 
-export function sourceLocation(source: string, offset: number): string {
-  if (!source)
-    return "";
+export function failAt(source: string, message: string, offset: number, details: ErrorDetails = {}): never {
   const end = Math.min(Math.max(offset, 0), source.length);
   let line = 1, lineStart = 0;
   for (let i = source.indexOf("\n"); i !== -1 && i < end; i = source.indexOf("\n", i + 1)) {
     line++;
     lineStart = i + 1;
   }
-  return ` (line ${line}, column ${end - lineStart + 1})`;
+  const column = end - lineStart + 1;
+  fail(`${message} (line ${line}, column ${column})`, { detail: message, ...details, offset: end, line, column });
 }
 
 const isHex = (text: string) => /^[0-9a-fA-F]{4}$/.test(text);
@@ -116,7 +115,7 @@ function validateTokens(text: string): void {
   } catch (error) {
     if (!(error instanceof L2AsmDisasmError))
       throw error;
-    fail(`${error.message}${sourceLocation(text, i ? i - 1 : 0)}`);
+    failAt(text, error.message, i ? i - 1 : 0);
   }
 }
 
@@ -335,7 +334,7 @@ function located<T>(text: string, parse: () => T): T {
   } catch (error) {
     if (!(error instanceof LocatedError))
       throw error;
-    fail(`${error.message}${sourceLocation(text, error.offset)}`);
+    failAt(text, error.message, error.offset);
   }
 }
 
