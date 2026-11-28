@@ -1,6 +1,6 @@
 {
     "name": "l2asmdisasm",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "description": "assemble/disassemble L2 DAT files",
     "type": "module",
     "bin": {
