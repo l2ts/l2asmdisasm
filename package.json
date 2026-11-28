@@ -33,7 +33,7 @@
     "license": "Unlicense",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/ritsuwastaken/l2asmdisasm.git"
+        "url": "git+https://github.com/l2ts/l2asmdisasm.git"
     },
     "engines": {
         "node": ">=22"
